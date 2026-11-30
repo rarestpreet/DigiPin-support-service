@@ -102,3 +102,32 @@ def test_reverse_with_nothing_nearby_raises_not_found(geocoder):
 def test_address_to_digipin_and_back_returns_the_same_place(geocoder):
     code = resolve_address("Sansad Marg, New Delhi, Delhi 110001", geocoder).point.digipin
     assert "Dak Bhawan" in reverse_digipin(code, geocoder).address.display_name
+
+
+# --- clarification (F21) ---------------------------------------------------------------------
+
+
+def test_street_level_match_needs_no_clarification(geocoder):
+    result = resolve_address("Sansad Marg, New Delhi, Delhi 110001", geocoder)
+    assert not result.clarification.needed
+    assert result.clarification.alternatives == []
+
+
+def test_unknown_street_or_locality_asks_for_clarification_and_lists_alternatives():
+    geocoder = MockGeocoder(
+        [
+            MockPlace("Electronic City, Karnataka", 12.8452, 77.6602, "Electronic City, Bengaluru"),
+        ]
+    )
+    result = resolve_address("Netoyed, Electronic City, Karnataka", geocoder)
+    assert result.geocode.match_level == "city"
+    assert result.clarification.needed
+    assert result.clarification.unmatched == ["Netoyed"]
+    assert any("Netoyed" in reason for reason in result.clarification.reasons)
+    assert len(result.clarification.alternatives) == 1
+    assert result.clarification.alternatives[0].point.digipin == encode(12.8452, 77.6602)
+
+
+def test_street_tier_is_not_claimed_when_the_address_has_no_street(geocoder):
+    result = resolve_address("Sector 62, Noida, Uttar Pradesh", geocoder)
+    assert result.geocode.match_level == "locality"

@@ -75,9 +75,61 @@ class GeocodeOut(BaseModel):
     candidates: int
 
 
+class AlternativeOut(BaseModel):
+    display_name: str
+    importance: float | None
+    digipin: str
+    latitude: float
+    longitude: float
+    map: MapLinksOut
+
+
+class ClarificationOut(BaseModel):
+    needed: bool = Field(description="True when a person should confirm the location")
+    reasons: list[str] = Field(description="Plain-language reasons, safe to show to a user")
+    unmatched: list[str] = Field(description="Parts of the address the map did not know")
+    alternatives: list[AlternativeOut] = Field(
+        description="Other places found for the same search, best first. Empty if not needed"
+    )
+
+
 class ResolveOut(PointOut):
     parsed: ParsedOut
     geocode: GeocodeOut
+    clarification: ClarificationOut
+
+
+class PrefixRequest(Request):
+    digipin: str = Field(
+        min_length=1, max_length=20, description="1 to 10 characters", examples=["39J49LL8T4"]
+    )
+    level: int | None = Field(
+        default=None, ge=1, le=10, description="How many characters to keep. Default: all given"
+    )
+
+
+class CompareRequest(Request):
+    a: str = Field(min_length=1, max_length=20, examples=["39J49LL8T4"])
+    b: str = Field(min_length=1, max_length=20, examples=["39J438TJC7"])
+
+
+class AreaOut(BaseModel):
+    prefix: str
+    level: int
+    bounds: Bounds
+    center_latitude: float
+    center_longitude: float
+    height_m: float = Field(description="North-south size, approximate")
+    width_m: float = Field(description="East-west size at this latitude, approximate")
+    map: MapLinksOut
+
+
+class CompareOut(BaseModel):
+    first: PointOut
+    second: PointOut
+    common_prefix: str = Field(description="Longest shared start, empty if none")
+    common_length: int
+    distance_m: float = Field(description="Between the two cell centres")
 
 
 class AddressHint(BaseModel):

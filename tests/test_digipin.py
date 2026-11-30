@@ -187,3 +187,59 @@ def test_invalid_digipin_is_rejected(code):
 
 def test_alphabet_is_the_sixteen_official_symbols():
     assert ALPHABET == set("23456789CFJKLMPT")
+
+
+# --- prefixes (P3) ---------------------------------------------------------------------------
+
+
+def test_full_length_prefix_is_the_same_cell_as_decode():
+    from digipin_api.core.digipin import decode, prefix_cell
+
+    assert prefix_cell("39J49LL8T4") == decode("39J49LL8T4")
+
+
+def test_every_longer_prefix_sits_inside_the_shorter_one():
+    from digipin_api.core.digipin import prefix_cell
+
+    code = "39J49LL8T4"
+    for n in range(1, 10):
+        outer, inner = prefix_cell(code[:n]), prefix_cell(code[: n + 1])
+        assert outer.min_lat <= inner.min_lat and inner.max_lat <= outer.max_lat
+        assert outer.min_lon <= inner.min_lon and inner.max_lon <= outer.max_lon
+
+
+def test_prefix_square_shrinks_by_four_each_level():
+    from digipin_api.core.digipin import prefix_cell
+
+    first = prefix_cell("3")
+    assert first.max_lat - first.min_lat == pytest.approx(9.0)  # 36 degrees / 4
+    third = prefix_cell("39J")
+    assert third.max_lat - third.min_lat == pytest.approx(36 / 64)
+
+
+def test_encoded_point_lies_in_every_prefix_square():
+    from digipin_api.core.digipin import encode, prefix_cell
+
+    lat, lon = 28.622788, 77.213033
+    code = encode(lat, lon)
+    for n in range(1, 11):
+        cell = prefix_cell(code[:n])
+        assert cell.min_lat <= lat <= cell.max_lat
+        assert cell.min_lon <= lon <= cell.max_lon
+
+
+def test_common_prefix_of_nearby_and_distant_codes():
+    from digipin_api.core.digipin import common_prefix
+
+    assert common_prefix("39J49LL8T4", "39J49LL8T4") == "39J49LL8T4"
+    assert common_prefix("39J49LL8T4", "39J438TJC7") == "39J4"
+    assert common_prefix("39J49LL8T4", "4T396F42L7") == ""
+
+
+@pytest.mark.parametrize("bad", ["", "39J49LL8T4X", "39G", "3"[:0]])
+def test_prefix_rejects_empty_long_or_bad_characters(bad):
+    from digipin_api.core.digipin import prefix_cell
+    from digipin_api.core.errors import InvalidDigipin
+
+    with pytest.raises(InvalidDigipin):
+        prefix_cell(bad)

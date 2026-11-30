@@ -12,7 +12,12 @@ from digipin_api.providers.base import Geocoder
 from digipin_api.schemas.models import (
     AddressHint,
     AddressRequest,
+    AlternativeOut,
+    AreaOut,
     Bounds,
+    ClarificationOut,
+    CompareOut,
+    CompareRequest,
     DigipinRequest,
     EncodeRequest,
     ErrorOut,
@@ -22,6 +27,7 @@ from digipin_api.schemas.models import (
     MapLinksOut,
     ParsedOut,
     PointOut,
+    PrefixRequest,
     ResolveOut,
     ReverseOut,
 )
@@ -90,6 +96,44 @@ def decode(body: DigipinRequest) -> dict:
     return _point(digipin_service.decode_point(body.digipin))
 
 
+@protected.post("/digipin/prefix", response_model=AreaOut, tags=["digipin"])
+def prefix(body: PrefixRequest) -> AreaOut:
+    """The square named by the first characters of a DIGIPIN, with its bounds and size.
+
+    A shorter prefix is a bigger square, so this finds the neighbourhood around a code.
+    """
+    area = digipin_service.prefix_area(body.digipin, body.level)
+    cell = area.cell
+    return AreaOut(
+        prefix=area.prefix,
+        level=area.level,
+        bounds=Bounds(
+            min_latitude=cell.min_lat,
+            max_latitude=cell.max_lat,
+            min_longitude=cell.min_lon,
+            max_longitude=cell.max_lon,
+        ),
+        center_latitude=cell.center_lat,
+        center_longitude=cell.center_lon,
+        height_m=round(area.height_m, 1),
+        width_m=round(area.width_m, 1),
+        map=_map(area.map),
+    )
+
+
+@protected.post("/digipin/compare", response_model=CompareOut, tags=["digipin"])
+def compare(body: CompareRequest) -> dict:
+    """Shared prefix and distance between two DIGIPINs."""
+    result = digipin_service.compare_codes(body.a, body.b)
+    return {
+        "first": _point(result.first),
+        "second": _point(result.second),
+        "common_prefix": result.common_prefix,
+        "common_length": len(result.common_prefix),
+        "distance_m": round(result.distance_m, 1),
+    }
+
+
 @protected.post("/address/parse", response_model=ParsedOut, tags=["address"])
 def parse(body: AddressRequest) -> ParsedOut:
     """Split a free-text Indian address into fields. No network call."""
@@ -110,6 +154,22 @@ def resolve(body: AddressRequest, geocoder: Annotated[Geocoder, Depends(get_geoc
             display_name=info.display_name,
             importance=info.importance,
             candidates=info.candidates,
+        ),
+        "clarification": ClarificationOut(
+            needed=result.clarification.needed,
+            reasons=result.clarification.reasons,
+            unmatched=result.clarification.unmatched,
+            alternatives=[
+                AlternativeOut(
+                    display_name=alt.display_name,
+                    importance=alt.importance,
+                    digipin=alt.point.digipin,
+                    latitude=alt.point.latitude,
+                    longitude=alt.point.longitude,
+                    map=_map(alt.point.map),
+                )
+                for alt in result.clarification.alternatives
+            ],
         ),
     }
 

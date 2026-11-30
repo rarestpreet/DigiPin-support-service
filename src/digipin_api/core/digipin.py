@@ -110,9 +110,29 @@ def format_digipin(code: str) -> str:
     return f"{code[:3]}-{code[3:6]}-{code[6:]}"
 
 
-def decode(digipin: str) -> Cell:
-    """Return the cell (bounds and centre) for a DIGIPIN. Raises InvalidDigipin."""
-    code = normalize_digipin(digipin)
+def normalize_prefix(raw: str) -> str:
+    """Like normalize_digipin, but accepts 1 to 10 characters (a prefix names a larger square)."""
+    if not isinstance(raw, str):
+        raise InvalidDigipin("DIGIPIN must be a string")
+    code = raw.replace("-", "").replace(" ", "").upper()
+    if not 1 <= len(code) <= CODE_LENGTH:
+        raise InvalidDigipin("a DIGIPIN prefix must have 1 to 10 characters")
+    bad = sorted({c for c in code if c not in ALPHABET})
+    if bad:
+        raise InvalidDigipin(
+            "DIGIPIN may only use the characters 2 3 4 5 6 7 8 9 C F J K L M P T",
+            details={"invalid_characters": bad},
+        )
+    return code
+
+
+def prefix_cell(prefix: str) -> Cell:
+    """The square named by the first n characters (1 to 10) of a DIGIPIN.
+
+    Every character divides the square 4 x 4 again, so a prefix of n characters is a square of
+    36 / 4**n degrees on each side, and a full code is one of its smallest cells.
+    """
+    code = normalize_prefix(prefix)
     lat_index = 0
     lon_index = 0
     for symbol in code:
@@ -120,7 +140,7 @@ def decode(digipin: str) -> Cell:
         lat_index = lat_index * 4 + (3 - row)
         lon_index = lon_index * 4 + col
 
-    step = _SPAN / _CELLS
+    step = _SPAN / 4 ** len(code)
     min_lat = MIN_LAT + lat_index * step
     min_lon = MIN_LON + lon_index * step
     max_lat = min_lat + step
@@ -133,3 +153,21 @@ def decode(digipin: str) -> Cell:
         center_lat=float(min_lat + step / 2),
         center_lon=float(min_lon + step / 2),
     )
+
+
+def decode(digipin: str) -> Cell:
+    """Return the cell (bounds and centre) for a DIGIPIN. Raises InvalidDigipin."""
+    return prefix_cell(normalize_digipin(digipin))
+
+
+def common_prefix(a: str, b: str) -> str:
+    """The longest shared start of two DIGIPINs. Empty when they differ at the first character.
+
+    A long shared prefix means the points sit in the same small square, but the reverse does not
+    hold: two neighbours on either side of a grid line can share few characters.
+    """
+    first, second = normalize_digipin(a), normalize_digipin(b)
+    length = 0
+    while length < CODE_LENGTH and first[length] == second[length]:
+        length += 1
+    return first[:length]
