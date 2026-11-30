@@ -1,0 +1,2 @@
+id,address,unit,floor,street,locality,landmark,city,district,state,pincode,latitude,longitude,coord_source,labelled_by,verified_by,status,notes
+1,"Dak Bhawan, Sansad Marg, New Delhi 110001",,,Sansad Marg,Dak Bhawan,,New Delhi,,Delhi,110001,28.622788,77.213033,"DIGIPIN technical document section 5 (official example)",project team,,draft,"Coordinates from the official spec. Field labels need a second person's check."
