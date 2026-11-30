@@ -1,0 +1,23 @@
+{
+  "name": "digipin-sdk",
+  "version": "0.1.0",
+  "description": "JavaScript and TypeScript client for the DIGIPIN Address Service: address to DIGIPIN, DIGIPIN to coordinates and map links",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "README.md"],
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "tsc",
+    "prepare": "tsc"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0"
+  }
+}
