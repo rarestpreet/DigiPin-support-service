@@ -1,0 +1,1001 @@
+id,style,text,house_no,floor,building,street,locality,landmark,city,district,state,pincode
+L00001,full,"Plot 63, Kamal Society, Village Sunrisepur, Near Raj School, Kochi, Ernakulam, Kerala - 682008",Plot 63,,Kamal Society,,Village Sunrisepur,Near Raj School,Kochi,Ernakulam,Kerala,682008
+L00002,compact,"House No. 734, Sunder Road, Next to Green Hospital, Guwahati, Kamrup Metropolitan, AS 781039",House No. 734,,,Sunder Road,,Next to Green Hospital,Guwahati,Kamrup Metropolitan,Assam,781039
+L00003,pin_first,"PIN 122007, Jawahar Towers, Shyam Road, Village Lakshmipur, Gurugram, Gurugram, Haryana",,,Jawahar Towers,Shyam Road,Village Lakshmipur,,Gurugram,Gurugram,Haryana,122007
+L00004,messy,h.no. 74/13 tilak rd nashik nashik maharashtra 422002,H.No. 74/13,,,Tilak Road,,,Nashik,Nashik,Maharashtra,422002
+L00005,full,"H.No. 27/18, Shanti Colony, Ranchi, Ranchi, Jharkhand - 834006",H.No. 27/18,,,,Shanti Colony,,Ranchi,Ranchi,Jharkhand,834006
+L00006,compact,"House No. 702, Gandhi Residency, Ahmedabad, Ahmedabad, GJ 380060",House No. 702,,Gandhi Residency,,,,Ahmedabad,Ahmedabad,Gujarat,380060
+L00007,pin_first,"PIN 226007, Palm Puram Phase 4, Opposite Shanti Park, Lucknow, Lucknow, Uttar Pradesh",,,,,Palm Puram Phase 4,Opposite Shanti Park,Lucknow,Lucknow,Uttar Pradesh,226007
+L00008,messy,g-93 madhav enclave krishna marg govind enclave phase 4 bengaluru bengaluru urban karnataka 560069,G-93,,Madhav Enclave,Krishna Marg,Govind Enclave Phase 4,,Bengaluru,Bengaluru Urban,Karnataka,560069
+L00009,full,"Subhash Villa, Mayur Enclave Phase 1, Udaipur, Udaipur, Rajasthan - 313001",,,Subhash Villa,,Mayur Enclave Phase 1,,Udaipur,Udaipur,Rajasthan,313001
+L00010,compact,"Flat 892, 12th Cross Road, Udaipur, Udaipur, RJ 313002",Flat 892,,,12th Cross Road,,,Udaipur,Udaipur,Rajasthan,313002
+L00011,pin_first,"PIN 500001, 20/A, Near Sardar Mall, Hyderabad, Hyderabad, Telangana",20/A,,,,,Near Sardar Mall,Hyderabad,Hyderabad,Telangana,500001
+L00012,messy,LAXMI PURAM BESIDE NEHRU HOSPITAL KANPUR KANPUR NAGAR UTTAR PRADESH 208003,,,,,Laxmi Puram,Beside Nehru Hospital,Kanpur,Kanpur Nagar,Uttar Pradesh,208003
+L00013,full,"Block D, Golden Enclave, Coimbatore, Coimbatore, Tamil Nadu - 641028",,,,,"Block D, Golden Enclave",,Coimbatore,Coimbatore,Tamil Nadu,641028
+L00014,compact,"Flat 347, 1st Floor, Sai Enclave, Sector 9, Patna, Patna, BR 800004",Flat 347,1st Floor,Sai Enclave,,Sector 9,,Patna,Patna,Bihar,800004
+L00015,pin_first,"PIN 226017, 220/B, Meadow Garden, Lucknow, Lucknow, Uttar Pradesh",220/B,,,,Meadow Garden,,Lucknow,Lucknow,Uttar Pradesh,226017
+L00016,messy,cedar towers sector 16 behind kamal school varanasi varanasi uttar pradesh 221002,,,Cedar Towers,,Sector 16,Behind Kamal School,Varanasi,Varanasi,Uttar Pradesh,221002
+L00017,full,"Flat 286, Hari Towers, Village Ashokpur, Visakhapatnam, Visakhapatnam, Andhra Pradesh - 530029",Flat 286,,Hari Towers,,Village Ashokpur,,Visakhapatnam,Visakhapatnam,Andhra Pradesh,530029
+L00018,compact,"219/D, 13th Cross Road, Surya Enclave Phase 4, Behind Raj Temple, Jodhpur, Jodhpur, RJ 342003",219/D,,,13th Cross Road,Surya Enclave Phase 4,Behind Raj Temple,Jodhpur,Jodhpur,Rajasthan,342003
+L00019,pin_first,"PIN 600016, Garden Enclave, Sector 131, Opposite Govind Mall, Chennai, Chennai, Tamil Nadu",,,Garden Enclave,,Sector 131,Opposite Govind Mall,Chennai,Chennai,Tamil Nadu,600016
+L00020,messy,shanti enclave pearl main rd village vikaspur lucknow lucknow uttar pradesh 226022,,,Shanti Enclave,Pearl Main Road,Village Vikaspur,,Lucknow,Lucknow,Uttar Pradesh,226022
+L00021,full,"C-172, Hari Road, Village Kailashpur, Opposite Ivory Hospital, Srinagar, Srinagar, Jammu and Kashmir - 190011",C-172,,,Hari Road,Village Kailashpur,Opposite Ivory Hospital,Srinagar,Srinagar,Jammu and Kashmir,190011
+L00022,compact,"27th Cross Road, Block E, Sapphire Nagar, Beside Tulsi Park, Prayagraj, Prayagraj, UP 211012",,,,27th Cross Road,"Block E, Sapphire Nagar",Beside Tulsi Park,Prayagraj,Prayagraj,Uttar Pradesh,211012
+L00023,pin_first,"PIN 221003, Flat 761, 9th Floor, Shyam Lane, Sector 24, Varanasi, Varanasi, Uttar Pradesh",Flat 761,9th Floor,,Shyam Lane,Sector 24,,Varanasi,Varanasi,Uttar Pradesh,221003
+L00024,messy,"FLAT 653, 7TH FL ASHOK RD DEEP GARDEN AHMEDABAD AHMEDABAD GUJARAT 380003",Flat 653,7th Floor,,Ashok Road,Deep Garden,,Ahmedabad,Ahmedabad,Gujarat,380003
+L00025,full,"H.No. 6/23, Shanti Society, Cedar Lane, Mayur Garden, Raipur, Raipur, Chhattisgarh - 492003",H.No. 6/23,,Shanti Society,Cedar Lane,Mayur Garden,,Raipur,Raipur,Chhattisgarh,492003
+L00026,compact,"H.No. 53/16, Kamal Towers, Next to Blue Hospital, Indore, Indore, MP 452001",H.No. 53/16,,Kamal Towers,,,Next to Blue Hospital,Indore,Indore,Madhya Pradesh,452001
+L00027,pin_first,"PIN 302015, House No. 409, Govind Villa, Maple Main Road, Jaipur, Jaipur, Rajasthan",House No. 409,,Govind Villa,Maple Main Road,,,Jaipur,Jaipur,Rajasthan,302015
+L00028,messy,shyam apts vikas path village krishnapur beside patel hospital delhi south delhi delhi 110024,,,Shyam Apartments,Vikas Path,Village Krishnapur,Beside Patel Hospital,Delhi,South Delhi,Delhi,110024
+L00029,full,"House No. 373, Yamuna Enclave, Tulsi Lane, Vinoba Enclave Phase 3, Raipur, Raipur, Chhattisgarh - 492001",House No. 373,,Yamuna Enclave,Tulsi Lane,Vinoba Enclave Phase 3,,Raipur,Raipur,Chhattisgarh,492001
+L00030,compact,"Netaji Enclave, Anand Street, Vinoba Enclave Phase 4, Opposite Emerald Metro Station, Ludhiana, Ludhiana, PB 141007",,,Netaji Enclave,Anand Street,Vinoba Enclave Phase 4,Opposite Emerald Metro Station,Ludhiana,Ludhiana,Punjab,141007
+L00031,pin_first,"PIN 121002, H.No. 12/16, 1th Cross Road, Hari Enclave Phase 4, Faridabad, Faridabad, Haryana",H.No. 12/16,,,1th Cross Road,Hari Enclave Phase 4,,Faridabad,Faridabad,Haryana,121002
+L00032,messy,maple residency kamal path village hilltoppur opp lakshmi metro station mysuru mysuru karnataka 570007,,,Maple Residency,Kamal Path,Village Hilltoppur,Opposite Lakshmi Metro Station,Mysuru,Mysuru,Karnataka,570007
+L00033,full,"Beside Sunrise Bus Stand, Ranchi, Ranchi, Jharkhand - 834009",,,,,,Beside Sunrise Bus Stand,Ranchi,Ranchi,Jharkhand,834009
+L00034,compact,"Shanti Main Road, Village Rosepur, Behind Harmony Temple, Bengaluru, Bengaluru Urban, KA 560058",,,,Shanti Main Road,Village Rosepur,Behind Harmony Temple,Bengaluru,Bengaluru Urban,Karnataka,560058
+L00035,pin_first,"PIN 190010, H.No. 41/35, Malviya Residency, 7th Cross Road, Yamuna Extension Phase 4, Srinagar, Srinagar, Jammu and Kashmir",H.No. 41/35,,Malviya Residency,7th Cross Road,Yamuna Extension Phase 4,,Srinagar,Srinagar,Jammu and Kashmir,190010
+L00036,messy,"flat 878, 7th fl orchid path village ramapur amritsar amritsar punjab 143004",Flat 878,7th Floor,,Orchid Path,Village Ramapur,,Amritsar,Amritsar,Punjab,143004
+L00037,full,"C-120, Chandra Nagar Phase 4, Next to Nirmal Temple, Bhubaneswar, Khordha, Odisha - 751001",C-120,,,,Chandra Nagar Phase 4,Next to Nirmal Temple,Bhubaneswar,Khordha,Odisha,751001
+L00038,compact,"335/C, Pearl Street, Udaipur, Udaipur, RJ 313004",335/C,,,Pearl Street,,,Udaipur,Udaipur,Rajasthan,313004
+L00039,pin_first,"PIN 530004, Govind Villa, Sector 64, Near Malviya School, Visakhapatnam, Visakhapatnam, Andhra Pradesh",,,Govind Villa,,Sector 64,Near Malviya School,Visakhapatnam,Visakhapatnam,Andhra Pradesh,530004
+L00040,messy,golden marg sector 42 prayagraj prayagraj uttar pradesh 211016,,,,Golden Marg,Sector 42,,Prayagraj,Prayagraj,Uttar Pradesh,211016
+L00041,full,"G-184, Shanti Apartments, Village Lakshmipur, Delhi, South Delhi, Delhi - 110036",G-184,,Shanti Apartments,,Village Lakshmipur,,Delhi,South Delhi,Delhi,110036
+L00042,compact,"F-18, Rose Road, Block F, Lakeview Puram, Opposite Crystal Park, Mysuru, Mysuru, KA 570026",F-18,,,Rose Road,"Block F, Lakeview Puram",Opposite Crystal Park,Mysuru,Mysuru,Karnataka,570026
+L00043,pin_first,"PIN 380040, Subhash Street, Near Sunder Metro Station, Ahmedabad, Ahmedabad, Gujarat",,,,Subhash Street,,Near Sunder Metro Station,Ahmedabad,Ahmedabad,Gujarat,380040
+L00044,messy,F-8 VINOBA RESIDENCY SHYAM STREET VILLAGE SUNDERPUR JODHPUR JODHPUR RAJASTHAN 342013,F-8,,Vinoba Residency,Shyam Street,Village Sunderpur,,Jodhpur,Jodhpur,Rajasthan,342013
+L00045,full,"H-143, Riverside Garden Phase 1, Opposite Maple Park, Ludhiana, Ludhiana, Punjab - 141002",H-143,,,,Riverside Garden Phase 1,Opposite Maple Park,Ludhiana,Ludhiana,Punjab,141002
+L00046,compact,"Sapphire Heights, Yamuna Street, Block C, Shiv Colony, Opposite Vikas Temple, Jodhpur, Jodhpur, RJ 342005",,,Sapphire Heights,Yamuna Street,"Block C, Shiv Colony",Opposite Vikas Temple,Jodhpur,Jodhpur,Rajasthan,342005
+L00047,pin_first,"PIN 530045, House No. 757, Sapphire Enclave, 7th Cross Road, Block B, Tulsi Nagar, Visakhapatnam, Visakhapatnam, Andhra Pradesh",House No. 757,,Sapphire Enclave,7th Cross Road,"Block B, Tulsi Nagar",,Visakhapatnam,Visakhapatnam,Andhra Pradesh,530045
+L00048,messy,"flat 567 laxmi society surya path block b, ganga vihar prayagraj prayagraj uttar pradesh 211009",Flat 567,,Laxmi Society,Surya Path,"Block B, Ganga Vihar",,Prayagraj,Prayagraj,Uttar Pradesh,211009
+L00049,full,"Flat 156, Tulsi Apartments, Rama Lane, Tulsi Garden Phase 4, Beside Gandhi Mall, Lucknow, Lucknow, Uttar Pradesh - 226013",Flat 156,,Tulsi Apartments,Rama Lane,Tulsi Garden Phase 4,Beside Gandhi Mall,Lucknow,Lucknow,Uttar Pradesh,226013
+L00050,compact,"Plot 170, Sardar Residency, 14th Cross Road, Village Meadowpur, Opposite Surya Park, Varanasi, Varanasi, UP 221004",Plot 170,,Sardar Residency,14th Cross Road,Village Meadowpur,Opposite Surya Park,Varanasi,Varanasi,Uttar Pradesh,221004
+L00051,pin_first,"PIN 395008, House No. 947, Prem Towers, Malviya Street, Opposite Vijay Mall, Surat, Surat, Gujarat",House No. 947,,Prem Towers,Malviya Street,,Opposite Vijay Mall,Surat,Surat,Gujarat,395008
+L00052,messy,706/C HARMONY NAGAR PHASE 1 MYSURU MYSURU KARNATAKA 570010,706/C,,,,Harmony Nagar Phase 1,,Mysuru,Mysuru,Karnataka,570010
+L00053,full,"House No. 985, Sector 69, Coimbatore, Coimbatore, Tamil Nadu - 641017",House No. 985,,,,Sector 69,,Coimbatore,Coimbatore,Tamil Nadu,641017
+L00054,compact,"939/C, Skyline Society, Chandigarh, Chandigarh, CH 160031",939/C,,Skyline Society,,,,Chandigarh,Chandigarh,Chandigarh,160031
+L00055,pin_first,"PIN 452011, Flat 879, 6th Floor, Cedar Society, Jawahar Vihar Phase 3, Next to Emerald Bus Stand, Indore, Indore, Madhya Pradesh",Flat 879,6th Floor,Cedar Society,,Jawahar Vihar Phase 3,Next to Emerald Bus Stand,Indore,Indore,Madhya Pradesh,452011
+L00056,messy,"house no. 531 jasmine society 9th cross rd block d, rose nagar beside sardar park new delhi new delhi delhi 110060",House No. 531,,Jasmine Society,9th Cross Road,"Block D, Rose Nagar",Beside Sardar Park,New Delhi,New Delhi,Delhi,110060
+L00057,full,"Flat 231, 27th Cross Road, Block E, Subhash Enclave, Bengaluru, Bengaluru Urban, Karnataka - 560002",Flat 231,,,27th Cross Road,"Block E, Subhash Enclave",,Bengaluru,Bengaluru Urban,Karnataka,560002
+L00058,compact,"Flat 393, Emerald Society, Green Garden Phase 3, Kolkata, Kolkata, WB 700032",Flat 393,,Emerald Society,,Green Garden Phase 3,,Kolkata,Kolkata,West Bengal,700032
+L00059,pin_first,"PIN 395005, Next to Blue Hospital, Surat, Surat, Gujarat",,,,,,Next to Blue Hospital,Surat,Surat,Gujarat,395005
+L00060,messy,956/C SAI GARDEN PHASE 4 NEXT TO LOTUS METRO STATION BENGALURU BENGALURU URBAN KARNATAKA 560098,956/C,,,,Sai Garden Phase 4,Next to Lotus Metro Station,Bengaluru,Bengaluru Urban,Karnataka,560098
+L00061,full,"Flat 130, 1st Floor, Village Lakeviewpur, Opposite Cedar Bus Stand, Thiruvananthapuram, Thiruvananthapuram, Kerala - 695010",Flat 130,1st Floor,,,Village Lakeviewpur,Opposite Cedar Bus Stand,Thiruvananthapuram,Thiruvananthapuram,Kerala,695010
+L00062,compact,"Plot 87, 11th Cross Road, Thiruvananthapuram, Thiruvananthapuram, KL 695010",Plot 87,,,11th Cross Road,,,Thiruvananthapuram,Thiruvananthapuram,Kerala,695010
+L00063,pin_first,"PIN 422006, 894/A, Surya Marg, Kailash Garden Phase 1, Nashik, Nashik, Maharashtra",894/A,,,Surya Marg,Kailash Garden Phase 1,,Nashik,Nashik,Maharashtra,422006
+L00064,messy,GANDHI HEIGHTS SHANTI LANE NEHRU COLONY NEXT TO SARDAR METRO STATION PANAJI NORTH GOA GOA 403003,,,Gandhi Heights,Shanti Lane,Nehru Colony,Next to Sardar Metro Station,Panaji,North Goa,Goa,403003
+L00065,full,"Plot 118, Ashok Villa, Mayur Road, Block E, Tulsi Puram, Gurugram, Gurugram, Haryana - 122008",Plot 118,,Ashok Villa,Mayur Road,"Block E, Tulsi Puram",,Gurugram,Gurugram,Haryana,122008
+L00066,compact,"Plot 51, Royal Extension Phase 3, Panaji, North Goa, GA 403003",Plot 51,,,,Royal Extension Phase 3,,Panaji,North Goa,Goa,403003
+L00067,pin_first,"PIN 395001, Ganga Lane, Block G, Sai Extension, Opposite Patel Mall, Surat, Surat, Gujarat",,,,Ganga Lane,"Block G, Sai Extension",Opposite Patel Mall,Surat,Surat,Gujarat,395001
+L00068,messy,"FLAT 317, 5TH FL BLOCK C, PEARL COLONY BESIDE SILVER MALL UDAIPUR UDAIPUR RAJASTHAN 313002",Flat 317,5th Floor,,,"Block C, Pearl Colony",Beside Silver Mall,Udaipur,Udaipur,Rajasthan,313002
+L00069,full,"991/C, 3th Cross Road, Palm Garden, Ahmedabad, Ahmedabad, Gujarat - 380054",991/C,,,3th Cross Road,Palm Garden,,Ahmedabad,Ahmedabad,Gujarat,380054
+L00070,compact,"Lakshmi Towers, Shyam Lane, Block A, Sai Enclave, Beside Vinoba Mall, Nagpur, Nagpur, MH 440006",,,Lakshmi Towers,Shyam Lane,"Block A, Sai Enclave",Beside Vinoba Mall,Nagpur,Nagpur,Maharashtra,440006
+L00071,pin_first,"PIN 302005, 932/C, 2th Cross Road, Krishna Nagar Phase 2, Jaipur, Jaipur, Rajasthan",932/C,,,2th Cross Road,Krishna Nagar Phase 2,,Jaipur,Jaipur,Rajasthan,302005
+L00072,messy,"C-107 BLOCK A, GOLDEN COLONY PRAYAGRAJ PRAYAGRAJ UTTAR PRADESH 211013",C-107,,,,"Block A, Golden Colony",,Prayagraj,Prayagraj,Uttar Pradesh,211013
+L00073,full,"Royal Apartments, 4th Cross Road, Near Raj Park, Nagpur, Nagpur, Maharashtra - 440007",,,Royal Apartments,4th Cross Road,,Near Raj Park,Nagpur,Nagpur,Maharashtra,440007
+L00074,compact,"Yamuna Residency, Beside Rajendra Mall, Kochi, Ernakulam, KL 682039",,,Yamuna Residency,,,Beside Rajendra Mall,Kochi,Ernakulam,Kerala,682039
+L00075,pin_first,"PIN 143002, Flat 808, 2nd Floor, Krishna Puram, Amritsar, Amritsar, Punjab",Flat 808,2nd Floor,,,Krishna Puram,,Amritsar,Amritsar,Punjab,143002
+L00076,messy,house no. 603 netaji heights sapphire rd riverside garden phase 3 prayagraj prayagraj uttar pradesh 211001,House No. 603,,Netaji Heights,Sapphire Road,Riverside Garden Phase 3,,Prayagraj,Prayagraj,Uttar Pradesh,211001
+L00077,full,"Crystal Heights, Gandhi Path, Near Rose Park, Guwahati, Kamrup Metropolitan, Assam - 781015",,,Crystal Heights,Gandhi Path,,Near Rose Park,Guwahati,Kamrup Metropolitan,Assam,781015
+L00078,compact,"Mahavir Apartments, Vinoba Path, Next to Ivory Mall, Patna, Patna, BR 800003",,,Mahavir Apartments,Vinoba Path,,Next to Ivory Mall,Patna,Patna,Bihar,800003
+L00079,pin_first,"PIN 492002, Raj Towers, Green Path, Sector 81, Behind Golden School, Raipur, Raipur, Chhattisgarh",,,Raj Towers,Green Path,Sector 81,Behind Golden School,Raipur,Raipur,Chhattisgarh,492002
+L00080,messy,"flat 96, ground fl golden villa yamuna main rd block g, sunrise garden shimla shimla himachal pradesh 171008",Flat 96,Ground Floor,Golden Villa,Yamuna Main Road,"Block G, Sunrise Garden",,Shimla,Shimla,Himachal Pradesh,171008
+L00081,full,"Flat 592, 7th Floor, 28th Cross Road, Sector 72, Surat, Surat, Gujarat - 395010",Flat 592,7th Floor,,28th Cross Road,Sector 72,,Surat,Surat,Gujarat,395010
+L00082,compact,"Flat 624, 23th Cross Road, Raipur, Raipur, CG 492014",Flat 624,,,23th Cross Road,,,Raipur,Raipur,Chhattisgarh,492014
+L00083,pin_first,"PIN 411001, Flat 580, Ground Floor, Lotus Path, Golden Vihar, Pune, Pune, Maharashtra",Flat 580,Ground Floor,,Lotus Path,Golden Vihar,,Pune,Pune,Maharashtra,411001
+L00084,messy,"flat 160, 7th fl ganga society pearl vihar phase 2 mysuru mysuru karnataka 570020",Flat 160,7th Floor,Ganga Society,,Pearl Vihar Phase 2,,Mysuru,Mysuru,Karnataka,570020
+L00085,full,"540/C, Palm Enclave, Raj Marg, Near Anand Metro Station, Raipur, Raipur, Chhattisgarh - 492002",540/C,,Palm Enclave,Raj Marg,,Near Anand Metro Station,Raipur,Raipur,Chhattisgarh,492002
+L00086,compact,"House No. 513, Durga Enclave Phase 1, Raipur, Raipur, CG 492003",House No. 513,,,,Durga Enclave Phase 1,,Raipur,Raipur,Chhattisgarh,492003
+L00087,pin_first,"PIN 226028, G-182, Vinoba Marg, Lucknow, Lucknow, Uttar Pradesh",G-182,,,Vinoba Marg,,,Lucknow,Lucknow,Uttar Pradesh,226028
+L00088,messy,"FLAT 250, 4TH FL MAPLE ENCLAVE HARI EXTENSION PANAJI NORTH GOA GOA 403003",Flat 250,4th Floor,Maple Enclave,,Hari Extension,,Panaji,North Goa,Goa,403003
+L00089,full,"Flat 242, 2nd Floor, Shiv Residency, Jasmine Enclave, Ludhiana, Ludhiana, Punjab - 141013",Flat 242,2nd Floor,Shiv Residency,,Jasmine Enclave,,Ludhiana,Ludhiana,Punjab,141013
+L00090,compact,"Behind Malviya Metro Station, Chennai, Chennai, TN 600115",,,,,,Behind Malviya Metro Station,Chennai,Chennai,Tamil Nadu,600115
+L00091,pin_first,"PIN 226016, Plot 204, Gandhi Heights, Riverside Road, Block A, Jawahar Extension, Lucknow, Lucknow, Uttar Pradesh",Plot 204,,Gandhi Heights,Riverside Road,"Block A, Jawahar Extension",,Lucknow,Lucknow,Uttar Pradesh,226016
+L00092,messy,"flat 461, 3rd fl malviya rd block f, indira extension nashik nashik maharashtra 422008",Flat 461,3rd Floor,,Malviya Road,"Block F, Indira Extension",,Nashik,Nashik,Maharashtra,422008
+L00093,full,"Block D, Cedar Garden, Beside Ganga Bus Stand, Srinagar, Srinagar, Jammu and Kashmir - 190015",,,,,"Block D, Cedar Garden",Beside Ganga Bus Stand,Srinagar,Srinagar,Jammu and Kashmir,190015
+L00094,compact,"H.No. 13/36, Malviya Street, Blue Vihar, Kochi, Ernakulam, KL 682042",H.No. 13/36,,,Malviya Street,Blue Vihar,,Kochi,Ernakulam,Kerala,682042
+L00095,pin_first,"PIN 403006, Flat 318, 23th Cross Road, Panaji, North Goa, Goa",Flat 318,,,23th Cross Road,,,Panaji,North Goa,Goa,403006
+L00096,messy,F-5 NIRMAL RESIDENCY PATEL MARG BEHIND KAILASH MALL SHIMLA SHIMLA HIMACHAL PRADESH 171009,F-5,,Nirmal Residency,Patel Marg,,Behind Kailash Mall,Shimla,Shimla,Himachal Pradesh,171009
+L00097,full,"Mayur Colony, Beside Nehru Park, Hyderabad, Hyderabad, Telangana - 500005",,,,,Mayur Colony,Beside Nehru Park,Hyderabad,Hyderabad,Telangana,500005
+L00098,compact,"House No. 993, Surya Villa, Village Sardarpur, Next to Patel Hospital, Patna, Patna, BR 800002",House No. 993,,Surya Villa,,Village Sardarpur,Next to Patel Hospital,Patna,Patna,Bihar,800002
+L00099,pin_first,"PIN 171010, Surya Villa, Mayur Marg, Behind Ganga Park, Shimla, Shimla, Himachal Pradesh",,,Surya Villa,Mayur Marg,,Behind Ganga Park,Shimla,Shimla,Himachal Pradesh,171010
+L00100,messy,FLAT 729 SUBHASH PATH NEXT TO JAWAHAR SCHOOL KOLKATA KOLKATA WEST BENGAL 700048,Flat 729,,,Subhash Path,,Next to Jawahar School,Kolkata,Kolkata,West Bengal,700048
+L00101,full,"Flat 406, 1st Floor, 30th Cross Road, Block G, Mahavir Colony, Next to Madhav Bus Stand, Pune, Pune, Maharashtra - 411060",Flat 406,1st Floor,,30th Cross Road,"Block G, Mahavir Colony",Next to Madhav Bus Stand,Pune,Pune,Maharashtra,411060
+L00102,compact,"Flat 928, Shiv Residency, Sapphire Path, Block B, Tulsi Nagar, Next to Lakeview Temple, Srinagar, Srinagar, JK 190016",Flat 928,,Shiv Residency,Sapphire Path,"Block B, Tulsi Nagar",Next to Lakeview Temple,Srinagar,Srinagar,Jammu and Kashmir,190016
+L00103,pin_first,"PIN 282008, Flat 648, 2nd Floor, 12th Cross Road, Nirmal Puram Phase 1, Agra, Agra, Uttar Pradesh",Flat 648,2nd Floor,,12th Cross Road,Nirmal Puram Phase 1,,Agra,Agra,Uttar Pradesh,282008
+L00104,messy,sector 100 nagpur nagpur maharashtra 440005,,,,,Sector 100,,Nagpur,Nagpur,Maharashtra,440005
+L00105,full,"Flat 366, 1st Floor, Block B, Durga Vihar, Nashik, Nashik, Maharashtra - 422006",Flat 366,1st Floor,,,"Block B, Durga Vihar",,Nashik,Nashik,Maharashtra,422006
+L00106,compact,"Madhav Nagar, Next to Deep Hospital, Thiruvananthapuram, Thiruvananthapuram, KL 695012",,,,,Madhav Nagar,Next to Deep Hospital,Thiruvananthapuram,Thiruvananthapuram,Kerala,695012
+L00107,pin_first,"PIN 141001, Palm Lane, Sector 49, Near Yamuna Hospital, Ludhiana, Ludhiana, Punjab",,,,Palm Lane,Sector 49,Near Yamuna Hospital,Ludhiana,Ludhiana,Punjab,141001
+L00108,messy,H-99 NIRMAL TOWERS VILLAGE SUBHASHPUR AGRA AGRA UTTAR PRADESH 282006,H-99,,Nirmal Towers,,Village Subhashpur,,Agra,Agra,Uttar Pradesh,282006
+L00109,full,"Flat 559, 4th Floor, Kamal Apartments, Sunrise Marg, Block D, Durga Puram, Kanpur, Kanpur Nagar, Uttar Pradesh - 208014",Flat 559,4th Floor,Kamal Apartments,Sunrise Marg,"Block D, Durga Puram",,Kanpur,Kanpur Nagar,Uttar Pradesh,208014
+L00110,compact,"Gandhi Apartments, Village Mayurpur, Pune, Pune, MH 411040",,,Gandhi Apartments,,Village Mayurpur,,Pune,Pune,Maharashtra,411040
+L00111,pin_first,"PIN 122015, Flat 242, 6th Floor, Riverside Vihar, Gurugram, Gurugram, Haryana",Flat 242,6th Floor,,,Riverside Vihar,,Gurugram,Gurugram,Haryana,122015
+L00112,messy,h.no. 51/21 24th cross rd village orchidpur lucknow lucknow uttar pradesh 226019,H.No. 51/21,,,24th Cross Road,Village Orchidpur,,Lucknow,Lucknow,Uttar Pradesh,226019
+L00113,full,"Plot 178, 28th Cross Road, Harmony Nagar, Udaipur, Udaipur, Rajasthan - 313004",Plot 178,,,28th Cross Road,Harmony Nagar,,Udaipur,Udaipur,Rajasthan,313004
+L00114,compact,"Flat 564, Silver Extension, Opposite Madhav School, Mumbai, Mumbai City, MH 400086",Flat 564,,,,Silver Extension,Opposite Madhav School,Mumbai,Mumbai City,Maharashtra,400086
+L00115,pin_first,"PIN 751001, H.No. 60/36, Jawahar Apartments, Garden Lane, Hari Colony Phase 3, Bhubaneswar, Khordha, Odisha",H.No. 60/36,,Jawahar Apartments,Garden Lane,Hari Colony Phase 3,,Bhubaneswar,Khordha,Odisha,751001
+L00116,messy,nirmal villa sector 32 behind nehru school patna patna bihar 800015,,,Nirmal Villa,,Sector 32,Behind Nehru School,Patna,Patna,Bihar,800015
+L00117,full,"Plot 217, Prem Society, Block E, Jawahar Extension, Srinagar, Srinagar, Jammu and Kashmir - 190008",Plot 217,,Prem Society,,"Block E, Jawahar Extension",,Srinagar,Srinagar,Jammu and Kashmir,190008
+L00118,compact,"H.No. 73/3, 21th Cross Road, Opposite Pearl Mall, Chennai, Chennai, TN 600040",H.No. 73/3,,,21th Cross Road,,Opposite Pearl Mall,Chennai,Chennai,Tamil Nadu,600040
+L00119,pin_first,"PIN 682002, Plot 165, Maple Street, Sector 41, Kochi, Ernakulam, Kerala",Plot 165,,,Maple Street,Sector 41,,Kochi,Ernakulam,Kerala,682002
+L00120,messy,"flat 321, 5th fl block e, kamal vihar nr subhash metro station kolkata kolkata west bengal 700060",Flat 321,5th Floor,,,"Block E, Kamal Vihar",Near Subhash Metro Station,Kolkata,Kolkata,West Bengal,700060
+L00121,full,"G-64, Varanasi, Varanasi, Uttar Pradesh - 221001",G-64,,,,,,Varanasi,Varanasi,Uttar Pradesh,221001
+L00122,compact,"Emerald Towers, Bharti Road, Opposite Raj Mall, Mumbai, Mumbai City, MH 400025",,,Emerald Towers,Bharti Road,,Opposite Raj Mall,Mumbai,Mumbai City,Maharashtra,400025
+L00123,pin_first,"PIN 411004, 612/D, Ashok Villa, 9th Cross Road, Silver Nagar Phase 4, Beside Patel Hospital, Pune, Pune, Maharashtra",612/D,,Ashok Villa,9th Cross Road,Silver Nagar Phase 4,Beside Patel Hospital,Pune,Pune,Maharashtra,411004
+L00124,messy,783/C KAILASH ENCLAVE BENGALURU BENGALURU URBAN KARNATAKA 560037,783/C,,,,Kailash Enclave,,Bengaluru,Bengaluru Urban,Karnataka,560037
+L00125,full,"Emerald Towers, 5th Cross Road, Crystal Enclave Phase 2, Beside Madhav Hospital, Bengaluru, Bengaluru Urban, Karnataka - 560047",,,Emerald Towers,5th Cross Road,Crystal Enclave Phase 2,Beside Madhav Hospital,Bengaluru,Bengaluru Urban,Karnataka,560047
+L00126,compact,"Plot 152, Emerald Enclave, Meadow Road, Sector 107, Madurai, Madurai, TN 625011",Plot 152,,Emerald Enclave,Meadow Road,Sector 107,,Madurai,Madurai,Tamil Nadu,625011
+L00127,pin_first,"PIN 403006, 272/B, 21th Cross Road, Mahavir Garden Phase 2, Near Patel Temple, Panaji, North Goa, Goa",272/B,,,21th Cross Road,Mahavir Garden Phase 2,Near Patel Temple,Panaji,North Goa,Goa,403006
+L00128,messy,D-106 SECTOR 36 PATNA PATNA BIHAR 800011,D-106,,,,Sector 36,,Patna,Patna,Bihar,800011
+L00129,full,"H.No. 23/30, Shyam Lane, Sunder Extension, Behind Surya Park, Dehradun, Dehradun, Uttarakhand - 248123",H.No. 23/30,,,Shyam Lane,Sunder Extension,Behind Surya Park,Dehradun,Dehradun,Uttarakhand,248123
+L00130,compact,"Blue Enclave, Near Lotus Metro Station, Amritsar, Amritsar, PB 143006",,,Blue Enclave,,,Near Lotus Metro Station,Amritsar,Amritsar,Punjab,143006
+L00131,pin_first,"PIN 411062, Durga Heights, Shiv Puram Phase 4, Beside Subhash Mall, Pune, Pune, Maharashtra",,,Durga Heights,,Shiv Puram Phase 4,Beside Subhash Mall,Pune,Pune,Maharashtra,411062
+L00132,messy,HOUSE NO. 249 SAPPHIRE RESIDENCY YAMUNA PURAM PHASE 4 OPP ANAND MALL PANAJI NORTH GOA GOA 403003,House No. 249,,Sapphire Residency,,Yamuna Puram Phase 4,Opposite Anand Mall,Panaji,North Goa,Goa,403003
+L00133,full,"Surya Street, Sector 23, Opposite Deep School, Faridabad, Faridabad, Haryana - 121007",,,,Surya Street,Sector 23,Opposite Deep School,Faridabad,Faridabad,Haryana,121007
+L00134,compact,"Palm Villa, Tilak Road, Village Kamalpur, Indore, Indore, MP 452006",,,Palm Villa,Tilak Road,Village Kamalpur,,Indore,Indore,Madhya Pradesh,452006
+L00135,pin_first,"PIN 400605, 911/B, 4th Cross Road, Shiv Puram Phase 2, Behind Tilak Mall, Thane, Thane, Maharashtra",911/B,,,4th Cross Road,Shiv Puram Phase 2,Behind Tilak Mall,Thane,Thane,Maharashtra,400605
+L00136,messy,G-132 MAPLE SOCIETY GARDEN STREET NEXT TO SARDAR METRO STATION SHIMLA SHIMLA HIMACHAL PRADESH 171004,G-132,,Maple Society,Garden Street,,Next to Sardar Metro Station,Shimla,Shimla,Himachal Pradesh,171004
+L00137,full,"Flat 268, 10th Cross Road, Village Vijaypur, Thane, Thane, Maharashtra - 400605",Flat 268,,,10th Cross Road,Village Vijaypur,,Thane,Thane,Maharashtra,400605
+L00138,compact,"House No. 225, Golden Path, Raj Garden Phase 2, Kochi, Ernakulam, KL 682019",House No. 225,,,Golden Path,Raj Garden Phase 2,,Kochi,Ernakulam,Kerala,682019
+L00139,pin_first,"PIN 641006, H.No. 10/37, Ivory Residency, 11th Cross Road, Coimbatore, Coimbatore, Tamil Nadu",H.No. 10/37,,Ivory Residency,11th Cross Road,,,Coimbatore,Coimbatore,Tamil Nadu,641006
+L00140,messy,EMERALD TOWERS VILLAGE PEARLPUR NR HILLTOP PARK SHIMLA SHIMLA HIMACHAL PRADESH 171004,,,Emerald Towers,,Village Pearlpur,Near Hilltop Park,Shimla,Shimla,Himachal Pradesh,171004
+L00141,full,"Flat 764, 1st Floor, Hari Apartments, 29th Cross Road, Deep Vihar Phase 4, Opposite Pearl Hospital, Delhi, South Delhi, Delhi - 110042",Flat 764,1st Floor,Hari Apartments,29th Cross Road,Deep Vihar Phase 4,Opposite Pearl Hospital,Delhi,South Delhi,Delhi,110042
+L00142,compact,"Madhav Main Road, Beside Palm Mall, Nashik, Nashik, MH 422008",,,,Madhav Main Road,,Beside Palm Mall,Nashik,Nashik,Maharashtra,422008
+L00143,pin_first,"PIN 211008, Village Sunrisepur, Opposite Shanti Metro Station, Prayagraj, Prayagraj, Uttar Pradesh",,,,,Village Sunrisepur,Opposite Shanti Metro Station,Prayagraj,Prayagraj,Uttar Pradesh,211008
+L00144,messy,"flat 33, ground fl 20th cross rd village gangapur nr maple metro station pune pune maharashtra 411010",Flat 33,Ground Floor,,20th Cross Road,Village Gangapur,Near Maple Metro Station,Pune,Pune,Maharashtra,411010
+L00145,full,"Plot 60, Village Vinobapur, Opposite Crystal School, Amritsar, Amritsar, Punjab - 143001",Plot 60,,,,Village Vinobapur,Opposite Crystal School,Amritsar,Amritsar,Punjab,143001
+L00146,compact,"Flat 642, Ground Floor, Indore, Indore, MP 452010",Flat 642,Ground Floor,,,,,Indore,Indore,Madhya Pradesh,452010
+L00147,pin_first,"PIN 500041, Tulsi Towers, Sardar Marg, Hilltop Nagar, Next to Sapphire School, Hyderabad, Hyderabad, Telangana",,,Tulsi Towers,Sardar Marg,Hilltop Nagar,Next to Sapphire School,Hyderabad,Hyderabad,Telangana,500041
+L00148,messy,H.NO. 83/6 GANGA VIHAR NASHIK NASHIK MAHARASHTRA 422004,H.No. 83/6,,,,Ganga Vihar,,Nashik,Nashik,Maharashtra,422004
+L00149,full,"House No. 491, Yamuna Heights, Lakshmi Puram, Noida, Gautam Buddha Nagar, Uttar Pradesh - 201302",House No. 491,,Yamuna Heights,,Lakshmi Puram,,Noida,Gautam Buddha Nagar,Uttar Pradesh,201302
+L00150,compact,"Vinoba Street, Village Royalpur, Behind Emerald Metro Station, Kolkata, Kolkata, WB 700032",,,,Vinoba Street,Village Royalpur,Behind Emerald Metro Station,Kolkata,Kolkata,West Bengal,700032
+L00151,pin_first,"PIN 834002, Golden Vihar, Beside Rama Park, Ranchi, Ranchi, Jharkhand",,,,,Golden Vihar,Beside Rama Park,Ranchi,Ranchi,Jharkhand,834002
+L00152,messy,E-40 SAI TOWERS GREEN STREET GURUGRAM GURUGRAM HARYANA 122001,E-40,,Sai Towers,Green Street,,,Gurugram,Gurugram,Haryana,122001
+L00153,full,"H.No. 22/9, Gandhi Lane, Sector 13, Bhubaneswar, Khordha, Odisha - 751015",H.No. 22/9,,,Gandhi Lane,Sector 13,,Bhubaneswar,Khordha,Odisha,751015
+L00154,compact,"Malviya Apartments, Gandhi Lane, Village Gardenpur, Near Anand Mall, Indore, Indore, MP 452005",,,Malviya Apartments,Gandhi Lane,Village Gardenpur,Near Anand Mall,Indore,Indore,Madhya Pradesh,452005
+L00155,pin_first,"PIN 560053, Plot 138, Skyline Marg, Sector 135, Opposite Sapphire Hospital, Bengaluru, Bengaluru Urban, Karnataka",Plot 138,,,Skyline Marg,Sector 135,Opposite Sapphire Hospital,Bengaluru,Bengaluru Urban,Karnataka,560053
+L00156,messy,maple towers rama street sector 9 next to lotus mall pune pune maharashtra 411018,,,Maple Towers,Rama Street,Sector 9,Next to Lotus Mall,Pune,Pune,Maharashtra,411018
+L00157,full,"Skyline Society, Sector 136, Kochi, Ernakulam, Kerala - 682001",,,Skyline Society,,Sector 136,,Kochi,Ernakulam,Kerala,682001
+L00158,compact,"Hari Main Road, Jaipur, Jaipur, RJ 302014",,,,Hari Main Road,,,Jaipur,Jaipur,Rajasthan,302014
+L00159,pin_first,"PIN 570022, H.No. 3/14, Hari Vihar Phase 2, Mysuru, Mysuru, Karnataka",H.No. 3/14,,,,Hari Vihar Phase 2,,Mysuru,Mysuru,Karnataka,570022
+L00160,messy,madhav main rd village bluepur next to sai bus stand mysuru mysuru karnataka 570027,,,,Madhav Main Road,Village Bluepur,Next to Sai Bus Stand,Mysuru,Mysuru,Karnataka,570027
+L00161,full,"F-8, Royal Extension, Coimbatore, Coimbatore, Tamil Nadu - 641050",F-8,,,,Royal Extension,,Coimbatore,Coimbatore,Tamil Nadu,641050
+L00162,compact,"Shanti Main Road, Block B, Lotus Puram, Opposite Orchid Hospital, Raipur, Raipur, CG 492003",,,,Shanti Main Road,"Block B, Lotus Puram",Opposite Orchid Hospital,Raipur,Raipur,Chhattisgarh,492003
+L00163,pin_first,"PIN 440007, Plot 114, Subhash Apartments, 15th Cross Road, Village Cedarpur, Near Royal Mall, Nagpur, Nagpur, Maharashtra",Plot 114,,Subhash Apartments,15th Cross Road,Village Cedarpur,Near Royal Mall,Nagpur,Nagpur,Maharashtra,440007
+L00164,messy,h.no. 50/1 orchid villa shanti lane nehru colony phase 3 next to mahavir temple kanpur kanpur nagar uttar pradesh 208020,H.No. 50/1,,Orchid Villa,Shanti Lane,Nehru Colony Phase 3,Next to Mahavir Temple,Kanpur,Kanpur Nagar,Uttar Pradesh,208020
+L00165,full,"Flat 370, Shanti Society, 4th Cross Road, Sector 102, Beside Lotus Bus Stand, Ahmedabad, Ahmedabad, Gujarat - 380027",Flat 370,,Shanti Society,4th Cross Road,Sector 102,Beside Lotus Bus Stand,Ahmedabad,Ahmedabad,Gujarat,380027
+L00166,compact,"Flat 308, 6th Floor, Prem Towers, Shanti Vihar Phase 4, Next to Silver Temple, Thane, Thane, MH 400608",Flat 308,6th Floor,Prem Towers,,Shanti Vihar Phase 4,Next to Silver Temple,Thane,Thane,Maharashtra,400608
+L00167,pin_first,"PIN 570007, Flat 699, 7th Floor, Block G, Govind Garden, Mysuru, Mysuru, Karnataka",Flat 699,7th Floor,,,"Block G, Govind Garden",,Mysuru,Mysuru,Karnataka,570007
+L00168,messy,PLOT 62 MALVIYA SOCIETY RIVERSIDE LANE IVORY GARDEN PHASE 4 INDORE INDORE MADHYA PRADESH 452016,Plot 62,,Malviya Society,Riverside Lane,Ivory Garden Phase 4,,Indore,Indore,Madhya Pradesh,452016
+L00169,full,"Flat 112, Durga Lane, Nagpur, Nagpur, Maharashtra - 440035",Flat 112,,,Durga Lane,,,Nagpur,Nagpur,Maharashtra,440035
+L00170,compact,"Ashok Apartments, Crystal Lane, Village Ramapur, Next to Hilltop Bus Stand, Bhopal, Bhopal, MP 462022",,,Ashok Apartments,Crystal Lane,Village Ramapur,Next to Hilltop Bus Stand,Bhopal,Bhopal,Madhya Pradesh,462022
+L00171,pin_first,"PIN 171010, Chandra Towers, Indira Road, Behind Vijay Hospital, Shimla, Shimla, Himachal Pradesh",,,Chandra Towers,Indira Road,,Behind Vijay Hospital,Shimla,Shimla,Himachal Pradesh,171010
+L00172,messy,"H.NO. 61/7 RIVERSIDE HEIGHTS 23TH CROSS RD BLOCK F, KAMAL PURAM RANCHI RANCHI JHARKHAND 834004",H.No. 61/7,,Riverside Heights,23th Cross Road,"Block F, Kamal Puram",,Ranchi,Ranchi,Jharkhand,834004
+L00173,full,"Flat 339, Nirmal Marg, Palm Nagar Phase 2, Jodhpur, Jodhpur, Rajasthan - 342009",Flat 339,,,Nirmal Marg,Palm Nagar Phase 2,,Jodhpur,Jodhpur,Rajasthan,342009
+L00174,compact,"House No. 211, Govind Enclave, Nirmal Street, Krishna Vihar Phase 4, Raipur, Raipur, CG 492007",House No. 211,,Govind Enclave,Nirmal Street,Krishna Vihar Phase 4,,Raipur,Raipur,Chhattisgarh,492007
+L00175,pin_first,"PIN 682021, B-90, Lakeview Enclave, Tulsi Lane, Vikas Nagar, Near Nirmal Hospital, Kochi, Ernakulam, Kerala",B-90,,Lakeview Enclave,Tulsi Lane,Vikas Nagar,Near Nirmal Hospital,Kochi,Ernakulam,Kerala,682021
+L00176,messy,c-148 nirmal towers nehru enclave opp vikas bus stand panaji north goa goa 403002,C-148,,Nirmal Towers,,Nehru Enclave,Opposite Vikas Bus Stand,Panaji,North Goa,Goa,403002
+L00177,full,"Patel Villa, Jasmine Path, Harmony Enclave Phase 2, Near Rama Hospital, Ghaziabad, Ghaziabad, Uttar Pradesh - 201012",,,Patel Villa,Jasmine Path,Harmony Enclave Phase 2,Near Rama Hospital,Ghaziabad,Ghaziabad,Uttar Pradesh,201012
+L00178,compact,"Plot 44, Jasmine Lane, Village Krishnapur, Beside Silver Mall, Noida, Gautam Buddha Nagar, UP 201305",Plot 44,,,Jasmine Lane,Village Krishnapur,Beside Silver Mall,Noida,Gautam Buddha Nagar,Uttar Pradesh,201305
+L00179,pin_first,"PIN 201308, B-189, Sector 116, Near Harmony Bus Stand, Noida, Gautam Buddha Nagar, Uttar Pradesh",B-189,,,,Sector 116,Near Harmony Bus Stand,Noida,Gautam Buddha Nagar,Uttar Pradesh,201308
+L00180,messy,H.NO. 91/40 7TH CROSS RD AGRA AGRA UTTAR PRADESH 282004,H.No. 91/40,,,7th Cross Road,,,Agra,Agra,Uttar Pradesh,282004
+L00181,full,"Flat 332, 9th Floor, Kailash Marg, Visakhapatnam, Visakhapatnam, Andhra Pradesh - 530018",Flat 332,9th Floor,,Kailash Marg,,,Visakhapatnam,Visakhapatnam,Andhra Pradesh,530018
+L00182,compact,"Laxmi Residency, Shanti Main Road, Subhash Puram, Next to Hari Park, Ghaziabad, Ghaziabad, UP 201009",,,Laxmi Residency,Shanti Main Road,Subhash Puram,Next to Hari Park,Ghaziabad,Ghaziabad,Uttar Pradesh,201009
+L00183,pin_first,"PIN 208013, Plot 178, Vinoba Lane, Sector 118, Kanpur, Kanpur Nagar, Uttar Pradesh",Plot 178,,,Vinoba Lane,Sector 118,,Kanpur,Kanpur Nagar,Uttar Pradesh,208013
+L00184,messy,"RAJ PATH BLOCK C, LAXMI EXTENSION PANAJI NORTH GOA GOA 403003",,,,Raj Path,"Block C, Laxmi Extension",,Panaji,North Goa,Goa,403003
+L00185,full,"17/A, Sunrise Marg, Shimla, Shimla, Himachal Pradesh - 171001",17/A,,,Sunrise Marg,,,Shimla,Shimla,Himachal Pradesh,171001
+L00186,compact,"Plot 24, Nehru Road, Block F, Sai Enclave, Thiruvananthapuram, Thiruvananthapuram, KL 695020",Plot 24,,,Nehru Road,"Block F, Sai Enclave",,Thiruvananthapuram,Thiruvananthapuram,Kerala,695020
+L00187,pin_first,"PIN 190004, 80/B, Ashok Main Road, Sector 109, Srinagar, Srinagar, Jammu and Kashmir",80/B,,,Ashok Main Road,Sector 109,,Srinagar,Srinagar,Jammu and Kashmir,190004
+L00188,messy,"flat 749, 5th fl mahavir nagar kolkata kolkata west bengal 700010",Flat 749,5th Floor,,,Mahavir Nagar,,Kolkata,Kolkata,West Bengal,700010
+L00189,full,"House No. 644, Raj Nagar Phase 1, Near Orchid Hospital, Thiruvananthapuram, Thiruvananthapuram, Kerala - 695011",House No. 644,,,,Raj Nagar Phase 1,Near Orchid Hospital,Thiruvananthapuram,Thiruvananthapuram,Kerala,695011
+L00190,compact,"Indira Residency, Surya Main Road, Block B, Crystal Extension, Next to Tilak Park, Raipur, Raipur, CG 492006",,,Indira Residency,Surya Main Road,"Block B, Crystal Extension",Next to Tilak Park,Raipur,Raipur,Chhattisgarh,492006
+L00191,pin_first,"PIN 201008, Flat 247, Hari Enclave, Vikas Marg, Village Pearlpur, Ghaziabad, Ghaziabad, Uttar Pradesh",Flat 247,,Hari Enclave,Vikas Marg,Village Pearlpur,,Ghaziabad,Ghaziabad,Uttar Pradesh,201008
+L00192,messy,sector 4 nr gandhi bus stand shimla shimla himachal pradesh 171003,,,,,Sector 4,Near Gandhi Bus Stand,Shimla,Shimla,Himachal Pradesh,171003
+L00193,full,"Maple Apartments, Sunder Nagar, Beside Rajendra Bus Stand, Surat, Surat, Gujarat - 395009",,,Maple Apartments,,Sunder Nagar,Beside Rajendra Bus Stand,Surat,Surat,Gujarat,395009
+L00194,compact,"Flat 318, Sector 112, Beside Gandhi Hospital, Gurugram, Gurugram, HR 122018",Flat 318,,,,Sector 112,Beside Gandhi Hospital,Gurugram,Gurugram,Haryana,122018
+L00195,pin_first,"PIN 248169, Madhav Society, Blue Lane, Block B, Golden Colony, Behind Lakshmi Bus Stand, Dehradun, Dehradun, Uttarakhand",,,Madhav Society,Blue Lane,"Block B, Golden Colony",Behind Lakshmi Bus Stand,Dehradun,Dehradun,Uttarakhand,248169
+L00196,messy,GOVIND HEIGHTS SECTOR 128 BEHIND GANDHI METRO STATION DELHI SOUTH DELHI DELHI 110038,,,Govind Heights,,Sector 128,Behind Gandhi Metro Station,Delhi,South Delhi,Delhi,110038
+L00197,full,"Flat 916, Durga Road, Silver Enclave Phase 2, Near Pearl School, Faridabad, Faridabad, Haryana - 121006",Flat 916,,,Durga Road,Silver Enclave Phase 2,Near Pearl School,Faridabad,Faridabad,Haryana,121006
+L00198,compact,"H.No. 35/5, Ganga Marg, Village Durgapur, Mumbai, Mumbai City, MH 400032",H.No. 35/5,,,Ganga Marg,Village Durgapur,,Mumbai,Mumbai City,Maharashtra,400032
+L00199,pin_first,"PIN 226029, Plot 199, Ashok Street, Village Tulsipur, Lucknow, Lucknow, Uttar Pradesh",Plot 199,,,Ashok Street,Village Tulsipur,,Lucknow,Lucknow,Uttar Pradesh,226029
+L00200,messy,792/B MALVIYA RD BESIDE BLUE PARK JODHPUR JODHPUR RAJASTHAN 342008,792/B,,,Malviya Road,,Beside Blue Park,Jodhpur,Jodhpur,Rajasthan,342008
+L00201,full,"E-27, Sardar Towers, 5th Cross Road, Sector 12, New Delhi, New Delhi, Delhi - 110043",E-27,,Sardar Towers,5th Cross Road,Sector 12,,New Delhi,New Delhi,Delhi,110043
+L00202,compact,"Indira Enclave, 27th Cross Road, Village Gandhipur, Opposite Sardar Hospital, Hyderabad, Hyderabad, TS 500053",,,Indira Enclave,27th Cross Road,Village Gandhipur,Opposite Sardar Hospital,Hyderabad,Hyderabad,Telangana,500053
+L00203,pin_first,"PIN 313003, Vinoba Heights, Prem Marg, Opposite Kamal School, Udaipur, Udaipur, Rajasthan",,,Vinoba Heights,Prem Marg,,Opposite Kamal School,Udaipur,Udaipur,Rajasthan,313003
+L00204,messy,"flat 549, 4th fl rajendra towers block g, durga colony patna patna bihar 800015",Flat 549,4th Floor,Rajendra Towers,,"Block G, Durga Colony",,Patna,Patna,Bihar,800015
+L00205,full,"H.No. 51/33, Tulsi Heights, Riverside Extension Phase 2, Near Madhav Temple, Kanpur, Kanpur Nagar, Uttar Pradesh - 208023",H.No. 51/33,,Tulsi Heights,,Riverside Extension Phase 2,Near Madhav Temple,Kanpur,Kanpur Nagar,Uttar Pradesh,208023
+L00206,compact,"Golden Main Road, Sector 150, Near Bharti Temple, New Delhi, New Delhi, DL 110008",,,,Golden Main Road,Sector 150,Near Bharti Temple,New Delhi,New Delhi,Delhi,110008
+L00207,pin_first,"PIN 141011, Flat 95, 15th Cross Road, Village Skylinepur, Ludhiana, Ludhiana, Punjab",Flat 95,,,15th Cross Road,Village Skylinepur,,Ludhiana,Ludhiana,Punjab,141011
+L00208,messy,C-91 NIRMAL HEIGHTS DEEP LANE TILAK ENCLAVE BHOPAL BHOPAL MADHYA PRADESH 462032,C-91,,Nirmal Heights,Deep Lane,Tilak Enclave,,Bhopal,Bhopal,Madhya Pradesh,462032
+L00209,full,"Flat 430, Sapphire Residency, Ghaziabad, Ghaziabad, Uttar Pradesh - 201003",Flat 430,,Sapphire Residency,,,,Ghaziabad,Ghaziabad,Uttar Pradesh,201003
+L00210,compact,"353/C, Nirmal Apartments, Sunder Road, Srinagar, Srinagar, JK 190012",353/C,,Nirmal Apartments,Sunder Road,,,Srinagar,Srinagar,Jammu and Kashmir,190012
+L00211,pin_first,"PIN 411050, House No. 998, Shanti Society, Gandhi Marg, Royal Garden Phase 2, Beside Vikas Bus Stand, Pune, Pune, Maharashtra",House No. 998,,Shanti Society,Gandhi Marg,Royal Garden Phase 2,Beside Vikas Bus Stand,Pune,Pune,Maharashtra,411050
+L00212,messy,ROYAL ENCLAVE PATEL PATH ROSE NAGAR OPP RAMA TEMPLE PANAJI NORTH GOA GOA 403003,,,Royal Enclave,Patel Path,Rose Nagar,Opposite Rama Temple,Panaji,North Goa,Goa,403003
+L00213,full,"Laxmi Heights, Behind Gandhi Temple, New Delhi, New Delhi, Delhi - 110043",,,Laxmi Heights,,,Behind Gandhi Temple,New Delhi,New Delhi,Delhi,110043
+L00214,compact,"Next to Kailash Hospital, Gurugram, Gurugram, HR 122005",,,,,,Next to Kailash Hospital,Gurugram,Gurugram,Haryana,122005
+L00215,pin_first,"PIN 390011, Flat 750, Royal Colony, Vadodara, Vadodara, Gujarat",Flat 750,,,,Royal Colony,,Vadodara,Vadodara,Gujarat,390011
+L00216,messy,PLOT 33 ANAND SOCIETY VILLAGE DEEPPUR BEHIND RAMA PARK CHANDIGARH CHANDIGARH CHANDIGARH 160025,Plot 33,,Anand Society,,Village Deeppur,Behind Rama Park,Chandigarh,Chandigarh,Chandigarh,160025
+L00217,full,"Flat 244, Vikas Residency, Bhubaneswar, Khordha, Odisha - 751005",Flat 244,,Vikas Residency,,,,Bhubaneswar,Khordha,Odisha,751005
+L00218,compact,"House No. 256, Anand Road, Nehru Enclave Phase 4, Thane, Thane, MH 400608",House No. 256,,,Anand Road,Nehru Enclave Phase 4,,Thane,Thane,Maharashtra,400608
+L00219,pin_first,"PIN 411035, 808/B, Hari Villa, Block C, Kamal Nagar, Next to Mayur Park, Pune, Pune, Maharashtra",808/B,,Hari Villa,,"Block C, Kamal Nagar",Next to Mayur Park,Pune,Pune,Maharashtra,411035
+L00220,messy,garden main rd skyline colony behind rajendra school lucknow lucknow uttar pradesh 226018,,,,Garden Main Road,Skyline Colony,Behind Rajendra School,Lucknow,Lucknow,Uttar Pradesh,226018
+L00221,full,"Sector 13, Beside Rose School, Bengaluru, Bengaluru Urban, Karnataka - 560093",,,,,Sector 13,Beside Rose School,Bengaluru,Bengaluru Urban,Karnataka,560093
+L00222,compact,"Flat 302, 7th Cross Road, Block A, Meadow Garden, Next to Meadow Metro Station, Ghaziabad, Ghaziabad, UP 201012",Flat 302,,,7th Cross Road,"Block A, Meadow Garden",Next to Meadow Metro Station,Ghaziabad,Ghaziabad,Uttar Pradesh,201012
+L00223,pin_first,"PIN 248068, C-95, Shyam Path, Subhash Extension, Near Indira Park, Dehradun, Dehradun, Uttarakhand",C-95,,,Shyam Path,Subhash Extension,Near Indira Park,Dehradun,Dehradun,Uttarakhand,248068
+L00224,messy,house no. 567 orchid villa meadow lane pune pune maharashtra 411052,House No. 567,,Orchid Villa,Meadow Lane,,,Pune,Pune,Maharashtra,411052
+L00225,full,"Flat 124, 2nd Floor, Next to Indira Park, Srinagar, Srinagar, Jammu and Kashmir - 190002",Flat 124,2nd Floor,,,,Next to Indira Park,Srinagar,Srinagar,Jammu and Kashmir,190002
+L00226,compact,"Sector 23, Next to Vinoba Bus Stand, Raipur, Raipur, CG 492004",,,,,Sector 23,Next to Vinoba Bus Stand,Raipur,Raipur,Chhattisgarh,492004
+L00227,pin_first,"PIN 380034, Flat 806, 6th Floor, 19th Cross Road, Sector 28, Ahmedabad, Ahmedabad, Gujarat",Flat 806,6th Floor,,19th Cross Road,Sector 28,,Ahmedabad,Ahmedabad,Gujarat,380034
+L00228,messy,meadow nagar phase 2 opp maple temple varanasi varanasi uttar pradesh 221005,,,,,Meadow Nagar Phase 2,Opposite Maple Temple,Varanasi,Varanasi,Uttar Pradesh,221005
+L00229,full,"943/C, Tulsi Street, Kailash Garden Phase 2, Next to Vinoba Hospital, Thane, Thane, Maharashtra - 400612",943/C,,,Tulsi Street,Kailash Garden Phase 2,Next to Vinoba Hospital,Thane,Thane,Maharashtra,400612
+L00230,compact,"House No. 453, Cedar Society, Golden Road, Govind Vihar, Indore, Indore, MP 452020",House No. 453,,Cedar Society,Golden Road,Govind Vihar,,Indore,Indore,Madhya Pradesh,452020
+L00231,pin_first,"PIN 462009, 29th Cross Road, Opposite Deep Metro Station, Bhopal, Bhopal, Madhya Pradesh",,,,29th Cross Road,,Opposite Deep Metro Station,Bhopal,Bhopal,Madhya Pradesh,462009
+L00232,messy,hilltop enclave chandra marg village riversidepur next to blue hospital ghaziabad ghaziabad uttar pradesh 201012,,,Hilltop Enclave,Chandra Marg,Village Riversidepur,Next to Blue Hospital,Ghaziabad,Ghaziabad,Uttar Pradesh,201012
+L00233,full,"A-42, Rama Puram, Next to Emerald Temple, Udaipur, Udaipur, Rajasthan - 313001",A-42,,,,Rama Puram,Next to Emerald Temple,Udaipur,Udaipur,Rajasthan,313001
+L00234,compact,"Flat 663, 4th Floor, Ashok Residency, Block D, Lotus Garden, Behind Raj Metro Station, Shimla, Shimla, HP 171001",Flat 663,4th Floor,Ashok Residency,,"Block D, Lotus Garden",Behind Raj Metro Station,Shimla,Shimla,Himachal Pradesh,171001
+L00235,pin_first,"PIN 390022, B-2, Vadodara, Vadodara, Gujarat",B-2,,,,,,Vadodara,Vadodara,Gujarat,390022
+L00236,messy,"PLOT 176 GOVIND HEIGHTS BLOCK C, TULSI COLONY OPP GANDHI BUS STAND THIRUVANANTHAPURAM THIRUVANANTHAPURAM KERALA 695039",Plot 176,,Govind Heights,,"Block C, Tulsi Colony",Opposite Gandhi Bus Stand,Thiruvananthapuram,Thiruvananthapuram,Kerala,695039
+L00237,full,"Block C, Pearl Enclave, Near Patel Hospital, Coimbatore, Coimbatore, Tamil Nadu - 641026",,,,,"Block C, Pearl Enclave",Near Patel Hospital,Coimbatore,Coimbatore,Tamil Nadu,641026
+L00238,compact,"Royal Lane, Nirmal Vihar, Opposite Shyam Park, Srinagar, Srinagar, JK 190008",,,,Royal Lane,Nirmal Vihar,Opposite Shyam Park,Srinagar,Srinagar,Jammu and Kashmir,190008
+L00239,pin_first,"PIN 560098, Royal Colony, Behind Pearl Bus Stand, Bengaluru, Bengaluru Urban, Karnataka",,,,,Royal Colony,Behind Pearl Bus Stand,Bengaluru,Bengaluru Urban,Karnataka,560098
+L00240,messy,PLOT 119 HARI PATH THANE THANE MAHARASHTRA 400606,Plot 119,,,Hari Path,,,Thane,Thane,Maharashtra,400606
+L00241,full,"Flat 892, 3rd Floor, Lakeview Marg, Indira Enclave, Opposite Vikas Park, Nashik, Nashik, Maharashtra - 422009",Flat 892,3rd Floor,,Lakeview Marg,Indira Enclave,Opposite Vikas Park,Nashik,Nashik,Maharashtra,422009
+L00242,compact,"House No. 780, 26th Cross Road, Beside Skyline Park, Ghaziabad, Ghaziabad, UP 201001",House No. 780,,,26th Cross Road,,Beside Skyline Park,Ghaziabad,Ghaziabad,Uttar Pradesh,201001
+L00243,pin_first,"PIN 492007, 393/A, Prem Society, 11th Cross Road, Raipur, Raipur, Chhattisgarh",393/A,,Prem Society,11th Cross Road,,,Raipur,Raipur,Chhattisgarh,492007
+L00244,messy,"HOUSE NO. 232 13TH CROSS RD BLOCK B, GOVIND GARDEN BEHIND LAKEVIEW PARK DELHI SOUTH DELHI DELHI 110017",House No. 232,,,13th Cross Road,"Block B, Govind Garden",Behind Lakeview Park,Delhi,South Delhi,Delhi,110017
+L00245,full,"Flat 351, 3rd Floor, Maple Road, Raj Puram, Beside Nehru Temple, Hyderabad, Hyderabad, Telangana - 500044",Flat 351,3rd Floor,,Maple Road,Raj Puram,Beside Nehru Temple,Hyderabad,Hyderabad,Telangana,500044
+L00246,compact,"Plot 198, Kamal Main Road, Near Pearl Metro Station, Nagpur, Nagpur, MH 440003",Plot 198,,,Kamal Main Road,,Near Pearl Metro Station,Nagpur,Nagpur,Maharashtra,440003
+L00247,pin_first,"PIN 422002, 719/B, Ashok Heights, 17th Cross Road, Village Madhavpur, Nashik, Nashik, Maharashtra",719/B,,Ashok Heights,17th Cross Road,Village Madhavpur,,Nashik,Nashik,Maharashtra,422002
+L00248,messy,krishna villa 7th cross rd opp royal park varanasi varanasi uttar pradesh 221009,,,Krishna Villa,7th Cross Road,,Opposite Royal Park,Varanasi,Varanasi,Uttar Pradesh,221009
+L00249,full,"House No. 705, 22th Cross Road, Sector 147, Faridabad, Faridabad, Haryana - 121001",House No. 705,,,22th Cross Road,Sector 147,,Faridabad,Faridabad,Haryana,121001
+L00250,compact,"Kailash Heights, Block C, Hilltop Nagar, Opposite Durga Bus Stand, Gurugram, Gurugram, HR 122003",,,Kailash Heights,,"Block C, Hilltop Nagar",Opposite Durga Bus Stand,Gurugram,Gurugram,Haryana,122003
+L00251,pin_first,"PIN 395006, Krishna Apartments, Opposite Nehru Hospital, Surat, Surat, Gujarat",,,Krishna Apartments,,,Opposite Nehru Hospital,Surat,Surat,Gujarat,395006
+L00252,messy,plot 225 krishna path subhash garden phase 4 pune pune maharashtra 411058,Plot 225,,,Krishna Path,Subhash Garden Phase 4,,Pune,Pune,Maharashtra,411058
+L00253,full,"Flat 966, 9th Floor, Harmony Marg, Block E, Chandra Garden, Indore, Indore, Madhya Pradesh - 452006",Flat 966,9th Floor,,Harmony Marg,"Block E, Chandra Garden",,Indore,Indore,Madhya Pradesh,452006
+L00254,compact,"Cedar Towers, Vikas Road, Village Ramapur, Prayagraj, Prayagraj, UP 211016",,,Cedar Towers,Vikas Road,Village Ramapur,,Prayagraj,Prayagraj,Uttar Pradesh,211016
+L00255,pin_first,"PIN 248087, Flat 444, 5th Floor, Ganga Nagar, Dehradun, Dehradun, Uttarakhand",Flat 444,5th Floor,,,Ganga Nagar,,Dehradun,Dehradun,Uttarakhand,248087
+L00256,messy,vinoba colony phase 3 faridabad faridabad haryana 121009,,,,,Vinoba Colony Phase 3,,Faridabad,Faridabad,Haryana,121009
+L00257,full,"D-21, Riverside Apartments, Sector 128, Jaipur, Jaipur, Rajasthan - 302036",D-21,,Riverside Apartments,,Sector 128,,Jaipur,Jaipur,Rajasthan,302036
+L00258,compact,"Flat 571, Delhi, South Delhi, DL 110023",Flat 571,,,,,,Delhi,South Delhi,Delhi,110023
+L00259,pin_first,"PIN 781036, 974/C, Ganga Villa, Meadow Main Road, Krishna Nagar Phase 2, Behind Tilak Mall, Guwahati, Kamrup Metropolitan, Assam",974/C,,Ganga Villa,Meadow Main Road,Krishna Nagar Phase 2,Behind Tilak Mall,Guwahati,Kamrup Metropolitan,Assam,781036
+L00260,messy,nehru towers cedar rd patel nagar hyderabad hyderabad telangana 500048,,,Nehru Towers,Cedar Road,Patel Nagar,,Hyderabad,Hyderabad,Telangana,500048
+L00261,full,"Pearl Apartments, Next to Lakeview Park, Ranchi, Ranchi, Jharkhand - 834004",,,Pearl Apartments,,,Next to Lakeview Park,Ranchi,Ranchi,Jharkhand,834004
+L00262,compact,"5/A, Emerald Marg, Laxmi Nagar, Chennai, Chennai, TN 600130",5/A,,,Emerald Marg,Laxmi Nagar,,Chennai,Chennai,Tamil Nadu,600130
+L00263,pin_first,"PIN 641039, Shanti Street, Block C, Riverside Garden, Next to Emerald Hospital, Coimbatore, Coimbatore, Tamil Nadu",,,,Shanti Street,"Block C, Riverside Garden",Next to Emerald Hospital,Coimbatore,Coimbatore,Tamil Nadu,641039
+L00264,messy,RAJENDRA EXTENSION BEHIND LAXMI PARK PANAJI NORTH GOA GOA 403005,,,,,Rajendra Extension,Behind Laxmi Park,Panaji,North Goa,Goa,403005
+L00265,full,"H.No. 91/8, Pearl Main Road, Village Suryapur, Chandigarh, Chandigarh, Chandigarh - 160033",H.No. 91/8,,,Pearl Main Road,Village Suryapur,,Chandigarh,Chandigarh,Chandigarh,160033
+L00266,compact,"Flat 26, 4th Floor, Ganga Society, Block F, Shiv Colony, Raipur, Raipur, CG 492013",Flat 26,4th Floor,Ganga Society,,"Block F, Shiv Colony",,Raipur,Raipur,Chhattisgarh,492013
+L00267,pin_first,"PIN 403007, Flat 368, 8th Floor, Village Orchidpur, Behind Ganga Metro Station, Panaji, North Goa, Goa",Flat 368,8th Floor,,,Village Orchidpur,Behind Ganga Metro Station,Panaji,North Goa,Goa,403007
+L00268,messy,ASHOK MAIN RD VILLAGE HARMONYPUR BEHIND PREM BUS STAND NASHIK NASHIK MAHARASHTRA 422007,,,,Ashok Main Road,Village Harmonypur,Behind Prem Bus Stand,Nashik,Nashik,Maharashtra,422007
+L00269,full,"Flat 192, 9th Cross Road, Mayur Extension, Ludhiana, Ludhiana, Punjab - 141005",Flat 192,,,9th Cross Road,Mayur Extension,,Ludhiana,Ludhiana,Punjab,141005
+L00270,compact,"Flat 41, 9th Floor, Vinoba Enclave, Village Royalpur, Behind Sapphire School, New Delhi, New Delhi, DL 110043",Flat 41,9th Floor,Vinoba Enclave,,Village Royalpur,Behind Sapphire School,New Delhi,New Delhi,Delhi,110043
+L00271,pin_first,"PIN 160034, Flat 426, 5th Floor, Yamuna Street, Sapphire Enclave, Chandigarh, Chandigarh, Chandigarh",Flat 426,5th Floor,,Yamuna Street,Sapphire Enclave,,Chandigarh,Chandigarh,Chandigarh,160034
+L00272,messy,H.NO. 58/16 SECTOR 83 THIRUVANANTHAPURAM THIRUVANANTHAPURAM KERALA 695001,H.No. 58/16,,,,Sector 83,,Thiruvananthapuram,Thiruvananthapuram,Kerala,695001
+L00273,full,"Plot 7, Village Riversidepur, Agra, Agra, Uttar Pradesh - 282007",Plot 7,,,,Village Riversidepur,,Agra,Agra,Uttar Pradesh,282007
+L00274,compact,"Flat 971, 3rd Floor, Anand Society, Sector 53, Surat, Surat, GJ 395004",Flat 971,3rd Floor,Anand Society,,Sector 53,,Surat,Surat,Gujarat,395004
+L00275,pin_first,"PIN 403006, Chandra Enclave, Near Jawahar Temple, Panaji, North Goa, Goa",,,,,Chandra Enclave,Near Jawahar Temple,Panaji,North Goa,Goa,403006
+L00276,messy,SHYAM PATH SKYLINE VIHAR PHASE 1 NR ANAND PARK GHAZIABAD GHAZIABAD UTTAR PRADESH 201006,,,,Shyam Path,Skyline Vihar Phase 1,Near Anand Park,Ghaziabad,Ghaziabad,Uttar Pradesh,201006
+L00277,full,"Hari Heights, Block E, Jawahar Vihar, Next to Lotus Metro Station, Lucknow, Lucknow, Uttar Pradesh - 226025",,,Hari Heights,,"Block E, Jawahar Vihar",Next to Lotus Metro Station,Lucknow,Lucknow,Uttar Pradesh,226025
+L00278,compact,"House No. 140, Opposite Tulsi Park, Dehradun, Dehradun, UK 248008",House No. 140,,,,,Opposite Tulsi Park,Dehradun,Dehradun,Uttarakhand,248008
+L00279,pin_first,"PIN 695024, Mahavir Apartments, Palm Lane, Sector 79, Behind Raj Metro Station, Thiruvananthapuram, Thiruvananthapuram, Kerala",,,Mahavir Apartments,Palm Lane,Sector 79,Behind Raj Metro Station,Thiruvananthapuram,Thiruvananthapuram,Kerala,695024
+L00280,messy,"flat 227, 1st fl ganga lane village haripur nr shiv temple thiruvananthapuram thiruvananthapuram kerala 695033",Flat 227,1st Floor,,Ganga Lane,Village Haripur,Near Shiv Temple,Thiruvananthapuram,Thiruvananthapuram,Kerala,695033
+L00281,full,"Sardar Apartments, 7th Cross Road, Yamuna Extension Phase 3, Opposite Silver Bus Stand, Chennai, Chennai, Tamil Nadu - 600125",,,Sardar Apartments,7th Cross Road,Yamuna Extension Phase 3,Opposite Silver Bus Stand,Chennai,Chennai,Tamil Nadu,600125
+L00282,compact,"H.No. 32/15, Block B, Yamuna Enclave, Mumbai, Mumbai City, MH 400055",H.No. 32/15,,,,"Block B, Yamuna Enclave",,Mumbai,Mumbai City,Maharashtra,400055
+L00283,pin_first,"PIN 411050, Flat 180, 4th Floor, Village Prempur, Near Hari Temple, Pune, Pune, Maharashtra",Flat 180,4th Floor,,,Village Prempur,Near Hari Temple,Pune,Pune,Maharashtra,411050
+L00284,messy,SECTOR 142 BESIDE MEADOW PARK GUWAHATI KAMRUP METROPOLITAN ASSAM 781002,,,,,Sector 142,Beside Meadow Park,Guwahati,Kamrup Metropolitan,Assam,781002
+L00285,full,"Plot 35, Emerald Apartments, Sardar Lane, Village Madhavpur, Nagpur, Nagpur, Maharashtra - 440026",Plot 35,,Emerald Apartments,Sardar Lane,Village Madhavpur,,Nagpur,Nagpur,Maharashtra,440026
+L00286,compact,"Royal Apartments, Govind Street, Sector 53, Behind Orchid Metro Station, Chandigarh, Chandigarh, CH 160010",,,Royal Apartments,Govind Street,Sector 53,Behind Orchid Metro Station,Chandigarh,Chandigarh,Chandigarh,160010
+L00287,pin_first,"PIN 834001, H.No. 14/34, Netaji Path, Block E, Hari Extension, Opposite Crystal Metro Station, Ranchi, Ranchi, Jharkhand",H.No. 14/34,,,Netaji Path,"Block E, Hari Extension",Opposite Crystal Metro Station,Ranchi,Ranchi,Jharkhand,834001
+L00288,messy,GARDEN ENCLAVE HARMONY MARG VILLAGE SUNDERPUR OPP MAYUR HOSPITAL PUNE PUNE MAHARASHTRA 411053,,,Garden Enclave,Harmony Marg,Village Sunderpur,Opposite Mayur Hospital,Pune,Pune,Maharashtra,411053
+L00289,full,"H.No. 93/8, Garden Towers, 27th Cross Road, Durga Colony, Agra, Agra, Uttar Pradesh - 282004",H.No. 93/8,,Garden Towers,27th Cross Road,Durga Colony,,Agra,Agra,Uttar Pradesh,282004
+L00290,compact,"Flat 913, 4th Floor, Bharti Puram Phase 3, Faridabad, Faridabad, HR 121003",Flat 913,4th Floor,,,Bharti Puram Phase 3,,Faridabad,Faridabad,Haryana,121003
+L00291,pin_first,"PIN 143004, 889/D, Cedar Enclave, Nirmal Lane, Block B, Green Enclave, Amritsar, Amritsar, Punjab",889/D,,Cedar Enclave,Nirmal Lane,"Block B, Green Enclave",,Amritsar,Amritsar,Punjab,143004
+L00292,messy,flat 112 crystal villa lucknow lucknow uttar pradesh 226008,Flat 112,,Crystal Villa,,,,Lucknow,Lucknow,Uttar Pradesh,226008
+L00293,full,"Flat 96, Ground Floor, Laxmi Enclave, Madurai, Madurai, Tamil Nadu - 625020",Flat 96,Ground Floor,Laxmi Enclave,,,,Madurai,Madurai,Tamil Nadu,625020
+L00294,compact,"Flat 715, 7th Floor, Village Kailashpur, Hyderabad, Hyderabad, TS 500054",Flat 715,7th Floor,,,Village Kailashpur,,Hyderabad,Hyderabad,Telangana,500054
+L00295,pin_first,"PIN 313004, Cedar Street, Sector 148, Beside Anand Metro Station, Udaipur, Udaipur, Rajasthan",,,,Cedar Street,Sector 148,Beside Anand Metro Station,Udaipur,Udaipur,Rajasthan,313004
+L00296,messy,silver apts shiv street behind sunder park thiruvananthapuram thiruvananthapuram kerala 695014,,,Silver Apartments,Shiv Street,,Behind Sunder Park,Thiruvananthapuram,Thiruvananthapuram,Kerala,695014
+L00297,full,"184/C, Blue Main Road, Lakshmi Puram, Opposite Kailash School, Amritsar, Amritsar, Punjab - 143004",184/C,,,Blue Main Road,Lakshmi Puram,Opposite Kailash School,Amritsar,Amritsar,Punjab,143004
+L00298,compact,"Sector 42, Near Jawahar Bus Stand, Guwahati, Kamrup Metropolitan, AS 781026",,,,,Sector 42,Near Jawahar Bus Stand,Guwahati,Kamrup Metropolitan,Assam,781026
+L00299,pin_first,"PIN 122016, Govind Heights, 2th Cross Road, Crystal Vihar Phase 1, Gurugram, Gurugram, Haryana",,,Govind Heights,2th Cross Road,Crystal Vihar Phase 1,,Gurugram,Gurugram,Haryana,122016
+L00300,messy,house no. 871 sector 131 chandigarh chandigarh chandigarh 160032,House No. 871,,,,Sector 131,,Chandigarh,Chandigarh,Chandigarh,160032
+L00301,full,"Flat 162, 6th Floor, Sunder Villa, Ashok Main Road, Sector 141, Beside Blue Hospital, Faridabad, Faridabad, Haryana - 121001",Flat 162,6th Floor,Sunder Villa,Ashok Main Road,Sector 141,Beside Blue Hospital,Faridabad,Faridabad,Haryana,121001
+L00302,compact,"House No. 466, Cedar Lane, Sector 129, Near Emerald Hospital, Ahmedabad, Ahmedabad, GJ 380015",House No. 466,,,Cedar Lane,Sector 129,Near Emerald Hospital,Ahmedabad,Ahmedabad,Gujarat,380015
+L00303,pin_first,"PIN 530037, 990/D, Visakhapatnam, Visakhapatnam, Andhra Pradesh",990/D,,,,,,Visakhapatnam,Visakhapatnam,Andhra Pradesh,530037
+L00304,messy,LOTUS MAIN RD OPP VIKAS METRO STATION RANCHI RANCHI JHARKHAND 834008,,,,Lotus Main Road,,Opposite Vikas Metro Station,Ranchi,Ranchi,Jharkhand,834008
+L00305,full,"Plot 64, Maple Society, Village Netajipur, Hyderabad, Hyderabad, Telangana - 500069",Plot 64,,Maple Society,,Village Netajipur,,Hyderabad,Hyderabad,Telangana,500069
+L00306,compact,"Patel Towers, Shyam Colony, Opposite Royal School, Pune, Pune, MH 411014",,,Patel Towers,,Shyam Colony,Opposite Royal School,Pune,Pune,Maharashtra,411014
+L00307,pin_first,"PIN 221002, Village Durgapur, Behind Vikas Metro Station, Varanasi, Varanasi, Uttar Pradesh",,,,,Village Durgapur,Behind Vikas Metro Station,Varanasi,Varanasi,Uttar Pradesh,221002
+L00308,messy,"FLAT 783, 3RD FL VILLAGE SUNRISEPUR MYSURU MYSURU KARNATAKA 570028",Flat 783,3rd Floor,,,Village Sunrisepur,,Mysuru,Mysuru,Karnataka,570028
+L00309,full,"Flat 469, Ashok Main Road, Village Kailashpur, Beside Shyam School, Guwahati, Kamrup Metropolitan, Assam - 781023",Flat 469,,,Ashok Main Road,Village Kailashpur,Beside Shyam School,Guwahati,Kamrup Metropolitan,Assam,781023
+L00310,compact,"982/C, Jasmine Towers, Golden Street, Opposite Laxmi Mall, Bengaluru, Bengaluru Urban, KA 560034",982/C,,Jasmine Towers,Golden Street,,Opposite Laxmi Mall,Bengaluru,Bengaluru Urban,Karnataka,560034
+L00311,pin_first,"PIN 171004, Prem Colony Phase 2, Near Netaji Metro Station, Shimla, Shimla, Himachal Pradesh",,,,,Prem Colony Phase 2,Near Netaji Metro Station,Shimla,Shimla,Himachal Pradesh,171004
+L00312,messy,ROSE STREET VILLAGE GANGAPUR OPP GANDHI SCHOOL BHUBANESWAR KHORDHA ODISHA 751005,,,,Rose Street,Village Gangapur,Opposite Gandhi School,Bhubaneswar,Khordha,Odisha,751005
+L00313,full,"763/C, Silver Enclave, Blue Road, Block G, Prem Extension, Kolkata, Kolkata, West Bengal - 700108",763/C,,Silver Enclave,Blue Road,"Block G, Prem Extension",,Kolkata,Kolkata,West Bengal,700108
+L00314,compact,"Plot 91, Emerald Towers, Sector 98, Thiruvananthapuram, Thiruvananthapuram, KL 695035",Plot 91,,Emerald Towers,,Sector 98,,Thiruvananthapuram,Thiruvananthapuram,Kerala,695035
+L00315,pin_first,"PIN 834003, Village Maplepur, Near Indira School, Ranchi, Ranchi, Jharkhand",,,,,Village Maplepur,Near Indira School,Ranchi,Ranchi,Jharkhand,834003
+L00316,messy,PLOT 182 PALM HEIGHTS THANE THANE MAHARASHTRA 400604,Plot 182,,Palm Heights,,,,Thane,Thane,Maharashtra,400604
+L00317,full,"Flat 875, 1st Floor, Sardar Society, Kailash Road, Hyderabad, Hyderabad, Telangana - 500058",Flat 875,1st Floor,Sardar Society,Kailash Road,,,Hyderabad,Hyderabad,Telangana,500058
+L00318,compact,"Village Malviyapur, Next to Vijay School, Ghaziabad, Ghaziabad, UP 201001",,,,,Village Malviyapur,Next to Vijay School,Ghaziabad,Ghaziabad,Uttar Pradesh,201001
+L00319,pin_first,"PIN 342012, Flat 135, Ground Floor, Next to Hilltop Bus Stand, Jodhpur, Jodhpur, Rajasthan",Flat 135,Ground Floor,,,,Next to Hilltop Bus Stand,Jodhpur,Jodhpur,Rajasthan,342012
+L00320,messy,"flat 993, 9th fl skyline lane village vijaypur visakhapatnam visakhapatnam andhra pradesh 530018",Flat 993,9th Floor,,Skyline Lane,Village Vijaypur,,Visakhapatnam,Visakhapatnam,Andhra Pradesh,530018
+L00321,full,"H.No. 53/17, Ashok Apartments, Madhav Street, Village Ashokpur, Jaipur, Jaipur, Rajasthan - 302006",H.No. 53/17,,Ashok Apartments,Madhav Street,Village Ashokpur,,Jaipur,Jaipur,Rajasthan,302006
+L00322,compact,"Flat 785, Ground Floor, Tilak Enclave, 29th Cross Road, Shanti Colony Phase 4, Bhubaneswar, Khordha, OD 751025",Flat 785,Ground Floor,Tilak Enclave,29th Cross Road,Shanti Colony Phase 4,,Bhubaneswar,Khordha,Odisha,751025
+L00323,pin_first,"PIN 302017, House No. 530, Jaipur, Jaipur, Rajasthan",House No. 530,,,,,,Jaipur,Jaipur,Rajasthan,302017
+L00324,messy,"govind residency 15th cross rd block f, rose colony opp ganga mall surat surat gujarat 395009",,,Govind Residency,15th Cross Road,"Block F, Rose Colony",Opposite Ganga Mall,Surat,Surat,Gujarat,395009
+L00325,full,"745/A, Malviya Apartments, Vijay Path, Varanasi, Varanasi, Uttar Pradesh - 221005",745/A,,Malviya Apartments,Vijay Path,,,Varanasi,Varanasi,Uttar Pradesh,221005
+L00326,compact,"Flat 58, 2nd Floor, Palm Apartments, Lotus Road, Orchid Garden, Noida, Gautam Buddha Nagar, UP 201306",Flat 58,2nd Floor,Palm Apartments,Lotus Road,Orchid Garden,,Noida,Gautam Buddha Nagar,Uttar Pradesh,201306
+L00327,pin_first,"PIN 342012, Kailash Enclave, Vijay Vihar Phase 2, Near Crystal Temple, Jodhpur, Jodhpur, Rajasthan",,,Kailash Enclave,,Vijay Vihar Phase 2,Near Crystal Temple,Jodhpur,Jodhpur,Rajasthan,342012
+L00328,messy,house no. 370 sector 61 udaipur udaipur rajasthan 313004,House No. 370,,,,Sector 61,,Udaipur,Udaipur,Rajasthan,313004
+L00329,full,"D-3, Malviya Street, Next to Jawahar Park, Faridabad, Faridabad, Haryana - 121005",D-3,,,Malviya Street,,Next to Jawahar Park,Faridabad,Faridabad,Haryana,121005
+L00330,compact,"Kamal Colony, Behind Blue Bus Stand, Madurai, Madurai, TN 625011",,,,,Kamal Colony,Behind Blue Bus Stand,Madurai,Madurai,Tamil Nadu,625011
+L00331,pin_first,"PIN 800024, F-186, Durga Towers, Village Rosepur, Opposite Blue Hospital, Patna, Patna, Bihar",F-186,,Durga Towers,,Village Rosepur,Opposite Blue Hospital,Patna,Patna,Bihar,800024
+L00332,messy,village malviyapur behind silver metro station ranchi ranchi jharkhand 834005,,,,,Village Malviyapur,Behind Silver Metro Station,Ranchi,Ranchi,Jharkhand,834005
+L00333,full,"Flat 905, Silver Villa, 18th Cross Road, Next to Malviya Mall, Kochi, Ernakulam, Kerala - 682033",Flat 905,,Silver Villa,18th Cross Road,,Next to Malviya Mall,Kochi,Ernakulam,Kerala,682033
+L00334,compact,"H.No. 15/7, Laxmi Marg, Next to Patel Temple, Surat, Surat, GJ 395006",H.No. 15/7,,,Laxmi Marg,,Next to Patel Temple,Surat,Surat,Gujarat,395006
+L00335,pin_first,"PIN 201310, H-135, 8th Cross Road, Sector 4, Noida, Gautam Buddha Nagar, Uttar Pradesh",H-135,,,8th Cross Road,Sector 4,,Noida,Gautam Buddha Nagar,Uttar Pradesh,201310
+L00336,messy,"FLAT 480, 8TH FL AMRITSAR AMRITSAR PUNJAB 143006",Flat 480,8th Floor,,,,,Amritsar,Amritsar,Punjab,143006
+L00337,full,"Flat 855, 3rd Floor, Raj Enclave, 17th Cross Road, Village Netajipur, Ghaziabad, Ghaziabad, Uttar Pradesh - 201009",Flat 855,3rd Floor,Raj Enclave,17th Cross Road,Village Netajipur,,Ghaziabad,Ghaziabad,Uttar Pradesh,201009
+L00338,compact,"Sunrise Road, Maple Extension, Opposite Harmony Hospital, Bengaluru, Bengaluru Urban, KA 560054",,,,Sunrise Road,Maple Extension,Opposite Harmony Hospital,Bengaluru,Bengaluru Urban,Karnataka,560054
+L00339,pin_first,"PIN 400071, Golden Towers, Block E, Sardar Extension, Next to Shiv Hospital, Mumbai, Mumbai City, Maharashtra",,,Golden Towers,,"Block E, Sardar Extension",Next to Shiv Hospital,Mumbai,Mumbai City,Maharashtra,400071
+L00340,messy,DEEP HEIGHTS TULSI RD RAJ GARDEN BEHIND EMERALD MALL PATNA PATNA BIHAR 800015,,,Deep Heights,Tulsi Road,Raj Garden,Behind Emerald Mall,Patna,Patna,Bihar,800015
+L00341,full,"365/B, Silver Enclave, Tulsi Road, Village Rajpur, Mysuru, Mysuru, Karnataka - 570005",365/B,,Silver Enclave,Tulsi Road,Village Rajpur,,Mysuru,Mysuru,Karnataka,570005
+L00342,compact,"846/A, Lotus Road, Mumbai, Mumbai City, MH 400102",846/A,,,Lotus Road,,,Mumbai,Mumbai City,Maharashtra,400102
+L00343,pin_first,"PIN 400606, Lakshmi Villa, Village Ashokpur, Next to Ganga Hospital, Thane, Thane, Maharashtra",,,Lakshmi Villa,,Village Ashokpur,Next to Ganga Hospital,Thane,Thane,Maharashtra,400606
+L00344,messy,"FLAT 335, GROUND FL HYDERABAD HYDERABAD TELANGANA 500006",Flat 335,Ground Floor,,,,,Hyderabad,Hyderabad,Telangana,500006
+L00345,full,"E-101, Green Apartments, Maple Street, Village Skylinepur, Mysuru, Mysuru, Karnataka - 570017",E-101,,Green Apartments,Maple Street,Village Skylinepur,,Mysuru,Mysuru,Karnataka,570017
+L00346,compact,"House No. 500, Prem Enclave, Shanti Nagar, Next to Vinoba Park, Prayagraj, Prayagraj, UP 211005",House No. 500,,Prem Enclave,,Shanti Nagar,Next to Vinoba Park,Prayagraj,Prayagraj,Uttar Pradesh,211005
+L00347,pin_first,"PIN 570003, G-94, Vinoba Heights, 10th Cross Road, Block E, Harmony Extension, Near Sai School, Mysuru, Mysuru, Karnataka",G-94,,Vinoba Heights,10th Cross Road,"Block E, Harmony Extension",Near Sai School,Mysuru,Mysuru,Karnataka,570003
+L00348,messy,"flat 116, 9th fl shimla shimla himachal pradesh 171006",Flat 116,9th Floor,,,,,Shimla,Shimla,Himachal Pradesh,171006
+L00349,full,"483/A, Raj Residency, Garden Lane, Bharti Enclave, Panaji, North Goa, Goa - 403007",483/A,,Raj Residency,Garden Lane,Bharti Enclave,,Panaji,North Goa,Goa,403007
+L00350,compact,"Flat 62, Ground Floor, Subhash Apartments, Silver Road, Sai Enclave Phase 1, Dehradun, Dehradun, UK 248135",Flat 62,Ground Floor,Subhash Apartments,Silver Road,Sai Enclave Phase 1,,Dehradun,Dehradun,Uttarakhand,248135
+L00351,pin_first,"PIN 751028, Flat 191, Lakeview Enclave, Sapphire Street, Mayur Nagar Phase 3, Bhubaneswar, Khordha, Odisha",Flat 191,,Lakeview Enclave,Sapphire Street,Mayur Nagar Phase 3,,Bhubaneswar,Khordha,Odisha,751028
+L00352,messy,plot 208 shiv towers beside sunder school pune pune maharashtra 411041,Plot 208,,Shiv Towers,,,Beside Sunder School,Pune,Pune,Maharashtra,411041
+L00353,full,"D-107, Malviya Towers, Beside Laxmi School, Bhopal, Bhopal, Madhya Pradesh - 462043",D-107,,Malviya Towers,,,Beside Laxmi School,Bhopal,Bhopal,Madhya Pradesh,462043
+L00354,compact,"House No. 884, Sapphire Residency, Mahavir Main Road, Thiruvananthapuram, Thiruvananthapuram, KL 695009",House No. 884,,Sapphire Residency,Mahavir Main Road,,,Thiruvananthapuram,Thiruvananthapuram,Kerala,695009
+L00355,pin_first,"PIN 400009, Flat 189, 5th Floor, Mahavir Society, Tulsi Enclave Phase 3, Opposite Kamal School, Mumbai, Mumbai City, Maharashtra",Flat 189,5th Floor,Mahavir Society,,Tulsi Enclave Phase 3,Opposite Kamal School,Mumbai,Mumbai City,Maharashtra,400009
+L00356,messy,SAI LANE SECTOR 92 NEXT TO MADHAV MALL CHANDIGARH CHANDIGARH CHANDIGARH 160002,,,,Sai Lane,Sector 92,Next to Madhav Mall,Chandigarh,Chandigarh,Chandigarh,160002
+L00357,full,"Flat 873, 3rd Floor, Meadow Residency, Ashok Street, Opposite Rajendra Temple, Kolkata, Kolkata, West Bengal - 700092",Flat 873,3rd Floor,Meadow Residency,Ashok Street,,Opposite Rajendra Temple,Kolkata,Kolkata,West Bengal,700092
+L00358,compact,"Vinoba Villa, Maple Road, Vikas Enclave Phase 1, Next to Lakeview Bus Stand, Chandigarh, Chandigarh, CH 160029",,,Vinoba Villa,Maple Road,Vikas Enclave Phase 1,Next to Lakeview Bus Stand,Chandigarh,Chandigarh,Chandigarh,160029
+L00359,pin_first,"PIN 201304, A-143, Ganga Residency, Tulsi Street, Tilak Extension Phase 1, Noida, Gautam Buddha Nagar, Uttar Pradesh",A-143,,Ganga Residency,Tulsi Street,Tilak Extension Phase 1,,Noida,Gautam Buddha Nagar,Uttar Pradesh,201304
+L00360,messy,ivory apts madhav path chandra colony phase 4 opp lakeview temple gurugram gurugram haryana 122015,,,Ivory Apartments,Madhav Path,Chandra Colony Phase 4,Opposite Lakeview Temple,Gurugram,Gurugram,Haryana,122015
+L00361,full,"Sector 116, Near Sapphire Park, Panaji, North Goa, Goa - 403006",,,,,Sector 116,Near Sapphire Park,Panaji,North Goa,Goa,403006
+L00362,compact,"Durga Garden Phase 2, Nashik, Nashik, MH 422012",,,,,Durga Garden Phase 2,,Nashik,Nashik,Maharashtra,422012
+L00363,pin_first,"PIN 570028, Mahavir Residency, Block C, Riverside Vihar, Near Laxmi School, Mysuru, Mysuru, Karnataka",,,Mahavir Residency,,"Block C, Riverside Vihar",Near Laxmi School,Mysuru,Mysuru,Karnataka,570028
+L00364,messy,876/D SARDAR MARG LAKEVIEW ENCLAVE PHASE 4 BESIDE ANAND SCHOOL NEW DELHI NEW DELHI DELHI 110033,876/D,,,Sardar Marg,Lakeview Enclave Phase 4,Beside Anand School,New Delhi,New Delhi,Delhi,110033
+L00365,full,"House No. 51, Gandhi Society, 2th Cross Road, Village Tulsipur, Near Ganga Temple, Ahmedabad, Ahmedabad, Gujarat - 380040",House No. 51,,Gandhi Society,2th Cross Road,Village Tulsipur,Near Ganga Temple,Ahmedabad,Ahmedabad,Gujarat,380040
+L00366,compact,"Plot 157, Village Netajipur, Indore, Indore, MP 452006",Plot 157,,,,Village Netajipur,,Indore,Indore,Madhya Pradesh,452006
+L00367,pin_first,"PIN 600093, Tulsi Heights, Govind Path, Next to Madhav Temple, Chennai, Chennai, Tamil Nadu",,,Tulsi Heights,Govind Path,,Next to Madhav Temple,Chennai,Chennai,Tamil Nadu,600093
+L00368,messy,D-179 GANDHI APTS SAPPHIRE RD VILLAGE SURYAPUR PANAJI NORTH GOA GOA 403007,D-179,,Gandhi Apartments,Sapphire Road,Village Suryapur,,Panaji,North Goa,Goa,403007
+L00369,full,"Jasmine Path, Udaipur, Udaipur, Rajasthan - 313003",,,,Jasmine Path,,,Udaipur,Udaipur,Rajasthan,313003
+L00370,compact,"Chandra Towers, Pearl Enclave, Behind Raj Temple, Jaipur, Jaipur, RJ 302019",,,Chandra Towers,,Pearl Enclave,Behind Raj Temple,Jaipur,Jaipur,Rajasthan,302019
+L00371,pin_first,"PIN 682013, Govind Heights, Anand Road, Block D, Chandra Garden, Behind Green Park, Kochi, Ernakulam, Kerala",,,Govind Heights,Anand Road,"Block D, Chandra Garden",Behind Green Park,Kochi,Ernakulam,Kerala,682013
+L00372,messy,YAMUNA PATH NR CRYSTAL HOSPITAL KOLKATA KOLKATA WEST BENGAL 700061,,,,Yamuna Path,,Near Crystal Hospital,Kolkata,Kolkata,West Bengal,700061
+L00373,full,"Flat 214, 5th Floor, 27th Cross Road, Nehru Extension Phase 4, Near Vijay Park, Shimla, Shimla, Himachal Pradesh - 171006",Flat 214,5th Floor,,27th Cross Road,Nehru Extension Phase 4,Near Vijay Park,Shimla,Shimla,Himachal Pradesh,171006
+L00374,compact,"B-128, Tulsi Marg, Krishna Vihar, Mumbai, Mumbai City, MH 400091",B-128,,,Tulsi Marg,Krishna Vihar,,Mumbai,Mumbai City,Maharashtra,400091
+L00375,pin_first,"PIN 141002, Flat 819, 7th Floor, Ivory Residency, Block B, Kailash Garden, Ludhiana, Ludhiana, Punjab",Flat 819,7th Floor,Ivory Residency,,"Block B, Kailash Garden",,Ludhiana,Ludhiana,Punjab,141002
+L00376,messy,DEEP TOWERS KRISHNA RD SECTOR 23 NR KAMAL MALL HYDERABAD HYDERABAD TELANGANA 500087,,,Deep Towers,Krishna Road,Sector 23,Near Kamal Mall,Hyderabad,Hyderabad,Telangana,500087
+L00377,full,"Plot 164, 9th Cross Road, Lakshmi Vihar Phase 2, Near Ashok Mall, Vadodara, Vadodara, Gujarat - 390001",Plot 164,,,9th Cross Road,Lakshmi Vihar Phase 2,Near Ashok Mall,Vadodara,Vadodara,Gujarat,390001
+L00378,compact,"H.No. 71/21, Surya Enclave, 20th Cross Road, Bengaluru, Bengaluru Urban, KA 560066",H.No. 71/21,,Surya Enclave,20th Cross Road,,,Bengaluru,Bengaluru Urban,Karnataka,560066
+L00379,pin_first,"PIN 201005, Flat 109, 9th Floor, Jawahar Towers, Royal Vihar Phase 3, Ghaziabad, Ghaziabad, Uttar Pradesh",Flat 109,9th Floor,Jawahar Towers,,Royal Vihar Phase 3,,Ghaziabad,Ghaziabad,Uttar Pradesh,201005
+L00380,messy,OPP JAWAHAR BUS STAND SRINAGAR SRINAGAR JAMMU AND KASHMIR 190025,,,,,,Opposite Jawahar Bus Stand,Srinagar,Srinagar,Jammu and Kashmir,190025
+L00381,full,"Plot 176, Mahavir Garden, Panaji, North Goa, Goa - 403004",Plot 176,,,,Mahavir Garden,,Panaji,North Goa,Goa,403004
+L00382,compact,"H.No. 42/30, Govind Towers, Nehru Street, Udaipur, Udaipur, RJ 313003",H.No. 42/30,,Govind Towers,Nehru Street,,,Udaipur,Udaipur,Rajasthan,313003
+L00383,pin_first,"PIN 211004, Flat 334, 4th Floor, Cedar Marg, Village Mayurpur, Prayagraj, Prayagraj, Uttar Pradesh",Flat 334,4th Floor,,Cedar Marg,Village Mayurpur,,Prayagraj,Prayagraj,Uttar Pradesh,211004
+L00384,messy,g-146 hari main rd nashik nashik maharashtra 422002,G-146,,,Hari Main Road,,,Nashik,Nashik,Maharashtra,422002
+L00385,full,"Flat 842, 1st Floor, Vijay Towers, Vinoba Enclave Phase 1, Opposite Anand Bus Stand, Chennai, Chennai, Tamil Nadu - 600119",Flat 842,1st Floor,Vijay Towers,,Vinoba Enclave Phase 1,Opposite Anand Bus Stand,Chennai,Chennai,Tamil Nadu,600119
+L00386,compact,"Plot 100, Vikas Street, Block D, Blue Nagar, Gurugram, Gurugram, HR 122005",Plot 100,,,Vikas Street,"Block D, Blue Nagar",,Gurugram,Gurugram,Haryana,122005
+L00387,pin_first,"PIN 625017, Flat 873, Golden Enclave, Royal Road, Madurai, Madurai, Tamil Nadu",Flat 873,,Golden Enclave,Royal Road,,,Madurai,Madurai,Tamil Nadu,625017
+L00388,messy,vikas society raj main rd patel extension behind pearl school jodhpur jodhpur rajasthan 342007,,,Vikas Society,Raj Main Road,Patel Extension,Behind Pearl School,Jodhpur,Jodhpur,Rajasthan,342007
+L00389,full,"Flat 664, 2nd Floor, Rose Society, Pearl Path, Dehradun, Dehradun, Uttarakhand - 248033",Flat 664,2nd Floor,Rose Society,Pearl Path,,,Dehradun,Dehradun,Uttarakhand,248033
+L00390,compact,"H-99, Nirmal Towers, Ivory Vihar, Raipur, Raipur, CG 492010",H-99,,Nirmal Towers,,Ivory Vihar,,Raipur,Raipur,Chhattisgarh,492010
+L00391,pin_first,"PIN 530037, Flat 582, 1st Floor, Golden Apartments, Sunder Path, Village Jawaharpur, Near Vijay Mall, Visakhapatnam, Visakhapatnam, Andhra Pradesh",Flat 582,1st Floor,Golden Apartments,Sunder Path,Village Jawaharpur,Near Vijay Mall,Visakhapatnam,Visakhapatnam,Andhra Pradesh,530037
+L00392,messy,FLAT 481 MEADOW ENCLAVE TILAK STREET VILLAGE TULSIPUR GHAZIABAD GHAZIABAD UTTAR PRADESH 201011,Flat 481,,Meadow Enclave,Tilak Street,Village Tulsipur,,Ghaziabad,Ghaziabad,Uttar Pradesh,201011
+L00393,full,"Flat 673, Sector 33, Ghaziabad, Ghaziabad, Uttar Pradesh - 201016",Flat 673,,,,Sector 33,,Ghaziabad,Ghaziabad,Uttar Pradesh,201016
+L00394,compact,"Plot 71, 6th Cross Road, Ahmedabad, Ahmedabad, GJ 380017",Plot 71,,,6th Cross Road,,,Ahmedabad,Ahmedabad,Gujarat,380017
+L00395,pin_first,"PIN 248115, Flat 268, 2nd Floor, Near Mahavir Mall, Dehradun, Dehradun, Uttarakhand",Flat 268,2nd Floor,,,,Near Mahavir Mall,Dehradun,Dehradun,Uttarakhand,248115
+L00396,messy,orchid residency rajendra extension behind ganga park gurugram gurugram haryana 122016,,,Orchid Residency,,Rajendra Extension,Behind Ganga Park,Gurugram,Gurugram,Haryana,122016
+L00397,full,"H-78, Sai Towers, Block B, Sapphire Garden, Agra, Agra, Uttar Pradesh - 282001",H-78,,Sai Towers,,"Block B, Sapphire Garden",,Agra,Agra,Uttar Pradesh,282001
+L00398,compact,"H.No. 68/3, Royal Villa, Subhash Street, Sector 66, Surat, Surat, GJ 395008",H.No. 68/3,,Royal Villa,Subhash Street,Sector 66,,Surat,Surat,Gujarat,395008
+L00399,pin_first,"PIN 462030, Crystal Vihar, Opposite Vikas Mall, Bhopal, Bhopal, Madhya Pradesh",,,,,Crystal Vihar,Opposite Vikas Mall,Bhopal,Bhopal,Madhya Pradesh,462030
+L00400,messy,KAILASH ENCLAVE RAMA MAIN RD DEEP NAGAR NR RAJ MALL NEW DELHI NEW DELHI DELHI 110002,,,Kailash Enclave,Rama Main Road,Deep Nagar,Near Raj Mall,New Delhi,New Delhi,Delhi,110002
+L00401,full,"Flat 385, Krishna Main Road, Block D, Hari Puram, Srinagar, Srinagar, Jammu and Kashmir - 190004",Flat 385,,,Krishna Main Road,"Block D, Hari Puram",,Srinagar,Srinagar,Jammu and Kashmir,190004
+L00402,compact,"H.No. 33/11, 13th Cross Road, Sector 67, Ahmedabad, Ahmedabad, GJ 380050",H.No. 33/11,,,13th Cross Road,Sector 67,,Ahmedabad,Ahmedabad,Gujarat,380050
+L00403,pin_first,"PIN 313002, 951/B, Mahavir Lane, Near Harmony Park, Udaipur, Udaipur, Rajasthan",951/B,,,Mahavir Lane,,Near Harmony Park,Udaipur,Udaipur,Rajasthan,313002
+L00404,messy,"FLAT 586 ANAND RD BLOCK B, YAMUNA ENCLAVE UDAIPUR UDAIPUR RAJASTHAN 313001",Flat 586,,,Anand Road,"Block B, Yamuna Enclave",,Udaipur,Udaipur,Rajasthan,313001
+L00405,full,"Flat 554, Orchid Society, Royal Street, Gandhi Puram Phase 1, Bhubaneswar, Khordha, Odisha - 751016",Flat 554,,Orchid Society,Royal Street,Gandhi Puram Phase 1,,Bhubaneswar,Khordha,Odisha,751016
+L00406,compact,"Durga Path, Block F, Orchid Nagar, Behind Rose Temple, Thane, Thane, MH 400602",,,,Durga Path,"Block F, Orchid Nagar",Behind Rose Temple,Thane,Thane,Maharashtra,400602
+L00407,pin_first,"PIN 682029, Patel Apartments, Orchid Nagar Phase 3, Next to Bharti Temple, Kochi, Ernakulam, Kerala",,,Patel Apartments,,Orchid Nagar Phase 3,Next to Bharti Temple,Kochi,Ernakulam,Kerala,682029
+L00408,messy,flat 416 crystal towers village saipur thane thane maharashtra 400601,Flat 416,,Crystal Towers,,Village Saipur,,Thane,Thane,Maharashtra,400601
+L00409,full,"Durga Residency, Ganga Vihar, Near Lakeview Mall, Gurugram, Gurugram, Haryana - 122016",,,Durga Residency,,Ganga Vihar,Near Lakeview Mall,Gurugram,Gurugram,Haryana,122016
+L00410,compact,"Flat 117, Rama Apartments, Maple Street, Village Madhavpur, Opposite Durga Mall, Faridabad, Faridabad, HR 121010",Flat 117,,Rama Apartments,Maple Street,Village Madhavpur,Opposite Durga Mall,Faridabad,Faridabad,Haryana,121010
+L00411,pin_first,"PIN 160022, Plot 37, Nehru Path, Village Durgapur, Beside Lotus Bus Stand, Chandigarh, Chandigarh, Chandigarh",Plot 37,,,Nehru Path,Village Durgapur,Beside Lotus Bus Stand,Chandigarh,Chandigarh,Chandigarh,160022
+L00412,messy,anand residency village suryapur next to laxmi school faridabad faridabad haryana 121001,,,Anand Residency,,Village Suryapur,Next to Laxmi School,Faridabad,Faridabad,Haryana,121001
+L00413,full,"House No. 961, Deep Enclave, Jawahar Main Road, Next to Anand Mall, Ahmedabad, Ahmedabad, Gujarat - 380034",House No. 961,,Deep Enclave,Jawahar Main Road,,Next to Anand Mall,Ahmedabad,Ahmedabad,Gujarat,380034
+L00414,compact,"Flat 634, 3rd Floor, Ivory Residency, 26th Cross Road, Jasmine Colony Phase 2, Jodhpur, Jodhpur, RJ 342004",Flat 634,3rd Floor,Ivory Residency,26th Cross Road,Jasmine Colony Phase 2,,Jodhpur,Jodhpur,Rajasthan,342004
+L00415,pin_first,"PIN 201301, Plot 54, Yamuna Enclave, Near Netaji School, Noida, Gautam Buddha Nagar, Uttar Pradesh",Plot 54,,Yamuna Enclave,,,Near Netaji School,Noida,Gautam Buddha Nagar,Uttar Pradesh,201301
+L00416,messy,"flat 917, 6th fl harmony enclave vinoba marg nr sardar park delhi south delhi delhi 110048",Flat 917,6th Floor,Harmony Enclave,Vinoba Marg,,Near Sardar Park,Delhi,South Delhi,Delhi,110048
+L00417,full,"Rose Apartments, Village Lakeviewpur, Behind Madhav Metro Station, Ludhiana, Ludhiana, Punjab - 141007",,,Rose Apartments,,Village Lakeviewpur,Behind Madhav Metro Station,Ludhiana,Ludhiana,Punjab,141007
+L00418,compact,"Plot 52, Deep Society, Krishna Path, Green Colony, Ludhiana, Ludhiana, PB 141011",Plot 52,,Deep Society,Krishna Path,Green Colony,,Ludhiana,Ludhiana,Punjab,141011
+L00419,pin_first,"PIN 641011, Village Saipur, Beside Rose Bus Stand, Coimbatore, Coimbatore, Tamil Nadu",,,,,Village Saipur,Beside Rose Bus Stand,Coimbatore,Coimbatore,Tamil Nadu,641011
+L00420,messy,"286/A BLOCK D, RAMA EXTENSION AMRITSAR AMRITSAR PUNJAB 143005",286/A,,,,"Block D, Rama Extension",,Amritsar,Amritsar,Punjab,143005
+L00421,full,"Meadow Society, Village Palmpur, Near Riverside Metro Station, New Delhi, New Delhi, Delhi - 110054",,,Meadow Society,,Village Palmpur,Near Riverside Metro Station,New Delhi,New Delhi,Delhi,110054
+L00422,compact,"Flat 710, Jawahar Road, Block B, Lakeview Garden, Jodhpur, Jodhpur, RJ 342002",Flat 710,,,Jawahar Road,"Block B, Lakeview Garden",,Jodhpur,Jodhpur,Rajasthan,342002
+L00423,pin_first,"PIN 600007, Madhav Villa, Block F, Hilltop Puram, Near Orchid Park, Chennai, Chennai, Tamil Nadu",,,Madhav Villa,,"Block F, Hilltop Puram",Near Orchid Park,Chennai,Chennai,Tamil Nadu,600007
+L00424,messy,e-179 indira lane thane thane maharashtra 400609,E-179,,,Indira Lane,,,Thane,Thane,Maharashtra,400609
+L00425,full,"Silver Towers, Govind Extension, Opposite Madhav Hospital, Shimla, Shimla, Himachal Pradesh - 171006",,,Silver Towers,,Govind Extension,Opposite Madhav Hospital,Shimla,Shimla,Himachal Pradesh,171006
+L00426,compact,"756/B, Block E, Sunrise Vihar, Behind Blue Metro Station, Jodhpur, Jodhpur, RJ 342009",756/B,,,,"Block E, Sunrise Vihar",Behind Blue Metro Station,Jodhpur,Jodhpur,Rajasthan,342009
+L00427,pin_first,"PIN 751017, Flat 482, Golden Main Road, Bhubaneswar, Khordha, Odisha",Flat 482,,,Golden Main Road,,,Bhubaneswar,Khordha,Odisha,751017
+L00428,messy,indira towers sector 28 nr mahavir metro station lucknow lucknow uttar pradesh 226007,,,Indira Towers,,Sector 28,Near Mahavir Metro Station,Lucknow,Lucknow,Uttar Pradesh,226007
+L00429,full,"Pearl Society, 12th Cross Road, Sector 75, Near Sai Bus Stand, Amritsar, Amritsar, Punjab - 143005",,,Pearl Society,12th Cross Road,Sector 75,Near Sai Bus Stand,Amritsar,Amritsar,Punjab,143005
+L00430,compact,"H.No. 84/21, Sapphire Villa, Laxmi Street, Block B, Garden Vihar, Hyderabad, Hyderabad, TS 500083",H.No. 84/21,,Sapphire Villa,Laxmi Street,"Block B, Garden Vihar",,Hyderabad,Hyderabad,Telangana,500083
+L00431,pin_first,"PIN 201005, 980/B, Nirmal Marg, Ghaziabad, Ghaziabad, Uttar Pradesh",980/B,,,Nirmal Marg,,,Ghaziabad,Ghaziabad,Uttar Pradesh,201005
+L00432,messy,"FLAT 43, 7TH FL 18TH CROSS RD BLOCK C, MAHAVIR VIHAR DEHRADUN DEHRADUN UTTARAKHAND 248040",Flat 43,7th Floor,,18th Cross Road,"Block C, Mahavir Vihar",,Dehradun,Dehradun,Uttarakhand,248040
+L00433,full,"Flat 415, Beside Ivory Hospital, Visakhapatnam, Visakhapatnam, Andhra Pradesh - 530020",Flat 415,,,,,Beside Ivory Hospital,Visakhapatnam,Visakhapatnam,Andhra Pradesh,530020
+L00434,compact,"Plot 249, Harmony Vihar, Thiruvananthapuram, Thiruvananthapuram, KL 695019",Plot 249,,,,Harmony Vihar,,Thiruvananthapuram,Thiruvananthapuram,Kerala,695019
+L00435,pin_first,"PIN 700006, Flat 316, 5th Floor, Rama Towers, Sapphire Marg, Kolkata, Kolkata, West Bengal",Flat 316,5th Floor,Rama Towers,Sapphire Marg,,,Kolkata,Kolkata,West Bengal,700006
+L00436,messy,694/a emerald rd ludhiana ludhiana punjab 141001,694/A,,,Emerald Road,,,Ludhiana,Ludhiana,Punjab,141001
+L00437,full,"Flat 292, Vijay Towers, Harmony Main Road, Raipur, Raipur, Chhattisgarh - 492006",Flat 292,,Vijay Towers,Harmony Main Road,,,Raipur,Raipur,Chhattisgarh,492006
+L00438,compact,"Madhav Lane, Rajendra Vihar, Beside Yamuna Temple, Surat, Surat, GJ 395003",,,,Madhav Lane,Rajendra Vihar,Beside Yamuna Temple,Surat,Surat,Gujarat,395003
+L00439,pin_first,"PIN 600097, E-107, Hilltop Society, Prem Marg, Next to Durga Bus Stand, Chennai, Chennai, Tamil Nadu",E-107,,Hilltop Society,Prem Marg,,Next to Durga Bus Stand,Chennai,Chennai,Tamil Nadu,600097
+L00440,messy,"230/A MEADOW RD BLOCK D, NETAJI ENCLAVE VADODARA VADODARA GUJARAT 390019",230/A,,,Meadow Road,"Block D, Netaji Enclave",,Vadodara,Vadodara,Gujarat,390019
+L00441,full,"Govind Enclave, Village Skylinepur, Delhi, South Delhi, Delhi - 110024",,,Govind Enclave,,Village Skylinepur,,Delhi,South Delhi,Delhi,110024
+L00442,compact,"Bharti Street, Sector 38, Opposite Royal School, Kochi, Ernakulam, KL 682031",,,,Bharti Street,Sector 38,Opposite Royal School,Kochi,Ernakulam,Kerala,682031
+L00443,pin_first,"PIN 201009, H.No. 7/19, Hari Enclave, Kailash Lane, Ghaziabad, Ghaziabad, Uttar Pradesh",H.No. 7/19,,Hari Enclave,Kailash Lane,,,Ghaziabad,Ghaziabad,Uttar Pradesh,201009
+L00444,messy,"silver apts mahavir rd block c, rose enclave opp kamal school mumbai mumbai city maharashtra 400088",,,Silver Apartments,Mahavir Road,"Block C, Rose Enclave",Opposite Kamal School,Mumbai,Mumbai City,Maharashtra,400088
+L00445,full,"Beside Krishna Metro Station, Jaipur, Jaipur, Rajasthan - 302013",,,,,,Beside Krishna Metro Station,Jaipur,Jaipur,Rajasthan,302013
+L00446,compact,"Flat 946, Blue Heights, Crystal Street, Block A, Lakshmi Colony, Opposite Sai Hospital, Ranchi, Ranchi, JH 834002",Flat 946,,Blue Heights,Crystal Street,"Block A, Lakshmi Colony",Opposite Sai Hospital,Ranchi,Ranchi,Jharkhand,834002
+L00447,pin_first,"PIN 211007, Flat 436, Skyline Road, Sector 132, Prayagraj, Prayagraj, Uttar Pradesh",Flat 436,,,Skyline Road,Sector 132,,Prayagraj,Prayagraj,Uttar Pradesh,211007
+L00448,messy,tulsi society 4th cross rd opp nirmal park kolkata kolkata west bengal 700016,,,Tulsi Society,4th Cross Road,,Opposite Nirmal Park,Kolkata,Kolkata,West Bengal,700016
+L00449,full,"Ivory Garden, Opposite Ivory Mall, Kanpur, Kanpur Nagar, Uttar Pradesh - 208005",,,,,Ivory Garden,Opposite Ivory Mall,Kanpur,Kanpur Nagar,Uttar Pradesh,208005
+L00450,compact,"Surya Marg, Near Raj Mall, Lucknow, Lucknow, UP 226004",,,,Surya Marg,,Near Raj Mall,Lucknow,Lucknow,Uttar Pradesh,226004
+L00451,pin_first,"PIN 190016, Flat 451, 5th Floor, Village Saipur, Srinagar, Srinagar, Jammu and Kashmir",Flat 451,5th Floor,,,Village Saipur,,Srinagar,Srinagar,Jammu and Kashmir,190016
+L00452,messy,FLAT 508 11TH CROSS RD SURYA ENCLAVE PHASE 3 MUMBAI MUMBAI CITY MAHARASHTRA 400016,Flat 508,,,11th Cross Road,Surya Enclave Phase 3,,Mumbai,Mumbai City,Maharashtra,400016
+L00453,full,"D-18, Jaipur, Jaipur, Rajasthan - 302036",D-18,,,,,,Jaipur,Jaipur,Rajasthan,302036
+L00454,compact,"Crystal Society, Maple Puram Phase 1, Opposite Govind Hospital, New Delhi, New Delhi, DL 110063",,,Crystal Society,,Maple Puram Phase 1,Opposite Govind Hospital,New Delhi,New Delhi,Delhi,110063
+L00455,pin_first,"PIN 141006, B-60, Village Subhashpur, Ludhiana, Ludhiana, Punjab",B-60,,,,Village Subhashpur,,Ludhiana,Ludhiana,Punjab,141006
+L00456,messy,H-131 LAKEVIEW APTS SAI MAIN RD NR GOVIND METRO STATION THIRUVANANTHAPURAM THIRUVANANTHAPURAM KERALA 695026,H-131,,Lakeview Apartments,Sai Main Road,,Near Govind Metro Station,Thiruvananthapuram,Thiruvananthapuram,Kerala,695026
+L00457,full,"H.No. 20/20, 25th Cross Road, Hilltop Colony Phase 3, Chandigarh, Chandigarh, Chandigarh - 160025",H.No. 20/20,,,25th Cross Road,Hilltop Colony Phase 3,,Chandigarh,Chandigarh,Chandigarh,160025
+L00458,compact,"H.No. 70/35, Deep Towers, Vikas Garden Phase 4, Bhubaneswar, Khordha, OD 751017",H.No. 70/35,,Deep Towers,,Vikas Garden Phase 4,,Bhubaneswar,Khordha,Odisha,751017
+L00459,pin_first,"PIN 201301, Plot 227, 23th Cross Road, Sector 146, Noida, Gautam Buddha Nagar, Uttar Pradesh",Plot 227,,,23th Cross Road,Sector 146,,Noida,Gautam Buddha Nagar,Uttar Pradesh,201301
+L00460,messy,ivory rd lotus extension phase 3 behind vinoba temple dehradun dehradun uttarakhand 248142,,,,Ivory Road,Lotus Extension Phase 3,Behind Vinoba Temple,Dehradun,Dehradun,Uttarakhand,248142
+L00461,full,"Chandra Villa, Sector 110, Behind Cedar Hospital, Noida, Gautam Buddha Nagar, Uttar Pradesh - 201303",,,Chandra Villa,,Sector 110,Behind Cedar Hospital,Noida,Gautam Buddha Nagar,Uttar Pradesh,201303
+L00462,compact,"Plot 152, Govind Villa, Bharti Lane, Sunrise Extension Phase 4, Next to Bharti Hospital, Ghaziabad, Ghaziabad, UP 201008",Plot 152,,Govind Villa,Bharti Lane,Sunrise Extension Phase 4,Next to Bharti Hospital,Ghaziabad,Ghaziabad,Uttar Pradesh,201008
+L00463,pin_first,"PIN 422010, Flat 828, 5th Floor, Rajendra Heights, Skyline Marg, Sector 138, Behind Ganga Hospital, Nashik, Nashik, Maharashtra",Flat 828,5th Floor,Rajendra Heights,Skyline Marg,Sector 138,Behind Ganga Hospital,Nashik,Nashik,Maharashtra,422010
+L00464,messy,VILLAGE KAILASHPUR BEHIND GOVIND MALL MYSURU MYSURU KARNATAKA 570013,,,,,Village Kailashpur,Behind Govind Mall,Mysuru,Mysuru,Karnataka,570013
+L00465,full,"Flat 668, 4th Floor, Prem Path, Village Emeraldpur, Kolkata, Kolkata, West Bengal - 700055",Flat 668,4th Floor,,Prem Path,Village Emeraldpur,,Kolkata,Kolkata,West Bengal,700055
+L00466,compact,"16th Cross Road, Subhash Puram Phase 4, Bengaluru, Bengaluru Urban, KA 560024",,,,16th Cross Road,Subhash Puram Phase 4,,Bengaluru,Bengaluru Urban,Karnataka,560024
+L00467,pin_first,"PIN 682004, H.No. 60/10, Tulsi Villa, Govind Main Road, Subhash Garden Phase 3, Kochi, Ernakulam, Kerala",H.No. 60/10,,Tulsi Villa,Govind Main Road,Subhash Garden Phase 3,,Kochi,Ernakulam,Kerala,682004
+L00468,messy,FLAT 154 SHANTI VILLA SKYLINE PATH SECTOR 52 OPP CHANDRA HOSPITAL UDAIPUR UDAIPUR RAJASTHAN 313002,Flat 154,,Shanti Villa,Skyline Path,Sector 52,Opposite Chandra Hospital,Udaipur,Udaipur,Rajasthan,313002
+L00469,full,"Flat 987, Vikas Lane, Sector 105, Ahmedabad, Ahmedabad, Gujarat - 380043",Flat 987,,,Vikas Lane,Sector 105,,Ahmedabad,Ahmedabad,Gujarat,380043
+L00470,compact,"Madhav Residency, Lakshmi Lane, Village Sapphirepur, Near Sardar Mall, Dehradun, Dehradun, UK 248169",,,Madhav Residency,Lakshmi Lane,Village Sapphirepur,Near Sardar Mall,Dehradun,Dehradun,Uttarakhand,248169
+L00471,pin_first,"PIN 282006, D-109, Kamal Residency, Cedar Street, Beside Golden Park, Agra, Agra, Uttar Pradesh",D-109,,Kamal Residency,Cedar Street,,Beside Golden Park,Agra,Agra,Uttar Pradesh,282006
+L00472,messy,700/B AGRA AGRA UTTAR PRADESH 282006,700/B,,,,,,Agra,Agra,Uttar Pradesh,282006
+L00473,full,"Flat 862, Sardar Street, Block F, Silver Garden, Vadodara, Vadodara, Gujarat - 390001",Flat 862,,,Sardar Street,"Block F, Silver Garden",,Vadodara,Vadodara,Gujarat,390001
+L00474,compact,"Palm Heights, Sardar Street, Harmony Puram, Next to Deep Hospital, Visakhapatnam, Visakhapatnam, AP 530016",,,Palm Heights,Sardar Street,Harmony Puram,Next to Deep Hospital,Visakhapatnam,Visakhapatnam,Andhra Pradesh,530016
+L00475,pin_first,"PIN 208027, Cedar Villa, Kailash Marg, Village Govindpur, Beside Vinoba Metro Station, Kanpur, Kanpur Nagar, Uttar Pradesh",,,Cedar Villa,Kailash Marg,Village Govindpur,Beside Vinoba Metro Station,Kanpur,Kanpur Nagar,Uttar Pradesh,208027
+L00476,messy,"MADHAV RD BLOCK C, INDIRA NAGAR BESIDE LAXMI BUS STAND PANAJI NORTH GOA GOA 403001",,,,Madhav Road,"Block C, Indira Nagar",Beside Laxmi Bus Stand,Panaji,North Goa,Goa,403001
+L00477,full,"Flat 267, 1st Floor, Vinoba Villa, 29th Cross Road, Village Ramapur, Near Sai Temple, Indore, Indore, Madhya Pradesh - 452011",Flat 267,1st Floor,Vinoba Villa,29th Cross Road,Village Ramapur,Near Sai Temple,Indore,Indore,Madhya Pradesh,452011
+L00478,compact,"Flat 51, 1st Floor, Sunrise Enclave, Village Lakshmipur, Beside Skyline Bus Stand, Ranchi, Ranchi, JH 834004",Flat 51,1st Floor,Sunrise Enclave,,Village Lakshmipur,Beside Skyline Bus Stand,Ranchi,Ranchi,Jharkhand,834004
+L00479,pin_first,"PIN 834008, House No. 196, Lotus Colony Phase 4, Ranchi, Ranchi, Jharkhand",House No. 196,,,,Lotus Colony Phase 4,,Ranchi,Ranchi,Jharkhand,834008
+L00480,messy,PATEL TOWERS CHANDRA STREET NEXT TO SHANTI HOSPITAL COIMBATORE COIMBATORE TAMIL NADU 641014,,,Patel Towers,Chandra Street,,Next to Shanti Hospital,Coimbatore,Coimbatore,Tamil Nadu,641014
+L00481,full,"137/C, Orchid Main Road, Village Shivpur, Beside Gandhi Temple, Thiruvananthapuram, Thiruvananthapuram, Kerala - 695030",137/C,,,Orchid Main Road,Village Shivpur,Beside Gandhi Temple,Thiruvananthapuram,Thiruvananthapuram,Kerala,695030
+L00482,compact,"H.No. 78/39, Village Lotuspur, Next to Golden School, Thane, Thane, MH 400615",H.No. 78/39,,,,Village Lotuspur,Next to Golden School,Thane,Thane,Maharashtra,400615
+L00483,pin_first,"PIN 560006, Plot 44, Behind Sapphire Metro Station, Bengaluru, Bengaluru Urban, Karnataka",Plot 44,,,,,Behind Sapphire Metro Station,Bengaluru,Bengaluru Urban,Karnataka,560006
+L00484,messy,"FLAT 131, 6TH FL SUNDER SOCIETY SHYAM LANE VIKAS PURAM GURUGRAM GURUGRAM HARYANA 122009",Flat 131,6th Floor,Sunder Society,Shyam Lane,Vikas Puram,,Gurugram,Gurugram,Haryana,122009
+L00485,full,"Ganga Colony, Next to Shyam School, Gurugram, Gurugram, Haryana - 122018",,,,,Ganga Colony,Next to Shyam School,Gurugram,Gurugram,Haryana,122018
+L00486,compact,"42/D, Rose Towers, Mahavir Road, Surya Colony, Srinagar, Srinagar, JK 190015",42/D,,Rose Towers,Mahavir Road,Surya Colony,,Srinagar,Srinagar,Jammu and Kashmir,190015
+L00487,pin_first,"PIN 781018, House No. 598, Nirmal Path, Next to Kailash Hospital, Guwahati, Kamrup Metropolitan, Assam",House No. 598,,,Nirmal Path,,Next to Kailash Hospital,Guwahati,Kamrup Metropolitan,Assam,781018
+L00488,messy,KAMAL STREET SECTOR 118 NEXT TO LAKEVIEW PARK DELHI SOUTH DELHI DELHI 110035,,,,Kamal Street,Sector 118,Next to Lakeview Park,Delhi,South Delhi,Delhi,110035
+L00489,full,"Flat 672, 9th Floor, Surya Street, Coimbatore, Coimbatore, Tamil Nadu - 641043",Flat 672,9th Floor,,Surya Street,,,Coimbatore,Coimbatore,Tamil Nadu,641043
+L00490,compact,"E-46, Maple Apartments, Orchid Path, Lakshmi Vihar, Bengaluru, Bengaluru Urban, KA 560078",E-46,,Maple Apartments,Orchid Path,Lakshmi Vihar,,Bengaluru,Bengaluru Urban,Karnataka,560078
+L00491,pin_first,"PIN 492012, Laxmi Heights, Next to Riverside Metro Station, Raipur, Raipur, Chhattisgarh",,,Laxmi Heights,,,Next to Riverside Metro Station,Raipur,Raipur,Chhattisgarh,492012
+L00492,messy,B-194 GOLDEN ENCLAVE JAWAHAR RD RAMA PURAM PHASE 2 KOLKATA KOLKATA WEST BENGAL 700035,B-194,,Golden Enclave,Jawahar Road,Rama Puram Phase 2,,Kolkata,Kolkata,West Bengal,700035
+L00493,full,"448/A, 5th Cross Road, Block G, Shanti Extension, Thiruvananthapuram, Thiruvananthapuram, Kerala - 695034",448/A,,,5th Cross Road,"Block G, Shanti Extension",,Thiruvananthapuram,Thiruvananthapuram,Kerala,695034
+L00494,compact,"Flat 526, 9th Floor, Sunrise Towers, Village Indirapur, Mysuru, Mysuru, KA 570002",Flat 526,9th Floor,Sunrise Towers,,Village Indirapur,,Mysuru,Mysuru,Karnataka,570002
+L00495,pin_first,"PIN 110024, Nirmal Villa, 29th Cross Road, Block E, Lakeview Garden, Beside Shyam Hospital, Delhi, South Delhi, Delhi",,,Nirmal Villa,29th Cross Road,"Block E, Lakeview Garden",Beside Shyam Hospital,Delhi,South Delhi,Delhi,110024
+L00496,messy,PLOT 224 13TH CROSS RD GARDEN ENCLAVE CHANDIGARH CHANDIGARH CHANDIGARH 160014,Plot 224,,,13th Cross Road,Garden Enclave,,Chandigarh,Chandigarh,Chandigarh,160014
+L00497,full,"H.No. 89/26, 7th Cross Road, Sector 49, Coimbatore, Coimbatore, Tamil Nadu - 641047",H.No. 89/26,,,7th Cross Road,Sector 49,,Coimbatore,Coimbatore,Tamil Nadu,641047
+L00498,compact,"House No. 447, Sector 78, Amritsar, Amritsar, PB 143004",House No. 447,,,,Sector 78,,Amritsar,Amritsar,Punjab,143004
+L00499,pin_first,"PIN 122016, Flat 171, Bharti Path, Tilak Extension, Gurugram, Gurugram, Haryana",Flat 171,,,Bharti Path,Tilak Extension,,Gurugram,Gurugram,Haryana,122016
+L00500,messy,"FLAT 646, 6TH FL VILLAGE TILAKPUR NEXT TO ROSE MALL BHOPAL BHOPAL MADHYA PRADESH 462004",Flat 646,6th Floor,,,Village Tilakpur,Next to Rose Mall,Bhopal,Bhopal,Madhya Pradesh,462004
+L00501,full,"1th Cross Road, Block E, Govind Vihar, Madurai, Madurai, Tamil Nadu - 625022",,,,1th Cross Road,"Block E, Govind Vihar",,Madurai,Madurai,Tamil Nadu,625022
+L00502,compact,"H.No. 58/28, Surya Society, Sai Lane, Block E, Hilltop Colony, Indore, Indore, MP 452016",H.No. 58/28,,Surya Society,Sai Lane,"Block E, Hilltop Colony",,Indore,Indore,Madhya Pradesh,452016
+L00503,pin_first,"PIN 190013, Mayur Extension Phase 2, Near Garden School, Srinagar, Srinagar, Jammu and Kashmir",,,,,Mayur Extension Phase 2,Near Garden School,Srinagar,Srinagar,Jammu and Kashmir,190013
+L00504,messy,"104/D GANGA RD BLOCK C, MAYUR COLONY CHANDIGARH CHANDIGARH CHANDIGARH 160013",104/D,,,Ganga Road,"Block C, Mayur Colony",,Chandigarh,Chandigarh,Chandigarh,160013
+L00505,full,"Flat 633, 5th Floor, Rama Towers, Noida, Gautam Buddha Nagar, Uttar Pradesh - 201302",Flat 633,5th Floor,Rama Towers,,,,Noida,Gautam Buddha Nagar,Uttar Pradesh,201302
+L00506,compact,"Sector 13, Bengaluru, Bengaluru Urban, KA 560035",,,,,Sector 13,,Bengaluru,Bengaluru Urban,Karnataka,560035
+L00507,pin_first,"PIN 800026, Flat 999, 8th Floor, Kamal Villa, Rajendra Street, Block F, Harmony Garden, Patna, Patna, Bihar",Flat 999,8th Floor,Kamal Villa,Rajendra Street,"Block F, Harmony Garden",,Patna,Patna,Bihar,800026
+L00508,messy,h.no. 18/8 anand marg varanasi varanasi uttar pradesh 221003,H.No. 18/8,,,Anand Marg,,,Varanasi,Varanasi,Uttar Pradesh,221003
+L00509,full,"F-162, Pearl Marg, Cedar Enclave Phase 4, Faridabad, Faridabad, Haryana - 121002",F-162,,,Pearl Marg,Cedar Enclave Phase 4,,Faridabad,Faridabad,Haryana,121002
+L00510,compact,"Flat 454, Ashok Society, Block D, Nehru Enclave, Near Malviya Mall, Hyderabad, Hyderabad, TS 500088",Flat 454,,Ashok Society,,"Block D, Nehru Enclave",Near Malviya Mall,Hyderabad,Hyderabad,Telangana,500088
+L00511,pin_first,"PIN 201017, Tulsi Society, Behind Sapphire Mall, Ghaziabad, Ghaziabad, Uttar Pradesh",,,Tulsi Society,,,Behind Sapphire Mall,Ghaziabad,Ghaziabad,Uttar Pradesh,201017
+L00512,messy,"HOUSE NO. 909 BLOCK G, MAPLE GARDEN BEHIND INDIRA TEMPLE GURUGRAM GURUGRAM HARYANA 122013",House No. 909,,,,"Block G, Maple Garden",Behind Indira Temple,Gurugram,Gurugram,Haryana,122013
+L00513,full,"Raj Road, Block E, Green Garden, Near Chandra Bus Stand, Nashik, Nashik, Maharashtra - 422012",,,,Raj Road,"Block E, Green Garden",Near Chandra Bus Stand,Nashik,Nashik,Maharashtra,422012
+L00514,compact,"Plot 186, Ivory Apartments, Beside Royal Temple, Visakhapatnam, Visakhapatnam, AP 530038",Plot 186,,Ivory Apartments,,,Beside Royal Temple,Visakhapatnam,Visakhapatnam,Andhra Pradesh,530038
+L00515,pin_first,"PIN 201004, Flat 465, Sardar Villa, Sai Street, Village Madhavpur, Ghaziabad, Ghaziabad, Uttar Pradesh",Flat 465,,Sardar Villa,Sai Street,Village Madhavpur,,Ghaziabad,Ghaziabad,Uttar Pradesh,201004
+L00516,messy,h.no. 67/38 silver towers cedar rd laxmi enclave phase 2 hyderabad hyderabad telangana 500095,H.No. 67/38,,Silver Towers,Cedar Road,Laxmi Enclave Phase 2,,Hyderabad,Hyderabad,Telangana,500095
+L00517,full,"E-150, Sunrise Towers, Hyderabad, Hyderabad, Telangana - 500052",E-150,,Sunrise Towers,,,,Hyderabad,Hyderabad,Telangana,500052
+L00518,compact,"Flat 497, 8th Floor, Lakeview Enclave, Opposite Golden Temple, Indore, Indore, MP 452006",Flat 497,8th Floor,,,Lakeview Enclave,Opposite Golden Temple,Indore,Indore,Madhya Pradesh,452006
+L00519,pin_first,"PIN 641027, H.No. 74/19, Malviya Apartments, Tulsi Street, Mahavir Garden, Coimbatore, Coimbatore, Tamil Nadu",H.No. 74/19,,Malviya Apartments,Tulsi Street,Mahavir Garden,,Coimbatore,Coimbatore,Tamil Nadu,641027
+L00520,messy,"rose apts durga path block e, riverside vihar next to laxmi bus stand ghaziabad ghaziabad uttar pradesh 201010",,,Rose Apartments,Durga Path,"Block E, Riverside Vihar",Next to Laxmi Bus Stand,Ghaziabad,Ghaziabad,Uttar Pradesh,201010
+L00521,full,"Jawahar Lane, Orchid Colony Phase 4, Near Harmony Park, Kochi, Ernakulam, Kerala - 682030",,,,Jawahar Lane,Orchid Colony Phase 4,Near Harmony Park,Kochi,Ernakulam,Kerala,682030
+L00522,compact,"Flat 725, Vijay Enclave, Village Gangapur, Ahmedabad, Ahmedabad, GJ 380042",Flat 725,,Vijay Enclave,,Village Gangapur,,Ahmedabad,Ahmedabad,Gujarat,380042
+L00523,pin_first,"PIN 500025, Nirmal Road, Shanti Garden, Beside Harmony Temple, Hyderabad, Hyderabad, Telangana",,,,Nirmal Road,Shanti Garden,Beside Harmony Temple,Hyderabad,Hyderabad,Telangana,500025
+L00524,messy,"flat 504, 6th fl 17th cross rd block a, krishna nagar visakhapatnam visakhapatnam andhra pradesh 530039",Flat 504,6th Floor,,17th Cross Road,"Block A, Krishna Nagar",,Visakhapatnam,Visakhapatnam,Andhra Pradesh,530039
+L00525,full,"Cedar Society, Vinoba Marg, Sector 77, Behind Mahavir Metro Station, Chandigarh, Chandigarh, Chandigarh - 160017",,,Cedar Society,Vinoba Marg,Sector 77,Behind Mahavir Metro Station,Chandigarh,Chandigarh,Chandigarh,160017
+L00526,compact,"Flat 54, 8th Floor, Sardar Towers, 2th Cross Road, Village Cedarpur, Near Cedar Park, Mumbai, Mumbai City, MH 400034",Flat 54,8th Floor,Sardar Towers,2th Cross Road,Village Cedarpur,Near Cedar Park,Mumbai,Mumbai City,Maharashtra,400034
+L00527,pin_first,"PIN 302002, Flat 253, Riverside Road, Jaipur, Jaipur, Rajasthan",Flat 253,,,Riverside Road,,,Jaipur,Jaipur,Rajasthan,302002
+L00528,messy,"FLAT 801, GROUND FL SUNRISE ENCLAVE GURUGRAM GURUGRAM HARYANA 122012",Flat 801,Ground Floor,Sunrise Enclave,,,,Gurugram,Gurugram,Haryana,122012
+L00529,full,"280/C, Raj Lane, Opposite Govind Hospital, Faridabad, Faridabad, Haryana - 121001",280/C,,,Raj Lane,,Opposite Govind Hospital,Faridabad,Faridabad,Haryana,121001
+L00530,compact,"Kanpur, Kanpur Nagar, UP 208013",,,,,,,Kanpur,Kanpur Nagar,Uttar Pradesh,208013
+L00531,pin_first,"PIN 143005, H.No. 88/22, Block B, Vinoba Vihar, Beside Yamuna Temple, Amritsar, Amritsar, Punjab",H.No. 88/22,,,,"Block B, Vinoba Vihar",Beside Yamuna Temple,Amritsar,Amritsar,Punjab,143005
+L00532,messy,"FLAT 624, 8TH FL ASHOK SOCIETY INDIRA GARDEN PHASE 1 PANAJI NORTH GOA GOA 403002",Flat 624,8th Floor,Ashok Society,,Indira Garden Phase 1,,Panaji,North Goa,Goa,403002
+L00533,full,"Lotus Villa, Sector 32, Opposite Harmony Temple, Dehradun, Dehradun, Uttarakhand - 248114",,,Lotus Villa,,Sector 32,Opposite Harmony Temple,Dehradun,Dehradun,Uttarakhand,248114
+L00534,compact,"Village Tulsipur, Opposite Sai Metro Station, Jaipur, Jaipur, RJ 302002",,,,,Village Tulsipur,Opposite Sai Metro Station,Jaipur,Jaipur,Rajasthan,302002
+L00535,pin_first,"PIN 440003, House No. 8, Palm Apartments, Nehru Extension Phase 2, Nagpur, Nagpur, Maharashtra",House No. 8,,Palm Apartments,,Nehru Extension Phase 2,,Nagpur,Nagpur,Maharashtra,440003
+L00536,messy,3TH CROSS RD VILLAGE SAIPUR MYSURU MYSURU KARNATAKA 570022,,,,3th Cross Road,Village Saipur,,Mysuru,Mysuru,Karnataka,570022
+L00537,full,"Shiv Society, Sunrise Main Road, Sector 83, Next to Sunder Temple, Ahmedabad, Ahmedabad, Gujarat - 380013",,,Shiv Society,Sunrise Main Road,Sector 83,Next to Sunder Temple,Ahmedabad,Ahmedabad,Gujarat,380013
+L00538,compact,"H.No. 67/3, Pearl Lane, Sector 101, Near Chandra Park, Shimla, Shimla, HP 171009",H.No. 67/3,,,Pearl Lane,Sector 101,Near Chandra Park,Shimla,Shimla,Himachal Pradesh,171009
+L00539,pin_first,"PIN 302028, Govind Main Road, Sector 123, Near Yamuna Bus Stand, Jaipur, Jaipur, Rajasthan",,,,Govind Main Road,Sector 123,Near Yamuna Bus Stand,Jaipur,Jaipur,Rajasthan,302028
+L00540,messy,house no. 982 ganga villa hari lane sector 115 udaipur udaipur rajasthan 313002,House No. 982,,Ganga Villa,Hari Lane,Sector 115,,Udaipur,Udaipur,Rajasthan,313002
+L00541,full,"Flat 802, 6th Floor, Harmony Apartments, Ganga Street, Ghaziabad, Ghaziabad, Uttar Pradesh - 201002",Flat 802,6th Floor,Harmony Apartments,Ganga Street,,,Ghaziabad,Ghaziabad,Uttar Pradesh,201002
+L00542,compact,"Flat 465, Sunrise Enclave, Chandra Path, Village Patelpur, Near Govind Mall, Madurai, Madurai, TN 625014",Flat 465,,Sunrise Enclave,Chandra Path,Village Patelpur,Near Govind Mall,Madurai,Madurai,Tamil Nadu,625014
+L00543,pin_first,"PIN 141010, Plot 91, Harmony Residency, Gandhi Marg, Emerald Puram Phase 3, Beside Mahavir School, Ludhiana, Ludhiana, Punjab",Plot 91,,Harmony Residency,Gandhi Marg,Emerald Puram Phase 3,Beside Mahavir School,Ludhiana,Ludhiana,Punjab,141010
+L00544,messy,plot 95 mahavir rd village gangapur kolkata kolkata west bengal 700040,Plot 95,,,Mahavir Road,Village Gangapur,,Kolkata,Kolkata,West Bengal,700040
+L00545,full,"Hilltop Lane, Village Yamunapur, Next to Yamuna School, Ludhiana, Ludhiana, Punjab - 141011",,,,Hilltop Lane,Village Yamunapur,Next to Yamuna School,Ludhiana,Ludhiana,Punjab,141011
+L00546,compact,"Rama Main Road, Village Rajpur, Behind Lotus School, Varanasi, Varanasi, UP 221008",,,,Rama Main Road,Village Rajpur,Behind Lotus School,Varanasi,Varanasi,Uttar Pradesh,221008
+L00547,pin_first,"PIN 462012, Ashok Apartments, Mahavir Street, Village Silverpur, Near Prem School, Bhopal, Bhopal, Madhya Pradesh",,,Ashok Apartments,Mahavir Street,Village Silverpur,Near Prem School,Bhopal,Bhopal,Madhya Pradesh,462012
+L00548,messy,PLOT 185 SHANTI RESIDENCY 9TH CROSS RD OPP LOTUS PARK SURAT SURAT GUJARAT 395003,Plot 185,,Shanti Residency,9th Cross Road,,Opposite Lotus Park,Surat,Surat,Gujarat,395003
+L00549,full,"Sardar Heights, Village Skylinepur, Agra, Agra, Uttar Pradesh - 282006",,,Sardar Heights,,Village Skylinepur,,Agra,Agra,Uttar Pradesh,282006
+L00550,compact,"Flat 814, 9th Floor, Lotus Society, Durga Lane, Village Tilakpur, Lucknow, Lucknow, UP 226004",Flat 814,9th Floor,Lotus Society,Durga Lane,Village Tilakpur,,Lucknow,Lucknow,Uttar Pradesh,226004
+L00551,pin_first,"PIN 400032, Plot 224, Emerald Enclave, Sector 121, Mumbai, Mumbai City, Maharashtra",Plot 224,,Emerald Enclave,,Sector 121,,Mumbai,Mumbai City,Maharashtra,400032
+L00552,messy,F-128 SAPPHIRE MAIN RD MEADOW VIHAR PHASE 4 MADURAI MADURAI TAMIL NADU 625003,F-128,,,Sapphire Main Road,Meadow Vihar Phase 4,,Madurai,Madurai,Tamil Nadu,625003
+L00553,full,"House No. 463, Lotus Lane, Block C, Indira Colony, Thiruvananthapuram, Thiruvananthapuram, Kerala - 695003",House No. 463,,,Lotus Lane,"Block C, Indira Colony",,Thiruvananthapuram,Thiruvananthapuram,Kerala,695003
+L00554,compact,"House No. 598, Emerald Enclave, Skyline Path, Vikas Vihar Phase 4, Next to Sai Hospital, Surat, Surat, GJ 395008",House No. 598,,Emerald Enclave,Skyline Path,Vikas Vihar Phase 4,Next to Sai Hospital,Surat,Surat,Gujarat,395008
+L00555,pin_first,"PIN 695005, Flat 302, 1st Floor, Near Silver Temple, Thiruvananthapuram, Thiruvananthapuram, Kerala",Flat 302,1st Floor,,,,Near Silver Temple,Thiruvananthapuram,Thiruvananthapuram,Kerala,695005
+L00556,messy,H.NO. 33/20 BESIDE MADHAV BUS STAND VISAKHAPATNAM VISAKHAPATNAM ANDHRA PRADESH 530013,H.No. 33/20,,,,,Beside Madhav Bus Stand,Visakhapatnam,Visakhapatnam,Andhra Pradesh,530013
+L00557,full,"Plot 73, Ashok Enclave Phase 2, Visakhapatnam, Visakhapatnam, Andhra Pradesh - 530017",Plot 73,,,,Ashok Enclave Phase 2,,Visakhapatnam,Visakhapatnam,Andhra Pradesh,530017
+L00558,compact,"Sai Enclave, Hilltop Main Road, Near Vikas Bus Stand, Jaipur, Jaipur, RJ 302015",,,Sai Enclave,Hilltop Main Road,,Near Vikas Bus Stand,Jaipur,Jaipur,Rajasthan,302015
+L00559,pin_first,"PIN 141007, Chandra Street, Vijay Puram, Behind Green School, Ludhiana, Ludhiana, Punjab",,,,Chandra Street,Vijay Puram,Behind Green School,Ludhiana,Ludhiana,Punjab,141007
+L00560,messy,"tulsi heights deep marg block e, palm enclave next to govind mall indore indore madhya pradesh 452014",,,Tulsi Heights,Deep Marg,"Block E, Palm Enclave",Next to Govind Mall,Indore,Indore,Madhya Pradesh,452014
+L00561,full,"655/C, Kamal Society, 23th Cross Road, Sector 48, Next to Surya School, Kolkata, Kolkata, West Bengal - 700014",655/C,,Kamal Society,23th Cross Road,Sector 48,Next to Surya School,Kolkata,Kolkata,West Bengal,700014
+L00562,compact,"Gandhi Heights, 28th Cross Road, Near Laxmi Mall, Jaipur, Jaipur, RJ 302019",,,Gandhi Heights,28th Cross Road,,Near Laxmi Mall,Jaipur,Jaipur,Rajasthan,302019
+L00563,pin_first,"PIN 452016, Rajendra Residency, Mayur Extension Phase 3, Beside Lakeview Hospital, Indore, Indore, Madhya Pradesh",,,Rajendra Residency,,Mayur Extension Phase 3,Beside Lakeview Hospital,Indore,Indore,Madhya Pradesh,452016
+L00564,messy,maple enclave village rosepur beside durga park ludhiana ludhiana punjab 141001,,,Maple Enclave,,Village Rosepur,Beside Durga Park,Ludhiana,Ludhiana,Punjab,141001
+L00565,full,"Plot 101, Netaji Extension, Thiruvananthapuram, Thiruvananthapuram, Kerala - 695030",Plot 101,,,,Netaji Extension,,Thiruvananthapuram,Thiruvananthapuram,Kerala,695030
+L00566,compact,"Kailash Towers, Sunder Puram, Near Raj Metro Station, Ranchi, Ranchi, JH 834007",,,Kailash Towers,,Sunder Puram,Near Raj Metro Station,Ranchi,Ranchi,Jharkhand,834007
+L00567,pin_first,"PIN 452018, H.No. 10/7, Shiv Colony, Indore, Indore, Madhya Pradesh",H.No. 10/7,,,,Shiv Colony,,Indore,Indore,Madhya Pradesh,452018
+L00568,messy,391/C SECTOR 65 OPP VINOBA PARK RANCHI RANCHI JHARKHAND 834001,391/C,,,,Sector 65,Opposite Vinoba Park,Ranchi,Ranchi,Jharkhand,834001
+L00569,full,"House No. 731, Mayur Marg, Bhubaneswar, Khordha, Odisha - 751015",House No. 731,,,Mayur Marg,,,Bhubaneswar,Khordha,Odisha,751015
+L00570,compact,"C-20, Harmony Street, Sector 137, Near Crystal Park, Chandigarh, Chandigarh, CH 160019",C-20,,,Harmony Street,Sector 137,Near Crystal Park,Chandigarh,Chandigarh,Chandigarh,160019
+L00571,pin_first,"PIN 248169, Vijay Towers, 25th Cross Road, Shanti Vihar, Dehradun, Dehradun, Uttarakhand",,,Vijay Towers,25th Cross Road,Shanti Vihar,,Dehradun,Dehradun,Uttarakhand,248169
+L00572,messy,flat 15 patel society nehru main rd emerald nagar phase 3 opp rajendra mall ludhiana ludhiana punjab 141002,Flat 15,,Patel Society,Nehru Main Road,Emerald Nagar Phase 3,Opposite Rajendra Mall,Ludhiana,Ludhiana,Punjab,141002
+L00573,full,"Flat 366, Ashok Towers, Rama Road, Block F, Golden Nagar, Opposite Cedar Hospital, Raipur, Raipur, Chhattisgarh - 492002",Flat 366,,Ashok Towers,Rama Road,"Block F, Golden Nagar",Opposite Cedar Hospital,Raipur,Raipur,Chhattisgarh,492002
+L00574,compact,"Nehru Heights, Madhav Vihar Phase 2, Behind Garden Temple, Coimbatore, Coimbatore, TN 641032",,,Nehru Heights,,Madhav Vihar Phase 2,Behind Garden Temple,Coimbatore,Coimbatore,Tamil Nadu,641032
+L00575,pin_first,"PIN 400601, 392/B, Sector 32, Next to Shanti Mall, Thane, Thane, Maharashtra",392/B,,,,Sector 32,Next to Shanti Mall,Thane,Thane,Maharashtra,400601
+L00576,messy,304/B RAJENDRA SOCIETY HARMONY MAIN RD BEHIND DURGA MALL KANPUR KANPUR NAGAR UTTAR PRADESH 208002,304/B,,Rajendra Society,Harmony Main Road,,Behind Durga Mall,Kanpur,Kanpur Nagar,Uttar Pradesh,208002
+L00577,full,"Yamuna Heights, Shanti Main Road, Lotus Extension, Next to Anand Temple, Indore, Indore, Madhya Pradesh - 452010",,,Yamuna Heights,Shanti Main Road,Lotus Extension,Next to Anand Temple,Indore,Indore,Madhya Pradesh,452010
+L00578,compact,"Mahavir Residency, 18th Cross Road, Bhubaneswar, Khordha, OD 751003",,,Mahavir Residency,18th Cross Road,,,Bhubaneswar,Khordha,Odisha,751003
+L00579,pin_first,"PIN 342009, 319/B, 8th Cross Road, Village Riversidepur, Jodhpur, Jodhpur, Rajasthan",319/B,,,8th Cross Road,Village Riversidepur,,Jodhpur,Jodhpur,Rajasthan,342009
+L00580,messy,silver towers sunrise lane malviya garden phase 4 next to sunrise bus stand ludhiana ludhiana punjab 141005,,,Silver Towers,Sunrise Lane,Malviya Garden Phase 4,Next to Sunrise Bus Stand,Ludhiana,Ludhiana,Punjab,141005
+L00581,full,"Flat 264, 8th Floor, Vijay Towers, Meadow Colony, Opposite Anand Temple, Vadodara, Vadodara, Gujarat - 390020",Flat 264,8th Floor,Vijay Towers,,Meadow Colony,Opposite Anand Temple,Vadodara,Vadodara,Gujarat,390020
+L00582,compact,"G-191, Rose Heights, Deep Nagar Phase 4, Guwahati, Kamrup Metropolitan, AS 781024",G-191,,Rose Heights,,Deep Nagar Phase 4,,Guwahati,Kamrup Metropolitan,Assam,781024
+L00583,pin_first,"PIN 121004, Next to Golden Park, Faridabad, Faridabad, Haryana",,,,,,Next to Golden Park,Faridabad,Faridabad,Haryana,121004
+L00584,messy,27th cross rd sector 38 next to mahavir hospital ghaziabad ghaziabad uttar pradesh 201013,,,,27th Cross Road,Sector 38,Next to Mahavir Hospital,Ghaziabad,Ghaziabad,Uttar Pradesh,201013
+L00585,full,"Flat 660, 9th Floor, Sunrise Colony, Chennai, Chennai, Tamil Nadu - 600042",Flat 660,9th Floor,,,Sunrise Colony,,Chennai,Chennai,Tamil Nadu,600042
+L00586,compact,"E-188, Jawahar Apartments, Opposite Subhash Park, Udaipur, Udaipur, RJ 313003",E-188,,Jawahar Apartments,,,Opposite Subhash Park,Udaipur,Udaipur,Rajasthan,313003
+L00587,pin_first,"PIN 143006, Plot 2, Sector 107, Amritsar, Amritsar, Punjab",Plot 2,,,,Sector 107,,Amritsar,Amritsar,Punjab,143006
+L00588,messy,golden residency ivory nagar opp nirmal school thiruvananthapuram thiruvananthapuram kerala 695019,,,Golden Residency,,Ivory Nagar,Opposite Nirmal School,Thiruvananthapuram,Thiruvananthapuram,Kerala,695019
+L00589,full,"H-161, Indira Street, Sector 71, Near Sardar Metro Station, Chandigarh, Chandigarh, Chandigarh - 160013",H-161,,,Indira Street,Sector 71,Near Sardar Metro Station,Chandigarh,Chandigarh,Chandigarh,160013
+L00590,compact,"Subhash Villa, Sector 25, Near Lotus Mall, Bhubaneswar, Khordha, OD 751022",,,Subhash Villa,,Sector 25,Near Lotus Mall,Bhubaneswar,Khordha,Odisha,751022
+L00591,pin_first,"PIN 500098, 485/C, Green Street, Hyderabad, Hyderabad, Telangana",485/C,,,Green Street,,,Hyderabad,Hyderabad,Telangana,500098
+L00592,messy,"FLAT 999, 7TH FL YAMUNA VILLA CHANDRA EXTENSION BESIDE SUNDER PARK DEHRADUN DEHRADUN UTTARAKHAND 248103",Flat 999,7th Floor,Yamuna Villa,,Chandra Extension,Beside Sunder Park,Dehradun,Dehradun,Uttarakhand,248103
+L00593,full,"528/D, Vinoba Road, Sector 84, Jodhpur, Jodhpur, Rajasthan - 342006",528/D,,,Vinoba Road,Sector 84,,Jodhpur,Jodhpur,Rajasthan,342006
+L00594,compact,"Flat 357, Meadow Society, Block E, Patel Puram, Beside Ivory Temple, Jaipur, Jaipur, RJ 302039",Flat 357,,Meadow Society,,"Block E, Patel Puram",Beside Ivory Temple,Jaipur,Jaipur,Rajasthan,302039
+L00595,pin_first,"PIN 211016, Hilltop Residency, Beside Sardar School, Prayagraj, Prayagraj, Uttar Pradesh",,,Hilltop Residency,,,Beside Sardar School,Prayagraj,Prayagraj,Uttar Pradesh,211016
+L00596,messy,CHANDRA MARG NEXT TO SUNDER SCHOOL AMRITSAR AMRITSAR PUNJAB 143002,,,,Chandra Marg,,Next to Sunder School,Amritsar,Amritsar,Punjab,143002
+L00597,full,"Next to Jawahar Bus Stand, Dehradun, Dehradun, Uttarakhand - 248122",,,,,,Next to Jawahar Bus Stand,Dehradun,Dehradun,Uttarakhand,248122
+L00598,compact,"Block D, Lotus Puram, Beside Skyline Bus Stand, Panaji, North Goa, GA 403003",,,,,"Block D, Lotus Puram",Beside Skyline Bus Stand,Panaji,North Goa,Goa,403003
+L00599,pin_first,"PIN 302015, Plot 23, Green Society, 4th Cross Road, Vikas Enclave, Jaipur, Jaipur, Rajasthan",Plot 23,,Green Society,4th Cross Road,Vikas Enclave,,Jaipur,Jaipur,Rajasthan,302015
+L00600,messy,house no. 868 sunrise heights new delhi new delhi delhi 110040,House No. 868,,Sunrise Heights,,,,New Delhi,New Delhi,Delhi,110040
+L00601,full,"Flat 405, 4th Floor, Lakeview Heights, Mahavir Extension Phase 3, Near Vikas Hospital, Dehradun, Dehradun, Uttarakhand - 248155",Flat 405,4th Floor,Lakeview Heights,,Mahavir Extension Phase 3,Near Vikas Hospital,Dehradun,Dehradun,Uttarakhand,248155
+L00602,compact,"647/B, Lotus Apartments, Rama Puram, Guwahati, Kamrup Metropolitan, AS 781008",647/B,,Lotus Apartments,,Rama Puram,,Guwahati,Kamrup Metropolitan,Assam,781008
+L00603,pin_first,"PIN 160032, Mayur Apartments, Meadow Street, Beside Surya Hospital, Chandigarh, Chandigarh, Chandigarh",,,Mayur Apartments,Meadow Street,,Beside Surya Hospital,Chandigarh,Chandigarh,Chandigarh,160032
+L00604,messy,ganga main rd madhav enclave behind mahavir school panaji north goa goa 403002,,,,Ganga Main Road,Madhav Enclave,Behind Mahavir School,Panaji,North Goa,Goa,403002
+L00605,full,"Kamal Society, Next to Nehru Temple, Ludhiana, Ludhiana, Punjab - 141012",,,Kamal Society,,,Next to Nehru Temple,Ludhiana,Ludhiana,Punjab,141012
+L00606,compact,"Ganga Apartments, Village Skylinepur, Varanasi, Varanasi, UP 221006",,,Ganga Apartments,,Village Skylinepur,,Varanasi,Varanasi,Uttar Pradesh,221006
+L00607,pin_first,"PIN 682026, Flat 247, 2nd Floor, Tulsi Society, Sector 119, Kochi, Ernakulam, Kerala",Flat 247,2nd Floor,Tulsi Society,,Sector 119,,Kochi,Ernakulam,Kerala,682026
+L00608,messy,377/a indira apts emerald marg village gardenpur nr nirmal metro station thiruvananthapuram thiruvananthapuram kerala 695025,377/A,,Indira Apartments,Emerald Marg,Village Gardenpur,Near Nirmal Metro Station,Thiruvananthapuram,Thiruvananthapuram,Kerala,695025
+L00609,full,"Flat 102, Nirmal Towers, Sapphire Path, Village Lakshmipur, Thiruvananthapuram, Thiruvananthapuram, Kerala - 695028",Flat 102,,Nirmal Towers,Sapphire Path,Village Lakshmipur,,Thiruvananthapuram,Thiruvananthapuram,Kerala,695028
+L00610,compact,"Nirmal Apartments, Lakshmi Road, Mayur Nagar, Near Indira Temple, Amritsar, Amritsar, PB 143006",,,Nirmal Apartments,Lakshmi Road,Mayur Nagar,Near Indira Temple,Amritsar,Amritsar,Punjab,143006
+L00611,pin_first,"PIN 781020, Flat 434, 17th Cross Road, Beside Harmony School, Guwahati, Kamrup Metropolitan, Assam",Flat 434,,,17th Cross Road,,Beside Harmony School,Guwahati,Kamrup Metropolitan,Assam,781020
+L00612,messy,village emeraldpur nr durga school mysuru mysuru karnataka 570016,,,,,Village Emeraldpur,Near Durga School,Mysuru,Mysuru,Karnataka,570016
+L00613,full,"Madhav Enclave, Sunder Marg, Hari Extension Phase 3, Opposite Maple Metro Station, Gurugram, Gurugram, Haryana - 122010",,,Madhav Enclave,Sunder Marg,Hari Extension Phase 3,Opposite Maple Metro Station,Gurugram,Gurugram,Haryana,122010
+L00614,compact,"Subhash Main Road, Golden Extension, Beside Mayur Metro Station, Kanpur, Kanpur Nagar, UP 208009",,,,Subhash Main Road,Golden Extension,Beside Mayur Metro Station,Kanpur,Kanpur Nagar,Uttar Pradesh,208009
+L00615,pin_first,"PIN 122011, Chandra Enclave, Krishna Main Road, Sector 85, Behind Yamuna Bus Stand, Gurugram, Gurugram, Haryana",,,Chandra Enclave,Krishna Main Road,Sector 85,Behind Yamuna Bus Stand,Gurugram,Gurugram,Haryana,122011
+L00616,messy,ASHOK APTS LOTUS RD BESIDE VIJAY MALL AHMEDABAD AHMEDABAD GUJARAT 380010,,,Ashok Apartments,Lotus Road,,Beside Vijay Mall,Ahmedabad,Ahmedabad,Gujarat,380010
+L00617,full,"Plot 142, Kailash Apartments, Orchid Marg, Village Maplepur, Bhubaneswar, Khordha, Odisha - 751004",Plot 142,,Kailash Apartments,Orchid Marg,Village Maplepur,,Bhubaneswar,Khordha,Odisha,751004
+L00618,compact,"Flat 674, Lotus Enclave, Golden Main Road, Prayagraj, Prayagraj, UP 211009",Flat 674,,Lotus Enclave,Golden Main Road,,,Prayagraj,Prayagraj,Uttar Pradesh,211009
+L00619,pin_first,"PIN 452015, H.No. 60/33, Sunrise Enclave, Indore, Indore, Madhya Pradesh",H.No. 60/33,,Sunrise Enclave,,,,Indore,Indore,Madhya Pradesh,452015
+L00620,messy,JAWAHAR MAIN RD JAWAHAR COLONY NR SURYA MALL VADODARA VADODARA GUJARAT 390021,,,,Jawahar Main Road,Jawahar Colony,Near Surya Mall,Vadodara,Vadodara,Gujarat,390021
+L00621,full,"Lakshmi Path, Anand Puram, Beside Blue School, New Delhi, New Delhi, Delhi - 110055",,,,Lakshmi Path,Anand Puram,Beside Blue School,New Delhi,New Delhi,Delhi,110055
+L00622,compact,"Riverside Residency, Opposite Netaji Temple, Dehradun, Dehradun, UK 248136",,,Riverside Residency,,,Opposite Netaji Temple,Dehradun,Dehradun,Uttarakhand,248136
+L00623,pin_first,"PIN 440009, Flat 433, Nehru Heights, Lakshmi Street, Block C, Raj Nagar, Nagpur, Nagpur, Maharashtra",Flat 433,,Nehru Heights,Lakshmi Street,"Block C, Raj Nagar",,Nagpur,Nagpur,Maharashtra,440009
+L00624,messy,plot 238 next to rose temple mysuru mysuru karnataka 570013,Plot 238,,,,,Next to Rose Temple,Mysuru,Mysuru,Karnataka,570013
+L00625,full,"H.No. 14/1, Nirmal Towers, 16th Cross Road, Village Emeraldpur, Madurai, Madurai, Tamil Nadu - 625015",H.No. 14/1,,Nirmal Towers,16th Cross Road,Village Emeraldpur,,Madurai,Madurai,Tamil Nadu,625015
+L00626,compact,"Shiv Residency, Silver Path, Behind Kamal Metro Station, Indore, Indore, MP 452004",,,Shiv Residency,Silver Path,,Behind Kamal Metro Station,Indore,Indore,Madhya Pradesh,452004
+L00627,pin_first,"PIN 248113, H.No. 96/28, Prem Apartments, 13th Cross Road, Block A, Mayur Puram, Next to Subhash Temple, Dehradun, Dehradun, Uttarakhand",H.No. 96/28,,Prem Apartments,13th Cross Road,"Block A, Mayur Puram",Next to Subhash Temple,Dehradun,Dehradun,Uttarakhand,248113
+L00628,messy,FLAT 333 ORCHID MARG SECTOR 6 BEHIND IVORY TEMPLE INDORE INDORE MADHYA PRADESH 452016,Flat 333,,,Orchid Marg,Sector 6,Behind Ivory Temple,Indore,Indore,Madhya Pradesh,452016
+L00629,full,"Ashok Towers, Indira Path, Emerald Colony, Near Shyam Park, Jodhpur, Jodhpur, Rajasthan - 342001",,,Ashok Towers,Indira Path,Emerald Colony,Near Shyam Park,Jodhpur,Jodhpur,Rajasthan,342001
+L00630,compact,"Kamal Society, Malviya Colony, Next to Deep Hospital, Jodhpur, Jodhpur, RJ 342011",,,Kamal Society,,Malviya Colony,Next to Deep Hospital,Jodhpur,Jodhpur,Rajasthan,342011
+L00631,pin_first,"PIN 141003, House No. 94, Sai Marg, Gandhi Extension Phase 4, Ludhiana, Ludhiana, Punjab",House No. 94,,,Sai Marg,Gandhi Extension Phase 4,,Ludhiana,Ludhiana,Punjab,141003
+L00632,messy,"plot 242 pearl residency 2th cross rd block b, surya enclave beside kailash metro station vadodara vadodara gujarat 390004",Plot 242,,Pearl Residency,2th Cross Road,"Block B, Surya Enclave",Beside Kailash Metro Station,Vadodara,Vadodara,Gujarat,390004
+L00633,full,"Flat 100, Block F, Silver Puram, Bhubaneswar, Khordha, Odisha - 751012",Flat 100,,,,"Block F, Silver Puram",,Bhubaneswar,Khordha,Odisha,751012
+L00634,compact,"Plot 54, 21th Cross Road, Sector 11, Hyderabad, Hyderabad, TS 500078",Plot 54,,,21th Cross Road,Sector 11,,Hyderabad,Hyderabad,Telangana,500078
+L00635,pin_first,"PIN 695013, 948/A, Green Heights, Opposite Durga School, Thiruvananthapuram, Thiruvananthapuram, Kerala",948/A,,Green Heights,,,Opposite Durga School,Thiruvananthapuram,Thiruvananthapuram,Kerala,695013
+L00636,messy,PLOT 229 LUDHIANA LUDHIANA PUNJAB 141007,Plot 229,,,,,,Ludhiana,Ludhiana,Punjab,141007
+L00637,full,"Ivory Road, Block F, Laxmi Vihar, Beside Gandhi Bus Stand, Patna, Patna, Bihar - 800021",,,,Ivory Road,"Block F, Laxmi Vihar",Beside Gandhi Bus Stand,Patna,Patna,Bihar,800021
+L00638,compact,"Emerald Apartments, Orchid Lane, Behind Rajendra School, Panaji, North Goa, GA 403002",,,Emerald Apartments,Orchid Lane,,Behind Rajendra School,Panaji,North Goa,Goa,403002
+L00639,pin_first,"PIN 110021, Flat 901, 8th Floor, Block G, Rama Vihar, New Delhi, New Delhi, Delhi",Flat 901,8th Floor,,,"Block G, Rama Vihar",,New Delhi,New Delhi,Delhi,110021
+L00640,messy,"flat 547, 4th fl durga society sector 64 bengaluru bengaluru urban karnataka 560016",Flat 547,4th Floor,Durga Society,,Sector 64,,Bengaluru,Bengaluru Urban,Karnataka,560016
+L00641,full,"H.No. 42/6, Cedar Extension, Near Ashok Bus Stand, Agra, Agra, Uttar Pradesh - 282001",H.No. 42/6,,,,Cedar Extension,Near Ashok Bus Stand,Agra,Agra,Uttar Pradesh,282001
+L00642,compact,"Shiv Apartments, Kamal Main Road, Shiv Garden Phase 2, Opposite Vinoba Hospital, Pune, Pune, MH 411015",,,Shiv Apartments,Kamal Main Road,Shiv Garden Phase 2,Opposite Vinoba Hospital,Pune,Pune,Maharashtra,411015
+L00643,pin_first,"PIN 143005, C-115, Skyline Heights, Jasmine Marg, Patel Extension, Amritsar, Amritsar, Punjab",C-115,,Skyline Heights,Jasmine Marg,Patel Extension,,Amritsar,Amritsar,Punjab,143005
+L00644,messy,FLAT 907 PALM SOCIETY 8TH CROSS RD KAILASH PURAM PHASE 2 CHANDIGARH CHANDIGARH CHANDIGARH 160019,Flat 907,,Palm Society,8th Cross Road,Kailash Puram Phase 2,,Chandigarh,Chandigarh,Chandigarh,160019
+L00645,full,"Flat 113, Indira Vihar, Beside Ashok Bus Stand, Coimbatore, Coimbatore, Tamil Nadu - 641007",Flat 113,,,,Indira Vihar,Beside Ashok Bus Stand,Coimbatore,Coimbatore,Tamil Nadu,641007
+L00646,compact,"H.No. 91/6, Garden Villa, Mayur Street, Shanti Nagar, New Delhi, New Delhi, DL 110014",H.No. 91/6,,Garden Villa,Mayur Street,Shanti Nagar,,New Delhi,New Delhi,Delhi,110014
+L00647,pin_first,"PIN 380041, Flat 845, 6th Floor, Tilak Apartments, Chandra Marg, Royal Puram, Next to Krishna Metro Station, Ahmedabad, Ahmedabad, Gujarat",Flat 845,6th Floor,Tilak Apartments,Chandra Marg,Royal Puram,Next to Krishna Metro Station,Ahmedabad,Ahmedabad,Gujarat,380041
+L00648,messy,PLOT 92 YAMUNA APTS INDIRA RD SUNRISE EXTENSION OPP SUNRISE SCHOOL FARIDABAD FARIDABAD HARYANA 121002,Plot 92,,Yamuna Apartments,Indira Road,Sunrise Extension,Opposite Sunrise School,Faridabad,Faridabad,Haryana,121002
+L00649,full,"Plot 90, Golden Street, Shimla, Shimla, Himachal Pradesh - 171005",Plot 90,,,Golden Street,,,Shimla,Shimla,Himachal Pradesh,171005
+L00650,compact,"Flat 797, 6th Floor, Garden Road, Sunder Colony Phase 1, Opposite Nirmal Bus Stand, Lucknow, Lucknow, UP 226026",Flat 797,6th Floor,,Garden Road,Sunder Colony Phase 1,Opposite Nirmal Bus Stand,Lucknow,Lucknow,Uttar Pradesh,226026
+L00651,pin_first,"PIN 422006, H-178, Shanti Enclave, Nashik, Nashik, Maharashtra",H-178,,,,Shanti Enclave,,Nashik,Nashik,Maharashtra,422006
+L00652,messy,"HOUSE NO. 394 PEARL ENCLAVE RAMA MAIN RD BLOCK A, RAJENDRA GARDEN BESIDE MEADOW SCHOOL BHUBANESWAR KHORDHA ODISHA 751018",House No. 394,,Pearl Enclave,Rama Main Road,"Block A, Rajendra Garden",Beside Meadow School,Bhubaneswar,Khordha,Odisha,751018
+L00653,full,"Flat 302, 3rd Floor, Pearl Residency, 23th Cross Road, Chandra Puram Phase 4, Ghaziabad, Ghaziabad, Uttar Pradesh - 201012",Flat 302,3rd Floor,Pearl Residency,23th Cross Road,Chandra Puram Phase 4,,Ghaziabad,Ghaziabad,Uttar Pradesh,201012
+L00654,compact,"Mayur Apartments, 8th Cross Road, Village Pearlpur, Opposite Meadow Park, Panaji, North Goa, GA 403001",,,Mayur Apartments,8th Cross Road,Village Pearlpur,Opposite Meadow Park,Panaji,North Goa,Goa,403001
+L00655,pin_first,"PIN 211010, H.No. 57/1, Malviya Apartments, Ivory Colony, Next to Lakeview Mall, Prayagraj, Prayagraj, Uttar Pradesh",H.No. 57/1,,Malviya Apartments,,Ivory Colony,Next to Lakeview Mall,Prayagraj,Prayagraj,Uttar Pradesh,211010
+L00656,messy,SUBHASH NAGAR OPP RAJ METRO STATION SRINAGAR SRINAGAR JAMMU AND KASHMIR 190009,,,,,Subhash Nagar,Opposite Raj Metro Station,Srinagar,Srinagar,Jammu and Kashmir,190009
+L00657,full,"Flat 837, 6th Floor, Block F, Sunrise Colony, Near Hari Hospital, Jaipur, Jaipur, Rajasthan - 302026",Flat 837,6th Floor,,,"Block F, Sunrise Colony",Near Hari Hospital,Jaipur,Jaipur,Rajasthan,302026
+L00658,compact,"Surya Residency, 20th Cross Road, Block B, Prem Puram, Coimbatore, Coimbatore, TN 641050",,,Surya Residency,20th Cross Road,"Block B, Prem Puram",,Coimbatore,Coimbatore,Tamil Nadu,641050
+L00659,pin_first,"PIN 342005, Flat 578, Ground Floor, Ashok Street, Jodhpur, Jodhpur, Rajasthan",Flat 578,Ground Floor,,Ashok Street,,,Jodhpur,Jodhpur,Rajasthan,342005
+L00660,messy,f-34 ivory rd chandra extension guwahati kamrup metropolitan assam 781013,F-34,,,Ivory Road,Chandra Extension,,Guwahati,Kamrup Metropolitan,Assam,781013
+L00661,full,"81/A, Mahavir Main Road, Village Crystalpur, Noida, Gautam Buddha Nagar, Uttar Pradesh - 201305",81/A,,,Mahavir Main Road,Village Crystalpur,,Noida,Gautam Buddha Nagar,Uttar Pradesh,201305
+L00662,compact,"H.No. 58/9, Silver Enclave, Sardar Colony Phase 1, Coimbatore, Coimbatore, TN 641042",H.No. 58/9,,Silver Enclave,,Sardar Colony Phase 1,,Coimbatore,Coimbatore,Tamil Nadu,641042
+L00663,pin_first,"PIN 570021, Ashok Residency, Sector 128, Behind Nehru Hospital, Mysuru, Mysuru, Karnataka",,,Ashok Residency,,Sector 128,Behind Nehru Hospital,Mysuru,Mysuru,Karnataka,570021
+L00664,messy,h.no. 46/6 lakeview heights faridabad faridabad haryana 121002,H.No. 46/6,,Lakeview Heights,,,,Faridabad,Faridabad,Haryana,121002
+L00665,full,"Silver Villa, Laxmi Path, Village Vikaspur, Next to Ivory Metro Station, Prayagraj, Prayagraj, Uttar Pradesh - 211004",,,Silver Villa,Laxmi Path,Village Vikaspur,Next to Ivory Metro Station,Prayagraj,Prayagraj,Uttar Pradesh,211004
+L00666,compact,"Flat 759, 4th Cross Road, Maple Garden, Next to Hilltop Park, Udaipur, Udaipur, RJ 313001",Flat 759,,,4th Cross Road,Maple Garden,Next to Hilltop Park,Udaipur,Udaipur,Rajasthan,313001
+L00667,pin_first,"PIN 208012, 112/A, Kamal Towers, Block A, Vikas Vihar, Kanpur, Kanpur Nagar, Uttar Pradesh",112/A,,Kamal Towers,,"Block A, Vikas Vihar",,Kanpur,Kanpur Nagar,Uttar Pradesh,208012
+L00668,messy,SUNDER TOWERS 16TH CROSS RD VIKAS EXTENSION BESIDE LOTUS TEMPLE BHUBANESWAR KHORDHA ODISHA 751007,,,Sunder Towers,16th Cross Road,Vikas Extension,Beside Lotus Temple,Bhubaneswar,Khordha,Odisha,751007
+L00669,full,"Raj Villa, Sunrise Street, Indira Colony, Next to Indira Hospital, Nagpur, Nagpur, Maharashtra - 440028",,,Raj Villa,Sunrise Street,Indira Colony,Next to Indira Hospital,Nagpur,Nagpur,Maharashtra,440028
+L00670,compact,"Sector 24, Srinagar, Srinagar, JK 190015",,,,,Sector 24,,Srinagar,Srinagar,Jammu and Kashmir,190015
+L00671,pin_first,"PIN 492006, Prem Heights, Village Mayurpur, Raipur, Raipur, Chhattisgarh",,,Prem Heights,,Village Mayurpur,,Raipur,Raipur,Chhattisgarh,492006
+L00672,messy,VILLAGE PREMPUR BESIDE MAHAVIR HOSPITAL RAIPUR RAIPUR CHHATTISGARH 492006,,,,,Village Prempur,Beside Mahavir Hospital,Raipur,Raipur,Chhattisgarh,492006
+L00673,full,"957/B, Vikas Apartments, Block E, Anand Enclave, Mumbai, Mumbai City, Maharashtra - 400002",957/B,,Vikas Apartments,,"Block E, Anand Enclave",,Mumbai,Mumbai City,Maharashtra,400002
+L00674,compact,"Flat 38, Patel Towers, Blue Colony, Prayagraj, Prayagraj, UP 211015",Flat 38,,Patel Towers,,Blue Colony,,Prayagraj,Prayagraj,Uttar Pradesh,211015
+L00675,pin_first,"PIN 171010, Silver Apartments, Lakshmi Main Road, Cedar Enclave Phase 3, Beside Sunrise Mall, Shimla, Shimla, Himachal Pradesh",,,Silver Apartments,Lakshmi Main Road,Cedar Enclave Phase 3,Beside Sunrise Mall,Shimla,Shimla,Himachal Pradesh,171010
+L00676,messy,GOLDEN RESIDENCY 14TH CROSS RD SURYA PURAM PHASE 1 THANE THANE MAHARASHTRA 400602,,,Golden Residency,14th Cross Road,Surya Puram Phase 1,,Thane,Thane,Maharashtra,400602
+L00677,full,"B-128, Ivory Extension Phase 1, Varanasi, Varanasi, Uttar Pradesh - 221002",B-128,,,,Ivory Extension Phase 1,,Varanasi,Varanasi,Uttar Pradesh,221002
+L00678,compact,"565/D, Meadow Apartments, Hilltop Path, Indore, Indore, MP 452007",565/D,,Meadow Apartments,Hilltop Path,,,Indore,Indore,Madhya Pradesh,452007
+L00679,pin_first,"PIN 462001, Shyam Street, Next to Sardar Temple, Bhopal, Bhopal, Madhya Pradesh",,,,Shyam Street,,Next to Sardar Temple,Bhopal,Bhopal,Madhya Pradesh,462001
+L00680,messy,FLAT 810 CRYSTAL VILLA 19TH CROSS RD NEXT TO PATEL MALL INDORE INDORE MADHYA PRADESH 452002,Flat 810,,Crystal Villa,19th Cross Road,,Next to Patel Mall,Indore,Indore,Madhya Pradesh,452002
+L00681,full,"C-104, Kailash Main Road, Ghaziabad, Ghaziabad, Uttar Pradesh - 201014",C-104,,,Kailash Main Road,,,Ghaziabad,Ghaziabad,Uttar Pradesh,201014
+L00682,compact,"Village Mayurpur, Kochi, Ernakulam, KL 682037",,,,,Village Mayurpur,,Kochi,Ernakulam,Kerala,682037
+L00683,pin_first,"PIN 143001, A-161, Indira Lane, Lakeview Puram, Amritsar, Amritsar, Punjab",A-161,,,Indira Lane,Lakeview Puram,,Amritsar,Amritsar,Punjab,143001
+L00684,messy,HOUSE NO. 305 SHANTI SOCIETY PUNE PUNE MAHARASHTRA 411012,House No. 305,,Shanti Society,,,,Pune,Pune,Maharashtra,411012
+L00685,full,"Sector 29, Beside Lakshmi Temple, Ahmedabad, Ahmedabad, Gujarat - 380006",,,,,Sector 29,Beside Lakshmi Temple,Ahmedabad,Ahmedabad,Gujarat,380006
+L00686,compact,"Flat 96, 1st Floor, Silver Villa, 3th Cross Road, Sector 54, Gurugram, Gurugram, HR 122010",Flat 96,1st Floor,Silver Villa,3th Cross Road,Sector 54,,Gurugram,Gurugram,Haryana,122010
+L00687,pin_first,"PIN 422006, 828/B, Ashok Residency, Sector 31, Nashik, Nashik, Maharashtra",828/B,,Ashok Residency,,Sector 31,,Nashik,Nashik,Maharashtra,422006
+L00688,messy,SHIV RD SECTOR 138 BESIDE MALVIYA SCHOOL PUNE PUNE MAHARASHTRA 411031,,,,Shiv Road,Sector 138,Beside Malviya School,Pune,Pune,Maharashtra,411031
+L00689,full,"Flat 226, 3rd Floor, Laxmi Heights, Village Tilakpur, Agra, Agra, Uttar Pradesh - 282004",Flat 226,3rd Floor,Laxmi Heights,,Village Tilakpur,,Agra,Agra,Uttar Pradesh,282004
+L00690,compact,"D-65, Sunder Towers, Vijay Marg, Bhubaneswar, Khordha, OD 751014",D-65,,Sunder Towers,Vijay Marg,,,Bhubaneswar,Khordha,Odisha,751014
+L00691,pin_first,"PIN 751014, Subhash Villa, 13th Cross Road, Village Royalpur, Near Riverside School, Bhubaneswar, Khordha, Odisha",,,Subhash Villa,13th Cross Road,Village Royalpur,Near Riverside School,Bhubaneswar,Khordha,Odisha,751014
+L00692,messy,e-155 noida gautam buddha nagar uttar pradesh 201309,E-155,,,,,,Noida,Gautam Buddha Nagar,Uttar Pradesh,201309
+L00693,full,"Flat 367, 2nd Floor, Raj Society, Block F, Ashok Puram, Next to Vinoba School, Chandigarh, Chandigarh, Chandigarh - 160021",Flat 367,2nd Floor,Raj Society,,"Block F, Ashok Puram",Next to Vinoba School,Chandigarh,Chandigarh,Chandigarh,160021
+L00694,compact,"House No. 540, Sunder Society, Bengaluru, Bengaluru Urban, KA 560009",House No. 540,,Sunder Society,,,,Bengaluru,Bengaluru Urban,Karnataka,560009
+L00695,pin_first,"PIN 226019, Skyline Heights, Sector 127, Behind Pearl Temple, Lucknow, Lucknow, Uttar Pradesh",,,Skyline Heights,,Sector 127,Behind Pearl Temple,Lucknow,Lucknow,Uttar Pradesh,226019
+L00696,messy,h.no. 76/25 bharti heights anand path deep extension phase 1 nr govind metro station agra agra uttar pradesh 282008,H.No. 76/25,,Bharti Heights,Anand Path,Deep Extension Phase 1,Near Govind Metro Station,Agra,Agra,Uttar Pradesh,282008
+L00697,full,"H.No. 52/6, Palm Street, Jasmine Garden Phase 1, Indore, Indore, Madhya Pradesh - 452010",H.No. 52/6,,,Palm Street,Jasmine Garden Phase 1,,Indore,Indore,Madhya Pradesh,452010
+L00698,compact,"Flat 846, Kamal Heights, Sector 49, Madurai, Madurai, TN 625004",Flat 846,,Kamal Heights,,Sector 49,,Madurai,Madurai,Tamil Nadu,625004
+L00699,pin_first,"PIN 440035, Sector 29, Behind Hari Hospital, Nagpur, Nagpur, Maharashtra",,,,,Sector 29,Behind Hari Hospital,Nagpur,Nagpur,Maharashtra,440035
+L00700,messy,E-179 MADHAV ENCLAVE 28TH CROSS RD VILLAGE CEDARPUR THANE THANE MAHARASHTRA 400612,E-179,,Madhav Enclave,28th Cross Road,Village Cedarpur,,Thane,Thane,Maharashtra,400612
+L00701,full,"678/D, Rama Road, Block F, Indira Vihar, Hyderabad, Hyderabad, Telangana - 500068",678/D,,,Rama Road,"Block F, Indira Vihar",,Hyderabad,Hyderabad,Telangana,500068
+L00702,compact,"House No. 712, Jasmine Apartments, Hilltop Path, Sector 88, Beside Sapphire Mall, Jodhpur, Jodhpur, RJ 342011",House No. 712,,Jasmine Apartments,Hilltop Path,Sector 88,Beside Sapphire Mall,Jodhpur,Jodhpur,Rajasthan,342011
+L00703,pin_first,"PIN 400098, Opposite Rama Hospital, Mumbai, Mumbai City, Maharashtra",,,,,,Opposite Rama Hospital,Mumbai,Mumbai City,Maharashtra,400098
+L00704,messy,"block d, nehru puram beside kamal school nashik nashik maharashtra 422008",,,,,"Block D, Nehru Puram",Beside Kamal School,Nashik,Nashik,Maharashtra,422008
+L00705,full,"192/C, Sapphire Towers, 18th Cross Road, Raj Colony Phase 4, Varanasi, Varanasi, Uttar Pradesh - 221002",192/C,,Sapphire Towers,18th Cross Road,Raj Colony Phase 4,,Varanasi,Varanasi,Uttar Pradesh,221002
+L00706,compact,"Plot 95, Lotus Society, Maple Colony, Guwahati, Kamrup Metropolitan, AS 781022",Plot 95,,Lotus Society,,Maple Colony,,Guwahati,Kamrup Metropolitan,Assam,781022
+L00707,pin_first,"PIN 500078, B-175, Shanti Apartments, 2th Cross Road, Govind Extension, Opposite Maple Metro Station, Hyderabad, Hyderabad, Telangana",B-175,,Shanti Apartments,2th Cross Road,Govind Extension,Opposite Maple Metro Station,Hyderabad,Hyderabad,Telangana,500078
+L00708,messy,"plot 127 rajendra heights block f, anand nagar beside garden park bhopal bhopal madhya pradesh 462007",Plot 127,,Rajendra Heights,,"Block F, Anand Nagar",Beside Garden Park,Bhopal,Bhopal,Madhya Pradesh,462007
+L00709,full,"Flat 171, Lakeview Residency, Sector 46, Panaji, North Goa, Goa - 403002",Flat 171,,Lakeview Residency,,Sector 46,,Panaji,North Goa,Goa,403002
+L00710,compact,"Anand Path, Near Bharti Mall, Lucknow, Lucknow, UP 226006",,,,Anand Path,,Near Bharti Mall,Lucknow,Lucknow,Uttar Pradesh,226006
+L00711,pin_first,"PIN 171005, 4th Cross Road, Block D, Rose Puram, Beside Shiv Park, Shimla, Shimla, Himachal Pradesh",,,,4th Cross Road,"Block D, Rose Puram",Beside Shiv Park,Shimla,Shimla,Himachal Pradesh,171005
+L00712,messy,flat 848 yamuna enclave bhubaneswar khordha odisha 751009,Flat 848,,Yamuna Enclave,,,,Bhubaneswar,Khordha,Odisha,751009
+L00713,full,"Cedar Villa, Royal Path, Village Skylinepur, Near Patel Metro Station, Shimla, Shimla, Himachal Pradesh - 171009",,,Cedar Villa,Royal Path,Village Skylinepur,Near Patel Metro Station,Shimla,Shimla,Himachal Pradesh,171009
+L00714,compact,"Beside Netaji Hospital, Kochi, Ernakulam, KL 682007",,,,,,Beside Netaji Hospital,Kochi,Ernakulam,Kerala,682007
+L00715,pin_first,"PIN 171006, Pearl Heights, 17th Cross Road, Village Lakshmipur, Next to Blue Hospital, Shimla, Shimla, Himachal Pradesh",,,Pearl Heights,17th Cross Road,Village Lakshmipur,Next to Blue Hospital,Shimla,Shimla,Himachal Pradesh,171006
+L00716,messy,"flat 478, 4th fl block d, surya nagar agra agra uttar pradesh 282001",Flat 478,4th Floor,,,"Block D, Surya Nagar",,Agra,Agra,Uttar Pradesh,282001
+L00717,full,"Flat 55, Ground Floor, Anand Towers, 29th Cross Road, Village Malviyapur, Noida, Gautam Buddha Nagar, Uttar Pradesh - 201304",Flat 55,Ground Floor,Anand Towers,29th Cross Road,Village Malviyapur,,Noida,Gautam Buddha Nagar,Uttar Pradesh,201304
+L00718,compact,"House No. 443, Meadow Street, Sunrise Enclave Phase 1, Srinagar, Srinagar, JK 190009",House No. 443,,,Meadow Street,Sunrise Enclave Phase 1,,Srinagar,Srinagar,Jammu and Kashmir,190009
+L00719,pin_first,"PIN 390020, F-149, Prem Heights, Tulsi Street, Village Hilltoppur, Vadodara, Vadodara, Gujarat",F-149,,Prem Heights,Tulsi Street,Village Hilltoppur,,Vadodara,Vadodara,Gujarat,390020
+L00720,messy,madhav enclave royal path pearl enclave phase 4 beside chandra bus stand nashik nashik maharashtra 422013,,,Madhav Enclave,Royal Path,Pearl Enclave Phase 4,Beside Chandra Bus Stand,Nashik,Nashik,Maharashtra,422013
+L00721,full,"Tilak Road, Next to Anand Metro Station, Prayagraj, Prayagraj, Uttar Pradesh - 211010",,,,Tilak Road,,Next to Anand Metro Station,Prayagraj,Prayagraj,Uttar Pradesh,211010
+L00722,compact,"Subhash Villa, Village Kailashpur, Beside Garden Park, Hyderabad, Hyderabad, TS 500059",,,Subhash Villa,,Village Kailashpur,Beside Garden Park,Hyderabad,Hyderabad,Telangana,500059
+L00723,pin_first,"PIN 400614, Flat 719, Mahavir Enclave, Malviya Street, Sector 125, Thane, Thane, Maharashtra",Flat 719,,Mahavir Enclave,Malviya Street,Sector 125,,Thane,Thane,Maharashtra,400614
+L00724,messy,"FLAT 619, 3RD FL IVORY PATH SECTOR 77 LUDHIANA LUDHIANA PUNJAB 141002",Flat 619,3rd Floor,,Ivory Path,Sector 77,,Ludhiana,Ludhiana,Punjab,141002
+L00725,full,"Harmony Villa, Bharti Colony, Opposite Nehru Mall, Jodhpur, Jodhpur, Rajasthan - 342014",,,Harmony Villa,,Bharti Colony,Opposite Nehru Mall,Jodhpur,Jodhpur,Rajasthan,342014
+L00726,compact,"297/C, Block D, Orchid Puram, Panaji, North Goa, GA 403005",297/C,,,,"Block D, Orchid Puram",,Panaji,North Goa,Goa,403005
+L00727,pin_first,"PIN 834007, Surya Towers, Tulsi Road, Village Harmonypur, Behind Madhav Metro Station, Ranchi, Ranchi, Jharkhand",,,Surya Towers,Tulsi Road,Village Harmonypur,Behind Madhav Metro Station,Ranchi,Ranchi,Jharkhand,834007
+L00728,messy,FLAT 367 SAPPHIRE PATH MALVIYA VIHAR RANCHI RANCHI JHARKHAND 834005,Flat 367,,,Sapphire Path,Malviya Vihar,,Ranchi,Ranchi,Jharkhand,834005
+L00729,full,"Plot 237, Garden Towers, Ivory Garden, Ranchi, Ranchi, Jharkhand - 834003",Plot 237,,Garden Towers,,Ivory Garden,,Ranchi,Ranchi,Jharkhand,834003
+L00730,compact,"Maple Road, Sai Nagar, Next to Meadow Hospital, Udaipur, Udaipur, RJ 313002",,,,Maple Road,Sai Nagar,Next to Meadow Hospital,Udaipur,Udaipur,Rajasthan,313002
+L00731,pin_first,"PIN 302016, Flat 746, 20th Cross Road, Sector 19, Jaipur, Jaipur, Rajasthan",Flat 746,,,20th Cross Road,Sector 19,,Jaipur,Jaipur,Rajasthan,302016
+L00732,messy,RIVERSIDE TOWERS PREM MARG SURYA COLONY PHASE 2 NEXT TO SAPPHIRE BUS STAND NAGPUR NAGPUR MAHARASHTRA 440002,,,Riverside Towers,Prem Marg,Surya Colony Phase 2,Next to Sapphire Bus Stand,Nagpur,Nagpur,Maharashtra,440002
+L00733,full,"Flat 209, 6th Floor, Madhav Apartments, Green Marg, Village Jasminepur, Opposite Meadow Mall, Kanpur, Kanpur Nagar, Uttar Pradesh - 208019",Flat 209,6th Floor,Madhav Apartments,Green Marg,Village Jasminepur,Opposite Meadow Mall,Kanpur,Kanpur Nagar,Uttar Pradesh,208019
+L00734,compact,"Flat 821, 1st Floor, Sunrise Society, 17th Cross Road, Sector 128, Beside Yamuna Temple, Pune, Pune, MH 411023",Flat 821,1st Floor,Sunrise Society,17th Cross Road,Sector 128,Beside Yamuna Temple,Pune,Pune,Maharashtra,411023
+L00735,pin_first,"PIN 302019, Royal Apartments, Block A, Sardar Garden, Beside Ivory Hospital, Jaipur, Jaipur, Rajasthan",,,Royal Apartments,,"Block A, Sardar Garden",Beside Ivory Hospital,Jaipur,Jaipur,Rajasthan,302019
+L00736,messy,"FLAT 597, 5TH FL SHYAM SOCIETY GANDHI MARG BLOCK G, GANDHI COLONY BHOPAL BHOPAL MADHYA PRADESH 462040",Flat 597,5th Floor,Shyam Society,Gandhi Marg,"Block G, Gandhi Colony",,Bhopal,Bhopal,Madhya Pradesh,462040
+L00737,full,"Pearl Lane, Sector 142, Opposite Subhash Park, Mysuru, Mysuru, Karnataka - 570020",,,,Pearl Lane,Sector 142,Opposite Subhash Park,Mysuru,Mysuru,Karnataka,570020
+L00738,compact,"House No. 666, Garden Heights, Near Chandra Bus Stand, Noida, Gautam Buddha Nagar, UP 201302",House No. 666,,Garden Heights,,,Near Chandra Bus Stand,Noida,Gautam Buddha Nagar,Uttar Pradesh,201302
+L00739,pin_first,"PIN 141009, A-142, Orchid Villa, 23th Cross Road, Krishna Enclave, Beside Golden Hospital, Ludhiana, Ludhiana, Punjab",A-142,,Orchid Villa,23th Cross Road,Krishna Enclave,Beside Golden Hospital,Ludhiana,Ludhiana,Punjab,141009
+L00740,messy,"flat 244, 8th fl ashok residency ashok main rd sector 20 next to nirmal hospital ludhiana ludhiana punjab 141006",Flat 244,8th Floor,Ashok Residency,Ashok Main Road,Sector 20,Next to Nirmal Hospital,Ludhiana,Ludhiana,Punjab,141006
+L00741,full,"Tilak Residency, Sector 20, Beside Rajendra Metro Station, Pune, Pune, Maharashtra - 411039",,,Tilak Residency,,Sector 20,Beside Rajendra Metro Station,Pune,Pune,Maharashtra,411039
+L00742,compact,"Block C, Tilak Garden, Beside Subhash Hospital, Srinagar, Srinagar, JK 190024",,,,,"Block C, Tilak Garden",Beside Subhash Hospital,Srinagar,Srinagar,Jammu and Kashmir,190024
+L00743,pin_first,"PIN 403005, Flat 355, Madhav Garden, Panaji, North Goa, Goa",Flat 355,,,,Madhav Garden,,Panaji,North Goa,Goa,403005
+L00744,messy,GOLDEN SOCIETY HARMONY PURAM NR BHARTI METRO STATION JAIPUR JAIPUR RAJASTHAN 302020,,,Golden Society,,Harmony Puram,Near Bharti Metro Station,Jaipur,Jaipur,Rajasthan,302020
+L00745,full,"Plot 212, Orchid Path, Orchid Enclave Phase 1, Next to Nirmal Park, Ahmedabad, Ahmedabad, Gujarat - 380018",Plot 212,,,Orchid Path,Orchid Enclave Phase 1,Next to Nirmal Park,Ahmedabad,Ahmedabad,Gujarat,380018
+L00746,compact,"Plot 9, 20th Cross Road, Behind Raj Bus Stand, Raipur, Raipur, CG 492009",Plot 9,,,20th Cross Road,,Behind Raj Bus Stand,Raipur,Raipur,Chhattisgarh,492009
+L00747,pin_first,"PIN 110038, Delhi, South Delhi, Delhi",,,,,,,Delhi,South Delhi,Delhi,110038
+L00748,messy,PLOT 220 CRYSTAL STREET HILLTOP PURAM PHASE 2 NR SUNDER BUS STAND GHAZIABAD GHAZIABAD UTTAR PRADESH 201004,Plot 220,,,Crystal Street,Hilltop Puram Phase 2,Near Sunder Bus Stand,Ghaziabad,Ghaziabad,Uttar Pradesh,201004
+L00749,full,"Deep Lane, Block F, Shiv Garden, Beside Ashok Temple, Ahmedabad, Ahmedabad, Gujarat - 380006",,,,Deep Lane,"Block F, Shiv Garden",Beside Ashok Temple,Ahmedabad,Ahmedabad,Gujarat,380006
+L00750,compact,"Sector 113, Near Royal Metro Station, Vadodara, Vadodara, GJ 390019",,,,,Sector 113,Near Royal Metro Station,Vadodara,Vadodara,Gujarat,390019
+L00751,pin_first,"PIN 682036, Flat 594, 9th Floor, Harmony Marg, Block C, Jasmine Colony, Opposite Mahavir Bus Stand, Kochi, Ernakulam, Kerala",Flat 594,9th Floor,,Harmony Marg,"Block C, Jasmine Colony",Opposite Mahavir Bus Stand,Kochi,Ernakulam,Kerala,682036
+L00752,messy,"flat 671, 5th fl ivory villa gandhi main rd madurai madurai tamil nadu 625021",Flat 671,5th Floor,Ivory Villa,Gandhi Main Road,,,Madurai,Madurai,Tamil Nadu,625021
+L00753,full,"15th Cross Road, Sector 61, Beside Golden Bus Stand, Pune, Pune, Maharashtra - 411035",,,,15th Cross Road,Sector 61,Beside Golden Bus Stand,Pune,Pune,Maharashtra,411035
+L00754,compact,"E-37, Silver Heights, Shimla, Shimla, HP 171007",E-37,,Silver Heights,,,,Shimla,Shimla,Himachal Pradesh,171007
+L00755,pin_first,"PIN 395010, H.No. 6/19, Village Rajpur, Surat, Surat, Gujarat",H.No. 6/19,,,,Village Rajpur,,Surat,Surat,Gujarat,395010
+L00756,messy,VILLAGE DEEPPUR OPP LOTUS BUS STAND GUWAHATI KAMRUP METROPOLITAN ASSAM 781033,,,,,Village Deeppur,Opposite Lotus Bus Stand,Guwahati,Kamrup Metropolitan,Assam,781033
+L00757,full,"Pearl Lane, Village Gangapur, Beside Crystal Metro Station, Kanpur, Kanpur Nagar, Uttar Pradesh - 208003",,,,Pearl Lane,Village Gangapur,Beside Crystal Metro Station,Kanpur,Kanpur Nagar,Uttar Pradesh,208003
+L00758,compact,"Plot 234, Shanti Villa, Vikas Puram Phase 1, Mumbai, Mumbai City, MH 400035",Plot 234,,Shanti Villa,,Vikas Puram Phase 1,,Mumbai,Mumbai City,Maharashtra,400035
+L00759,pin_first,"PIN 800024, Indira Heights, 12th Cross Road, Village Saipur, Next to Sai Mall, Patna, Patna, Bihar",,,Indira Heights,12th Cross Road,Village Saipur,Next to Sai Mall,Patna,Patna,Bihar,800024
+L00760,messy,madhav enclave vikas rd ivory colony phase 4 opp nirmal metro station prayagraj prayagraj uttar pradesh 211008,,,Madhav Enclave,Vikas Road,Ivory Colony Phase 4,Opposite Nirmal Metro Station,Prayagraj,Prayagraj,Uttar Pradesh,211008
+L00761,full,"761/A, Deep Villa, Hari Marg, Village Orchidpur, Agra, Agra, Uttar Pradesh - 282007",761/A,,Deep Villa,Hari Marg,Village Orchidpur,,Agra,Agra,Uttar Pradesh,282007
+L00762,compact,"House No. 730, Green Villa, Village Kamalpur, Pune, Pune, MH 411009",House No. 730,,Green Villa,,Village Kamalpur,,Pune,Pune,Maharashtra,411009
+L00763,pin_first,"PIN 201302, Riverside Towers, Tilak Garden Phase 4, Opposite Emerald Temple, Noida, Gautam Buddha Nagar, Uttar Pradesh",,,Riverside Towers,,Tilak Garden Phase 4,Opposite Emerald Temple,Noida,Gautam Buddha Nagar,Uttar Pradesh,201302
+L00764,messy,"H.NO. 87/30 HARMONY RESIDENCY KAILASH MARG BLOCK A, CRYSTAL EXTENSION GURUGRAM GURUGRAM HARYANA 122001",H.No. 87/30,,Harmony Residency,Kailash Marg,"Block A, Crystal Extension",,Gurugram,Gurugram,Haryana,122001
+L00765,full,"H.No. 97/12, Rajendra Path, Village Vikaspur, Behind Nehru Temple, Raipur, Raipur, Chhattisgarh - 492005",H.No. 97/12,,,Rajendra Path,Village Vikaspur,Behind Nehru Temple,Raipur,Raipur,Chhattisgarh,492005
+L00766,compact,"House No. 907, Shyam Enclave, Surat, Surat, GJ 395005",House No. 907,,Shyam Enclave,,,,Surat,Surat,Gujarat,395005
+L00767,pin_first,"PIN 122004, Flat 29, 8th Floor, 16th Cross Road, Opposite Surya Mall, Gurugram, Gurugram, Haryana",Flat 29,8th Floor,,16th Cross Road,,Opposite Surya Mall,Gurugram,Gurugram,Haryana,122004
+L00768,messy,FLAT 851 KRISHNA SOCIETY JASMINE VIHAR PHASE 1 RAIPUR RAIPUR CHHATTISGARH 492012,Flat 851,,Krishna Society,,Jasmine Vihar Phase 1,,Raipur,Raipur,Chhattisgarh,492012
+L00769,full,"Sector 84, Behind Sunder Metro Station, Dehradun, Dehradun, Uttarakhand - 248030",,,,,Sector 84,Behind Sunder Metro Station,Dehradun,Dehradun,Uttarakhand,248030
+L00770,compact,"Vikas Apartments, Crystal Street, Village Deeppur, Kochi, Ernakulam, KL 682033",,,Vikas Apartments,Crystal Street,Village Deeppur,,Kochi,Ernakulam,Kerala,682033
+L00771,pin_first,"PIN 682001, D-173, Meadow Residency, 16th Cross Road, Jawahar Extension, Kochi, Ernakulam, Kerala",D-173,,Meadow Residency,16th Cross Road,Jawahar Extension,,Kochi,Ernakulam,Kerala,682001
+L00772,messy,"572/B LOTUS MAIN RD BLOCK D, SAPPHIRE PURAM AMRITSAR AMRITSAR PUNJAB 143001",572/B,,,Lotus Main Road,"Block D, Sapphire Puram",,Amritsar,Amritsar,Punjab,143001
+L00773,full,"Palm Enclave, Kailash Marg, Block D, Riverside Vihar, Next to Krishna School, Jaipur, Jaipur, Rajasthan - 302019",,,Palm Enclave,Kailash Marg,"Block D, Riverside Vihar",Next to Krishna School,Jaipur,Jaipur,Rajasthan,302019
+L00774,compact,"Palm Society, Rose Lane, Chandra Vihar, Opposite Cedar Temple, Ranchi, Ranchi, JH 834006",,,Palm Society,Rose Lane,Chandra Vihar,Opposite Cedar Temple,Ranchi,Ranchi,Jharkhand,834006
+L00775,pin_first,"PIN 560099, H.No. 53/26, Ganga Street, Green Puram, Bengaluru, Bengaluru Urban, Karnataka",H.No. 53/26,,,Ganga Street,Green Puram,,Bengaluru,Bengaluru Urban,Karnataka,560099
+L00776,messy,"flat 549 krishna enclave bharti path block c, govind puram opp silver mall vadodara vadodara gujarat 390015",Flat 549,,Krishna Enclave,Bharti Path,"Block C, Govind Puram",Opposite Silver Mall,Vadodara,Vadodara,Gujarat,390015
+L00777,full,"House No. 298, Shanti Nagar, Near Sapphire Temple, Faridabad, Faridabad, Haryana - 121009",House No. 298,,,,Shanti Nagar,Near Sapphire Temple,Faridabad,Faridabad,Haryana,121009
+L00778,compact,"Surya Heights, Shanti Road, Sector 97, Opposite Subhash Bus Stand, Guwahati, Kamrup Metropolitan, AS 781026",,,Surya Heights,Shanti Road,Sector 97,Opposite Subhash Bus Stand,Guwahati,Kamrup Metropolitan,Assam,781026
+L00779,pin_first,"PIN 208003, A-4, Kailash Main Road, Patel Garden Phase 3, Kanpur, Kanpur Nagar, Uttar Pradesh",A-4,,,Kailash Main Road,Patel Garden Phase 3,,Kanpur,Kanpur Nagar,Uttar Pradesh,208003
+L00780,messy,LAKEVIEW RESIDENCY MEADOW PATH SECTOR 57 RAIPUR RAIPUR CHHATTISGARH 492009,,,Lakeview Residency,Meadow Path,Sector 57,,Raipur,Raipur,Chhattisgarh,492009
+L00781,full,"16th Cross Road, Block G, Kamal Enclave, Near Palm Bus Stand, Kolkata, Kolkata, West Bengal - 700037",,,,16th Cross Road,"Block G, Kamal Enclave",Near Palm Bus Stand,Kolkata,Kolkata,West Bengal,700037
+L00782,compact,"Flat 659, Mahavir Villa, Rajendra Path, Sector 37, Jaipur, Jaipur, RJ 302029",Flat 659,,Mahavir Villa,Rajendra Path,Sector 37,,Jaipur,Jaipur,Rajasthan,302029
+L00783,pin_first,"PIN 700067, Shiv Path, Block G, Malviya Nagar, Beside Cedar Bus Stand, Kolkata, Kolkata, West Bengal",,,,Shiv Path,"Block G, Malviya Nagar",Beside Cedar Bus Stand,Kolkata,Kolkata,West Bengal,700067
+L00784,messy,"BLOCK F, SARDAR VIHAR NEXT TO EMERALD MALL NEW DELHI NEW DELHI DELHI 110035",,,,,"Block F, Sardar Vihar",Next to Emerald Mall,New Delhi,New Delhi,Delhi,110035
+L00785,full,"Flat 385, 1st Floor, Ashok Residency, Krishna Road, Kanpur, Kanpur Nagar, Uttar Pradesh - 208004",Flat 385,1st Floor,Ashok Residency,Krishna Road,,,Kanpur,Kanpur Nagar,Uttar Pradesh,208004
+L00786,compact,"G-3, Skyline Heights, Behind Golden Mall, Kochi, Ernakulam, KL 682034",G-3,,Skyline Heights,,,Behind Golden Mall,Kochi,Ernakulam,Kerala,682034
+L00787,pin_first,"PIN 695011, House No. 823, Block D, Hilltop Colony, Thiruvananthapuram, Thiruvananthapuram, Kerala",House No. 823,,,,"Block D, Hilltop Colony",,Thiruvananthapuram,Thiruvananthapuram,Kerala,695011
+L00788,messy,11/c malviya towers vijay main rd sector 138 prayagraj prayagraj uttar pradesh 211006,11/C,,Malviya Towers,Vijay Main Road,Sector 138,,Prayagraj,Prayagraj,Uttar Pradesh,211006
+L00789,full,"Flat 359, 7th Cross Road, Vijay Vihar Phase 4, Madurai, Madurai, Tamil Nadu - 625015",Flat 359,,,7th Cross Road,Vijay Vihar Phase 4,,Madurai,Madurai,Tamil Nadu,625015
+L00790,compact,"House No. 80, Netaji Street, Crystal Extension, Bengaluru, Bengaluru Urban, KA 560070",House No. 80,,,Netaji Street,Crystal Extension,,Bengaluru,Bengaluru Urban,Karnataka,560070
+L00791,pin_first,"PIN 422006, Plot 248, Rajendra Colony Phase 1, Nashik, Nashik, Maharashtra",Plot 248,,,,Rajendra Colony Phase 1,,Nashik,Nashik,Maharashtra,422006
+L00792,messy,anand street sector 36 next to sunrise park amritsar amritsar punjab 143001,,,,Anand Street,Sector 36,Next to Sunrise Park,Amritsar,Amritsar,Punjab,143001
+L00793,full,"Palm Towers, Block C, Crystal Vihar, Beside Raj School, Vadodara, Vadodara, Gujarat - 390017",,,Palm Towers,,"Block C, Crystal Vihar",Beside Raj School,Vadodara,Vadodara,Gujarat,390017
+L00794,compact,"Shiv Main Road, Blue Colony Phase 1, Kochi, Ernakulam, KL 682018",,,,Shiv Main Road,Blue Colony Phase 1,,Kochi,Ernakulam,Kerala,682018
+L00795,pin_first,"PIN 834006, Patel Towers, Ashok Marg, Village Patelpur, Behind Yamuna Temple, Ranchi, Ranchi, Jharkhand",,,Patel Towers,Ashok Marg,Village Patelpur,Behind Yamuna Temple,Ranchi,Ranchi,Jharkhand,834006
+L00796,messy,"FLAT 622, GROUND FL SUNDER SOCIETY BLOCK F, GANDHI EXTENSION NAGPUR NAGPUR MAHARASHTRA 440017",Flat 622,Ground Floor,Sunder Society,,"Block F, Gandhi Extension",,Nagpur,Nagpur,Maharashtra,440017
+L00797,full,"178/D, Sector 10, Kolkata, Kolkata, West Bengal - 700078",178/D,,,,Sector 10,,Kolkata,Kolkata,West Bengal,700078
+L00798,compact,"Laxmi Apartments, Gandhi Path, Sector 81, Beside Sunder Bus Stand, Madurai, Madurai, TN 625005",,,Laxmi Apartments,Gandhi Path,Sector 81,Beside Sunder Bus Stand,Madurai,Madurai,Tamil Nadu,625005
+L00799,pin_first,"PIN 141011, Flat 341, Silver Lane, Pearl Garden Phase 1, Beside Mahavir Park, Ludhiana, Ludhiana, Punjab",Flat 341,,,Silver Lane,Pearl Garden Phase 1,Beside Mahavir Park,Ludhiana,Ludhiana,Punjab,141011
+L00800,messy,"FLAT 283 ANAND STREET BLOCK A, GREEN ENCLAVE AHMEDABAD AHMEDABAD GUJARAT 380006",Flat 283,,,Anand Street,"Block A, Green Enclave",,Ahmedabad,Ahmedabad,Gujarat,380006
+L00801,full,"Flat 187, 9th Floor, Ashok Colony, Mysuru, Mysuru, Karnataka - 570015",Flat 187,9th Floor,,,Ashok Colony,,Mysuru,Mysuru,Karnataka,570015
+L00802,compact,"Patel Main Road, Near Lotus Park, Ranchi, Ranchi, JH 834002",,,,Patel Main Road,,Near Lotus Park,Ranchi,Ranchi,Jharkhand,834002
+L00803,pin_first,"PIN 395003, H.No. 53/15, 10th Cross Road, Shyam Nagar Phase 4, Surat, Surat, Gujarat",H.No. 53/15,,,10th Cross Road,Shyam Nagar Phase 4,,Surat,Surat,Gujarat,395003
+L00804,messy,deep garden opp rajendra park nagpur nagpur maharashtra 440023,,,,,Deep Garden,Opposite Rajendra Park,Nagpur,Nagpur,Maharashtra,440023
+L00805,full,"Plot 24, Shyam Road, Thiruvananthapuram, Thiruvananthapuram, Kerala - 695019",Plot 24,,,Shyam Road,,,Thiruvananthapuram,Thiruvananthapuram,Kerala,695019
+L00806,compact,"601/C, Lotus Society, 23th Cross Road, Block G, Ashok Colony, Kochi, Ernakulam, KL 682012",601/C,,Lotus Society,23th Cross Road,"Block G, Ashok Colony",,Kochi,Ernakulam,Kerala,682012
+L00807,pin_first,"PIN 400606, Flat 192, 7th Floor, Harmony Lane, Village Skylinepur, Thane, Thane, Maharashtra",Flat 192,7th Floor,,Harmony Lane,Village Skylinepur,,Thane,Thane,Maharashtra,400606
+L00808,messy,h.no. 77/22 maple heights sai lane subhash extension phase 4 kolkata kolkata west bengal 700107,H.No. 77/22,,Maple Heights,Sai Lane,Subhash Extension Phase 4,,Kolkata,Kolkata,West Bengal,700107
+L00809,full,"Village Madhavpur, Behind Ganga Temple, Faridabad, Faridabad, Haryana - 121005",,,,,Village Madhavpur,Behind Ganga Temple,Faridabad,Faridabad,Haryana,121005
+L00810,compact,"H.No. 59/26, Anand Society, Tulsi Street, Rajendra Enclave, Opposite Malviya Park, Vadodara, Vadodara, GJ 390025",H.No. 59/26,,Anand Society,Tulsi Street,Rajendra Enclave,Opposite Malviya Park,Vadodara,Vadodara,Gujarat,390025
+L00811,pin_first,"PIN 560100, 164/C, Palm Society, Lotus Path, Sector 100, Opposite Maple Bus Stand, Bengaluru, Bengaluru Urban, Karnataka",164/C,,Palm Society,Lotus Path,Sector 100,Opposite Maple Bus Stand,Bengaluru,Bengaluru Urban,Karnataka,560100
+L00812,messy,hari street village chandrapur beside netaji bus stand mumbai mumbai city maharashtra 400037,,,,Hari Street,Village Chandrapur,Beside Netaji Bus Stand,Mumbai,Mumbai City,Maharashtra,400037
+L00813,full,"Flat 626, 1st Floor, Durga Colony, Near Green Metro Station, Nagpur, Nagpur, Maharashtra - 440022",Flat 626,1st Floor,,,Durga Colony,Near Green Metro Station,Nagpur,Nagpur,Maharashtra,440022
+L00814,compact,"Plot 80, Garden Apartments, Netaji Marg, Village Kamalpur, Thiruvananthapuram, Thiruvananthapuram, KL 695012",Plot 80,,Garden Apartments,Netaji Marg,Village Kamalpur,,Thiruvananthapuram,Thiruvananthapuram,Kerala,695012
+L00815,pin_first,"PIN 208012, Maple Villa, Ivory Enclave, Near Rose Park, Kanpur, Kanpur Nagar, Uttar Pradesh",,,Maple Villa,,Ivory Enclave,Near Rose Park,Kanpur,Kanpur Nagar,Uttar Pradesh,208012
+L00816,messy,FLAT 311 KRISHNA ENCLAVE YAMUNA GARDEN PHASE 3 OPP SUNRISE MALL DEHRADUN DEHRADUN UTTARAKHAND 248103,Flat 311,,Krishna Enclave,,Yamuna Garden Phase 3,Opposite Sunrise Mall,Dehradun,Dehradun,Uttarakhand,248103
+L00817,full,"H.No. 91/38, Emerald Villa, Shimla, Shimla, Himachal Pradesh - 171002",H.No. 91/38,,Emerald Villa,,,,Shimla,Shimla,Himachal Pradesh,171002
+L00818,compact,"472/C, Golden Heights, Chandra Lane, Block C, Pearl Nagar, Ranchi, Ranchi, JH 834005",472/C,,Golden Heights,Chandra Lane,"Block C, Pearl Nagar",,Ranchi,Ranchi,Jharkhand,834005
+L00819,pin_first,"PIN 390021, Flat 366, 6th Floor, 4th Cross Road, Jasmine Enclave, Vadodara, Vadodara, Gujarat",Flat 366,6th Floor,,4th Cross Road,Jasmine Enclave,,Vadodara,Vadodara,Gujarat,390021
+L00820,messy,SAPPHIRE ENCLAVE 12TH CROSS RD VILLAGE KAILASHPUR NR GREEN PARK PUNE PUNE MAHARASHTRA 411030,,,Sapphire Enclave,12th Cross Road,Village Kailashpur,Near Green Park,Pune,Pune,Maharashtra,411030
+L00821,full,"Plot 185, Raipur, Raipur, Chhattisgarh - 492007",Plot 185,,,,,,Raipur,Raipur,Chhattisgarh,492007
+L00822,compact,"Plot 158, Sector 96, Agra, Agra, UP 282004",Plot 158,,,,Sector 96,,Agra,Agra,Uttar Pradesh,282004
+L00823,pin_first,"PIN 143004, Flat 284, 6th Floor, Block A, Cedar Colony, Next to Laxmi Hospital, Amritsar, Amritsar, Punjab",Flat 284,6th Floor,,,"Block A, Cedar Colony",Next to Laxmi Hospital,Amritsar,Amritsar,Punjab,143004
+L00824,messy,h.no. 13/15 vinoba residency lakeview lane village yamunapur ahmedabad ahmedabad gujarat 380030,H.No. 13/15,,Vinoba Residency,Lakeview Lane,Village Yamunapur,,Ahmedabad,Ahmedabad,Gujarat,380030
+L00825,full,"H.No. 45/29, Jasmine Residency, 13th Cross Road, Sector 147, Bengaluru, Bengaluru Urban, Karnataka - 560002",H.No. 45/29,,Jasmine Residency,13th Cross Road,Sector 147,,Bengaluru,Bengaluru Urban,Karnataka,560002
+L00826,compact,"H.No. 11/14, Vikas Path, Sector 40, Kochi, Ernakulam, KL 682032",H.No. 11/14,,,Vikas Path,Sector 40,,Kochi,Ernakulam,Kerala,682032
+L00827,pin_first,"PIN 121010, G-196, Surya Enclave, Faridabad, Faridabad, Haryana",G-196,,Surya Enclave,,,,Faridabad,Faridabad,Haryana,121010
+L00828,messy,"FLAT 100, 2ND FL RAJ APTS VISAKHAPATNAM VISAKHAPATNAM ANDHRA PRADESH 530009",Flat 100,2nd Floor,Raj Apartments,,,,Visakhapatnam,Visakhapatnam,Andhra Pradesh,530009
+L00829,full,"House No. 429, Kamal Main Road, Bengaluru, Bengaluru Urban, Karnataka - 560053",House No. 429,,,Kamal Main Road,,,Bengaluru,Bengaluru Urban,Karnataka,560053
+L00830,compact,"D-104, Hilltop Heights, Maple Vihar, Behind Hilltop Park, Kochi, Ernakulam, KL 682021",D-104,,Hilltop Heights,,Maple Vihar,Behind Hilltop Park,Kochi,Ernakulam,Kerala,682021
+L00831,pin_first,"PIN 160007, G-106, Chandra Enclave, Ivory Road, Bharti Vihar Phase 2, Next to Jawahar Hospital, Chandigarh, Chandigarh, Chandigarh",G-106,,Chandra Enclave,Ivory Road,Bharti Vihar Phase 2,Next to Jawahar Hospital,Chandigarh,Chandigarh,Chandigarh,160007
+L00832,messy,house no. 871 sardar marg vinoba colony nr rajendra mall delhi south delhi delhi 110041,House No. 871,,,Sardar Marg,Vinoba Colony,Near Rajendra Mall,Delhi,South Delhi,Delhi,110041
+L00833,full,"House No. 816, Hilltop Enclave, Jodhpur, Jodhpur, Rajasthan - 342011",House No. 816,,Hilltop Enclave,,,,Jodhpur,Jodhpur,Rajasthan,342011
+L00834,compact,"Flat 8, Meadow Path, Shyam Puram Phase 1, Faridabad, Faridabad, HR 121004",Flat 8,,,Meadow Path,Shyam Puram Phase 1,,Faridabad,Faridabad,Haryana,121004
+L00835,pin_first,"PIN 641042, Gandhi Street, Near Silver Metro Station, Coimbatore, Coimbatore, Tamil Nadu",,,,Gandhi Street,,Near Silver Metro Station,Coimbatore,Coimbatore,Tamil Nadu,641042
+L00836,messy,439/A SHYAM VILLA OPP SILVER METRO STATION SRINAGAR SRINAGAR JAMMU AND KASHMIR 190017,439/A,,Shyam Villa,,,Opposite Silver Metro Station,Srinagar,Srinagar,Jammu and Kashmir,190017
+L00837,full,"Kailash Heights, Shanti Garden Phase 3, Next to Yamuna Bus Stand, Gurugram, Gurugram, Haryana - 122008",,,Kailash Heights,,Shanti Garden Phase 3,Next to Yamuna Bus Stand,Gurugram,Gurugram,Haryana,122008
+L00838,compact,"Plot 153, Madhav Residency, 29th Cross Road, Block F, Tilak Vihar, Patna, Patna, BR 800023",Plot 153,,Madhav Residency,29th Cross Road,"Block F, Tilak Vihar",,Patna,Patna,Bihar,800023
+L00839,pin_first,"PIN 121010, 731/D, Laxmi Marg, Shiv Puram Phase 2, Opposite Tulsi School, Faridabad, Faridabad, Haryana",731/D,,,Laxmi Marg,Shiv Puram Phase 2,Opposite Tulsi School,Faridabad,Faridabad,Haryana,121010
+L00840,messy,H-159 VILLAGE IVORYPUR BEHIND LOTUS BUS STAND CHENNAI CHENNAI TAMIL NADU 600004,H-159,,,,Village Ivorypur,Behind Lotus Bus Stand,Chennai,Chennai,Tamil Nadu,600004
+L00841,full,"Garden Towers, Green Marg, Malviya Vihar, Near Prem Hospital, Thiruvananthapuram, Thiruvananthapuram, Kerala - 695011",,,Garden Towers,Green Marg,Malviya Vihar,Near Prem Hospital,Thiruvananthapuram,Thiruvananthapuram,Kerala,695011
+L00842,compact,"Flat 861, Bhubaneswar, Khordha, OD 751015",Flat 861,,,,,,Bhubaneswar,Khordha,Odisha,751015
+L00843,pin_first,"PIN 440003, Flat 975, 8th Floor, Govind Heights, Sector 15, Nagpur, Nagpur, Maharashtra",Flat 975,8th Floor,Govind Heights,,Sector 15,,Nagpur,Nagpur,Maharashtra,440003
+L00844,messy,flat 707 netaji rd behind jawahar park hyderabad hyderabad telangana 500032,Flat 707,,,Netaji Road,,Behind Jawahar Park,Hyderabad,Hyderabad,Telangana,500032
+L00845,full,"Garden Path, Sector 82, Near Prem Metro Station, Lucknow, Lucknow, Uttar Pradesh - 226029",,,,Garden Path,Sector 82,Near Prem Metro Station,Lucknow,Lucknow,Uttar Pradesh,226029
+L00846,compact,"House No. 103, Ashok Lane, Sector 114, Agra, Agra, UP 282008",House No. 103,,,Ashok Lane,Sector 114,,Agra,Agra,Uttar Pradesh,282008
+L00847,pin_first,"PIN 141010, 25th Cross Road, Block D, Netaji Vihar, Beside Surya Park, Ludhiana, Ludhiana, Punjab",,,,25th Cross Road,"Block D, Netaji Vihar",Beside Surya Park,Ludhiana,Ludhiana,Punjab,141010
+L00848,messy,sunder society harmony rd vadodara vadodara gujarat 390009,,,Sunder Society,Harmony Road,,,Vadodara,Vadodara,Gujarat,390009
+L00849,full,"Flat 184, 7th Floor, Skyline Society, Nirmal Marg, Mumbai, Mumbai City, Maharashtra - 400066",Flat 184,7th Floor,Skyline Society,Nirmal Marg,,,Mumbai,Mumbai City,Maharashtra,400066
+L00850,compact,"H.No. 99/34, Tulsi Enclave, Vinoba Marg, Nehru Garden Phase 2, Amritsar, Amritsar, PB 143003",H.No. 99/34,,Tulsi Enclave,Vinoba Marg,Nehru Garden Phase 2,,Amritsar,Amritsar,Punjab,143003
+L00851,pin_first,"PIN 121006, Behind Sai Hospital, Faridabad, Faridabad, Haryana",,,,,,Behind Sai Hospital,Faridabad,Faridabad,Haryana,121006
+L00852,messy,vijay heights behind sunrise mall kolkata kolkata west bengal 700110,,,Vijay Heights,,,Behind Sunrise Mall,Kolkata,Kolkata,West Bengal,700110
+L00853,full,"Cedar Heights, Sunder Nagar Phase 2, Behind Tilak Bus Stand, Indore, Indore, Madhya Pradesh - 452001",,,Cedar Heights,,Sunder Nagar Phase 2,Behind Tilak Bus Stand,Indore,Indore,Madhya Pradesh,452001
+L00854,compact,"F-143, Ivory Path, Opposite Mayur Hospital, Nagpur, Nagpur, MH 440002",F-143,,,Ivory Path,,Opposite Mayur Hospital,Nagpur,Nagpur,Maharashtra,440002
+L00855,pin_first,"PIN 700093, Flat 800, Block E, Lotus Nagar, Behind Sunder Mall, Kolkata, Kolkata, West Bengal",Flat 800,,,,"Block E, Lotus Nagar",Behind Sunder Mall,Kolkata,Kolkata,West Bengal,700093
+L00856,messy,madhav society cedar marg beside prem mall nagpur nagpur maharashtra 440029,,,Madhav Society,Cedar Marg,,Beside Prem Mall,Nagpur,Nagpur,Maharashtra,440029
+L00857,full,"Plot 143, 25th Cross Road, Jodhpur, Jodhpur, Rajasthan - 342006",Plot 143,,,25th Cross Road,,,Jodhpur,Jodhpur,Rajasthan,342006
+L00858,compact,"Raj Marg, Lakeview Vihar, Behind Shiv Mall, Panaji, North Goa, GA 403006",,,,Raj Marg,Lakeview Vihar,Behind Shiv Mall,Panaji,North Goa,Goa,403006
+L00859,pin_first,"PIN 110025, G-102, Beside Golden Temple, Delhi, South Delhi, Delhi",G-102,,,,,Beside Golden Temple,Delhi,South Delhi,Delhi,110025
+L00860,messy,village rosepur behind govind park mysuru mysuru karnataka 570014,,,,,Village Rosepur,Behind Govind Park,Mysuru,Mysuru,Karnataka,570014
+L00861,full,"Next to Patel Bus Stand, Kanpur, Kanpur Nagar, Uttar Pradesh - 208018",,,,,,Next to Patel Bus Stand,Kanpur,Kanpur Nagar,Uttar Pradesh,208018
+L00862,compact,"Malviya Main Road, Green Enclave, Next to Bharti Metro Station, Lucknow, Lucknow, UP 226025",,,,Malviya Main Road,Green Enclave,Next to Bharti Metro Station,Lucknow,Lucknow,Uttar Pradesh,226025
+L00863,pin_first,"PIN 570010, A-3, Sunrise Residency, Vinoba Lane, Royal Puram, Mysuru, Mysuru, Karnataka",A-3,,Sunrise Residency,Vinoba Lane,Royal Puram,,Mysuru,Mysuru,Karnataka,570010
+L00864,messy,NIRMAL APTS DURGA MARG SECTOR 84 GURUGRAM GURUGRAM HARYANA 122007,,,Nirmal Apartments,Durga Marg,Sector 84,,Gurugram,Gurugram,Haryana,122007
+L00865,full,"Flat 435, 3rd Floor, Lakshmi Garden Phase 4, Opposite Lotus Temple, Dehradun, Dehradun, Uttarakhand - 248054",Flat 435,3rd Floor,,,Lakshmi Garden Phase 4,Opposite Lotus Temple,Dehradun,Dehradun,Uttarakhand,248054
+L00866,compact,"House No. 790, Lakshmi Apartments, Village Crystalpur, Opposite Lakshmi Metro Station, Patna, Patna, BR 800015",House No. 790,,Lakshmi Apartments,,Village Crystalpur,Opposite Lakshmi Metro Station,Patna,Patna,Bihar,800015
+L00867,pin_first,"PIN 641023, Patel Residency, Behind Emerald Temple, Coimbatore, Coimbatore, Tamil Nadu",,,Patel Residency,,,Behind Emerald Temple,Coimbatore,Coimbatore,Tamil Nadu,641023
+L00868,messy,G-26 VIJAY VILLA TULSI MARG NEXT TO MEADOW TEMPLE RANCHI RANCHI JHARKHAND 834001,G-26,,Vijay Villa,Tulsi Marg,,Next to Meadow Temple,Ranchi,Ranchi,Jharkhand,834001
+L00869,full,"H.No. 6/10, 17th Cross Road, Deep Nagar Phase 2, Ahmedabad, Ahmedabad, Gujarat - 380047",H.No. 6/10,,,17th Cross Road,Deep Nagar Phase 2,,Ahmedabad,Ahmedabad,Gujarat,380047
+L00870,compact,"C-108, Crystal Residency, Near Mayur Temple, Dehradun, Dehradun, UK 248076",C-108,,Crystal Residency,,,Near Mayur Temple,Dehradun,Dehradun,Uttarakhand,248076
+L00871,pin_first,"PIN 751007, H.No. 34/40, Chandra Heights, Mahavir Path, Sapphire Colony Phase 2, Behind Rama Temple, Bhubaneswar, Khordha, Odisha",H.No. 34/40,,Chandra Heights,Mahavir Path,Sapphire Colony Phase 2,Behind Rama Temple,Bhubaneswar,Khordha,Odisha,751007
+L00872,messy,476/d 20th cross rd next to meadow hospital indore indore madhya pradesh 452003,476/D,,,20th Cross Road,,Next to Meadow Hospital,Indore,Indore,Madhya Pradesh,452003
+L00873,full,"Flat 490, 2nd Floor, Prem Residency, Sector 25, Dehradun, Dehradun, Uttarakhand - 248139",Flat 490,2nd Floor,Prem Residency,,Sector 25,,Dehradun,Dehradun,Uttarakhand,248139
+L00874,compact,"House No. 257, Tulsi Heights, Village Crystalpur, Surat, Surat, GJ 395010",House No. 257,,Tulsi Heights,,Village Crystalpur,,Surat,Surat,Gujarat,395010
+L00875,pin_first,"PIN 380049, Golden Society, Deep Main Road, Near Prem School, Ahmedabad, Ahmedabad, Gujarat",,,Golden Society,Deep Main Road,,Near Prem School,Ahmedabad,Ahmedabad,Gujarat,380049
+L00876,messy,house no. 166 ashok enclave patel main rd new delhi new delhi delhi 110019,House No. 166,,Ashok Enclave,Patel Main Road,,,New Delhi,New Delhi,Delhi,110019
+L00877,full,"121/C, Nirmal Street, Lakeview Puram Phase 1, Amritsar, Amritsar, Punjab - 143004",121/C,,,Nirmal Street,Lakeview Puram Phase 1,,Amritsar,Amritsar,Punjab,143004
+L00878,compact,"Flat 801, 3rd Floor, Chandra Enclave, Behind Laxmi Bus Stand, Thane, Thane, MH 400613",Flat 801,3rd Floor,Chandra Enclave,,,Behind Laxmi Bus Stand,Thane,Thane,Maharashtra,400613
+L00879,pin_first,"PIN 411020, Flat 990, 6th Floor, Pune, Pune, Maharashtra",Flat 990,6th Floor,,,,,Pune,Pune,Maharashtra,411020
+L00880,messy,royal enclave village sapphirepur beside silver mall gurugram gurugram haryana 122008,,,Royal Enclave,,Village Sapphirepur,Beside Silver Mall,Gurugram,Gurugram,Haryana,122008
+L00881,full,"Flat 697, Rama Villa, Village Sunrisepur, Hyderabad, Hyderabad, Telangana - 500022",Flat 697,,Rama Villa,,Village Sunrisepur,,Hyderabad,Hyderabad,Telangana,500022
+L00882,compact,"Pearl Path, Tulsi Nagar, Beside Vijay School, Ahmedabad, Ahmedabad, GJ 380004",,,,Pearl Path,Tulsi Nagar,Beside Vijay School,Ahmedabad,Ahmedabad,Gujarat,380004
+L00883,pin_first,"PIN 625020, Cedar Residency, Shanti Path, Next to Patel School, Madurai, Madurai, Tamil Nadu",,,Cedar Residency,Shanti Path,,Next to Patel School,Madurai,Madurai,Tamil Nadu,625020
+L00884,messy,"PLOT 36 MALVIYA MARG BLOCK G, VINOBA NAGAR PUNE PUNE MAHARASHTRA 411005",Plot 36,,,Malviya Marg,"Block G, Vinoba Nagar",,Pune,Pune,Maharashtra,411005
+L00885,full,"Lakshmi Lane, Malviya Nagar Phase 3, Hyderabad, Hyderabad, Telangana - 500014",,,,Lakshmi Lane,Malviya Nagar Phase 3,,Hyderabad,Hyderabad,Telangana,500014
+L00886,compact,"Hilltop Towers, Rose Street, Sector 23, Noida, Gautam Buddha Nagar, UP 201307",,,Hilltop Towers,Rose Street,Sector 23,,Noida,Gautam Buddha Nagar,Uttar Pradesh,201307
+L00887,pin_first,"PIN 641039, Jasmine Villa, Sector 27, Coimbatore, Coimbatore, Tamil Nadu",,,Jasmine Villa,,Sector 27,,Coimbatore,Coimbatore,Tamil Nadu,641039
+L00888,messy,shiv society shiv street sector 125 next to rama mall ahmedabad ahmedabad gujarat 380054,,,Shiv Society,Shiv Street,Sector 125,Next to Rama Mall,Ahmedabad,Ahmedabad,Gujarat,380054
+L00889,full,"Lotus Lane, Durga Extension Phase 1, Near Kailash Temple, Ahmedabad, Ahmedabad, Gujarat - 380007",,,,Lotus Lane,Durga Extension Phase 1,Near Kailash Temple,Ahmedabad,Ahmedabad,Gujarat,380007
+L00890,compact,"G-184, Lakeview Lane, Next to Skyline Park, Jodhpur, Jodhpur, RJ 342006",G-184,,,Lakeview Lane,,Next to Skyline Park,Jodhpur,Jodhpur,Rajasthan,342006
+L00891,pin_first,"PIN 110030, Flat 646, 6th Floor, Block C, Blue Vihar, Delhi, South Delhi, Delhi",Flat 646,6th Floor,,,"Block C, Blue Vihar",,Delhi,South Delhi,Delhi,110030
+L00892,messy,"flat 333 shyam villa vinoba main rd block g, netaji garden jodhpur jodhpur rajasthan 342005",Flat 333,,Shyam Villa,Vinoba Main Road,"Block G, Netaji Garden",,Jodhpur,Jodhpur,Rajasthan,342005
+L00893,full,"House No. 325, Maple Street, Lotus Colony, Next to Blue Hospital, Pune, Pune, Maharashtra - 411040",House No. 325,,,Maple Street,Lotus Colony,Next to Blue Hospital,Pune,Pune,Maharashtra,411040
+L00894,compact,"Flat 983, 4th Floor, Bharti Apartments, Village Tilakpur, Patna, Patna, BR 800029",Flat 983,4th Floor,Bharti Apartments,,Village Tilakpur,,Patna,Patna,Bihar,800029
+L00895,pin_first,"PIN 530012, Flat 204, 5th Floor, Maple Villa, Orchid Road, Visakhapatnam, Visakhapatnam, Andhra Pradesh",Flat 204,5th Floor,Maple Villa,Orchid Road,,,Visakhapatnam,Visakhapatnam,Andhra Pradesh,530012
+L00896,messy,"flat 332, ground fl 9th cross rd rama colony surat surat gujarat 395010",Flat 332,Ground Floor,,9th Cross Road,Rama Colony,,Surat,Surat,Gujarat,395010
+L00897,full,"House No. 988, Garden Villa, Patel Path, Village Maplepur, Amritsar, Amritsar, Punjab - 143002",House No. 988,,Garden Villa,Patel Path,Village Maplepur,,Amritsar,Amritsar,Punjab,143002
+L00898,compact,"H.No. 34/28, Sardar Heights, 23th Cross Road, Laxmi Nagar, Nashik, Nashik, MH 422012",H.No. 34/28,,Sardar Heights,23th Cross Road,Laxmi Nagar,,Nashik,Nashik,Maharashtra,422012
+L00899,pin_first,"PIN 781031, Flat 827, 5th Floor, Village Ramapur, Guwahati, Kamrup Metropolitan, Assam",Flat 827,5th Floor,,,Village Ramapur,,Guwahati,Kamrup Metropolitan,Assam,781031
+L00900,messy,510/D NEHRU APTS GANDHI STREET GOVIND PURAM MYSURU MYSURU KARNATAKA 570027,510/D,,Nehru Apartments,Gandhi Street,Govind Puram,,Mysuru,Mysuru,Karnataka,570027
+L00901,full,"Flat 731, 2nd Floor, Vijay Extension Phase 3, Beside Emerald Metro Station, Ahmedabad, Ahmedabad, Gujarat - 380037",Flat 731,2nd Floor,,,Vijay Extension Phase 3,Beside Emerald Metro Station,Ahmedabad,Ahmedabad,Gujarat,380037
+L00902,compact,"Behind Lakshmi Bus Stand, Gurugram, Gurugram, HR 122018",,,,,,Behind Lakshmi Bus Stand,Gurugram,Gurugram,Haryana,122018
+L00903,pin_first,"PIN 226020, C-188, Netaji Villa, Jasmine Main Road, Sector 25, Lucknow, Lucknow, Uttar Pradesh",C-188,,Netaji Villa,Jasmine Main Road,Sector 25,,Lucknow,Lucknow,Uttar Pradesh,226020
+L00904,messy,"cedar towers block b, kailash vihar next to shiv metro station mysuru mysuru karnataka 570023",,,Cedar Towers,,"Block B, Kailash Vihar",Next to Shiv Metro Station,Mysuru,Mysuru,Karnataka,570023
+L00905,full,"H.No. 83/6, Kailash Enclave, Gandhi Lane, Block A, Nehru Nagar, Udaipur, Udaipur, Rajasthan - 313004",H.No. 83/6,,Kailash Enclave,Gandhi Lane,"Block A, Nehru Nagar",,Udaipur,Udaipur,Rajasthan,313004
+L00906,compact,"E-8, Govind Marg, Village Jasminepur, Opposite Blue Temple, Hyderabad, Hyderabad, TS 500002",E-8,,,Govind Marg,Village Jasminepur,Opposite Blue Temple,Hyderabad,Hyderabad,Telangana,500002
+L00907,pin_first,"PIN 171003, Flat 913, 7th Floor, Netaji Enclave, 18th Cross Road, Shimla, Shimla, Himachal Pradesh",Flat 913,7th Floor,Netaji Enclave,18th Cross Road,,,Shimla,Shimla,Himachal Pradesh,171003
+L00908,messy,NIRMAL ENCLAVE JASMINE MARG VILLAGE GREENPUR AGRA AGRA UTTAR PRADESH 282005,,,Nirmal Enclave,Jasmine Marg,Village Greenpur,,Agra,Agra,Uttar Pradesh,282005
+L00909,full,"Silver Colony, Next to Patel Bus Stand, Bengaluru, Bengaluru Urban, Karnataka - 560050",,,,,Silver Colony,Next to Patel Bus Stand,Bengaluru,Bengaluru Urban,Karnataka,560050
+L00910,compact,"831/A, Sapphire Lane, Village Crystalpur, Bhopal, Bhopal, MP 462003",831/A,,,Sapphire Lane,Village Crystalpur,,Bhopal,Bhopal,Madhya Pradesh,462003
+L00911,pin_first,"PIN 530042, H.No. 18/29, Maple Path, Chandra Enclave Phase 1, Next to Orchid Hospital, Visakhapatnam, Visakhapatnam, Andhra Pradesh",H.No. 18/29,,,Maple Path,Chandra Enclave Phase 1,Next to Orchid Hospital,Visakhapatnam,Visakhapatnam,Andhra Pradesh,530042
+L00912,messy,sector 49 bhubaneswar khordha odisha 751026,,,,,Sector 49,,Bhubaneswar,Khordha,Odisha,751026
+L00913,full,"Flat 548, 8th Floor, Tulsi Towers, Skyline Main Road, Emerald Vihar, Chennai, Chennai, Tamil Nadu - 600045",Flat 548,8th Floor,Tulsi Towers,Skyline Main Road,Emerald Vihar,,Chennai,Chennai,Tamil Nadu,600045
+L00914,compact,"Flat 914, Vikas Apartments, Ashok Road, Near Tilak Temple, Noida, Gautam Buddha Nagar, UP 201304",Flat 914,,Vikas Apartments,Ashok Road,,Near Tilak Temple,Noida,Gautam Buddha Nagar,Uttar Pradesh,201304
+L00915,pin_first,"PIN 342011, Behind Maple Temple, Jodhpur, Jodhpur, Rajasthan",,,,,,Behind Maple Temple,Jodhpur,Jodhpur,Rajasthan,342011
+L00916,messy,"plot 226 block b, subhash enclave gurugram gurugram haryana 122005",Plot 226,,,,"Block B, Subhash Enclave",,Gurugram,Gurugram,Haryana,122005
+L00917,full,"House No. 837, 23th Cross Road, Laxmi Puram Phase 2, Near Krishna School, Indore, Indore, Madhya Pradesh - 452013",House No. 837,,,23th Cross Road,Laxmi Puram Phase 2,Near Krishna School,Indore,Indore,Madhya Pradesh,452013
+L00918,compact,"H.No. 22/17, Block E, Surya Vihar, Bhubaneswar, Khordha, OD 751003",H.No. 22/17,,,,"Block E, Surya Vihar",,Bhubaneswar,Khordha,Odisha,751003
+L00919,pin_first,"PIN 313001, Prem Apartments, Laxmi Lane, Near Krishna School, Udaipur, Udaipur, Rajasthan",,,Prem Apartments,Laxmi Lane,,Near Krishna School,Udaipur,Udaipur,Rajasthan,313001
+L00920,messy,flat 248 golden towers ivory marg noida gautam buddha nagar uttar pradesh 201307,Flat 248,,Golden Towers,Ivory Marg,,,Noida,Gautam Buddha Nagar,Uttar Pradesh,201307
+L00921,full,"Plot 236, Hilltop Residency, Malviya Vihar Phase 1, Opposite Yamuna Park, New Delhi, New Delhi, Delhi - 110020",Plot 236,,Hilltop Residency,,Malviya Vihar Phase 1,Opposite Yamuna Park,New Delhi,New Delhi,Delhi,110020
+L00922,compact,"Shanti Enclave, Mahavir Lane, Near Cedar Mall, Patna, Patna, BR 800001",,,Shanti Enclave,Mahavir Lane,,Near Cedar Mall,Patna,Patna,Bihar,800001
+L00923,pin_first,"PIN 530002, Flat 742, 2nd Floor, Sector 98, Near Orchid Bus Stand, Visakhapatnam, Visakhapatnam, Andhra Pradesh",Flat 742,2nd Floor,,,Sector 98,Near Orchid Bus Stand,Visakhapatnam,Visakhapatnam,Andhra Pradesh,530002
+L00924,messy,BHARTI MAIN RD BESIDE ORCHID HOSPITAL MYSURU MYSURU KARNATAKA 570004,,,,Bharti Main Road,,Beside Orchid Hospital,Mysuru,Mysuru,Karnataka,570004
+L00925,full,"Rose Enclave, Lakeview Path, Beside Silver School, Nashik, Nashik, Maharashtra - 422008",,,Rose Enclave,Lakeview Path,,Beside Silver School,Nashik,Nashik,Maharashtra,422008
+L00926,compact,"Flat 987, Sector 111, Gurugram, Gurugram, HR 122010",Flat 987,,,,Sector 111,,Gurugram,Gurugram,Haryana,122010
+L00927,pin_first,"PIN 122002, House No. 412, Royal Residency, Lakeview Puram Phase 4, Gurugram, Gurugram, Haryana",House No. 412,,Royal Residency,,Lakeview Puram Phase 4,,Gurugram,Gurugram,Haryana,122002
+L00928,messy,H.NO. 86/26 SAPPHIRE RESIDENCY PATEL MAIN RD VILLAGE SILVERPUR NASHIK NASHIK MAHARASHTRA 422008,H.No. 86/26,,Sapphire Residency,Patel Main Road,Village Silverpur,,Nashik,Nashik,Maharashtra,422008
+L00929,full,"House No. 403, Kamal Enclave, Village Cedarpur, Opposite Green Mall, Indore, Indore, Madhya Pradesh - 452012",House No. 403,,Kamal Enclave,,Village Cedarpur,Opposite Green Mall,Indore,Indore,Madhya Pradesh,452012
+L00930,compact,"Harmony Apartments, Subhash Puram, Opposite Maple Mall, Faridabad, Faridabad, HR 121007",,,Harmony Apartments,,Subhash Puram,Opposite Maple Mall,Faridabad,Faridabad,Haryana,121007
+L00931,pin_first,"PIN 141003, 252/B, Sapphire Main Road, Sector 25, Ludhiana, Ludhiana, Punjab",252/B,,,Sapphire Main Road,Sector 25,,Ludhiana,Ludhiana,Punjab,141003
+L00932,messy,"flat 340, 5th fl 7th cross rd sector 93 kanpur kanpur nagar uttar pradesh 208001",Flat 340,5th Floor,,7th Cross Road,Sector 93,,Kanpur,Kanpur Nagar,Uttar Pradesh,208001
+L00933,full,"Flat 297, 1st Floor, Mayur Residency, Mayur Lane, Sunder Puram Phase 2, Patna, Patna, Bihar - 800016",Flat 297,1st Floor,Mayur Residency,Mayur Lane,Sunder Puram Phase 2,,Patna,Patna,Bihar,800016
+L00934,compact,"Durga Residency, Nehru Garden Phase 1, Behind Harmony Mall, Dehradun, Dehradun, UK 248038",,,Durga Residency,,Nehru Garden Phase 1,Behind Harmony Mall,Dehradun,Dehradun,Uttarakhand,248038
+L00935,pin_first,"PIN 570006, Flat 994, Blue Heights, Tulsi Puram, Mysuru, Mysuru, Karnataka",Flat 994,,Blue Heights,,Tulsi Puram,,Mysuru,Mysuru,Karnataka,570006
+L00936,messy,NR ROYAL MALL GURUGRAM GURUGRAM HARYANA 122004,,,,,,Near Royal Mall,Gurugram,Gurugram,Haryana,122004
+L00937,full,"C-94, Crystal Road, Ganga Puram, Behind Shyam Metro Station, Bhubaneswar, Khordha, Odisha - 751001",C-94,,,Crystal Road,Ganga Puram,Behind Shyam Metro Station,Bhubaneswar,Khordha,Odisha,751001
+L00938,compact,"676/A, Deep Residency, Beside Bharti Hospital, Raipur, Raipur, CG 492006",676/A,,Deep Residency,,,Beside Bharti Hospital,Raipur,Raipur,Chhattisgarh,492006
+L00939,pin_first,"PIN 422004, Deep Society, Block C, Emerald Garden, Nashik, Nashik, Maharashtra",,,Deep Society,,"Block C, Emerald Garden",,Nashik,Nashik,Maharashtra,422004
+L00940,messy,BLUE SOCIETY 10TH CROSS RD INDIRA GARDEN PHASE 3 RAIPUR RAIPUR CHHATTISGARH 492007,,,Blue Society,10th Cross Road,Indira Garden Phase 3,,Raipur,Raipur,Chhattisgarh,492007
+L00941,full,"Hari Residency, 26th Cross Road, Sector 20, Near Green Bus Stand, Delhi, South Delhi, Delhi - 110025",,,Hari Residency,26th Cross Road,Sector 20,Near Green Bus Stand,Delhi,South Delhi,Delhi,110025
+L00942,compact,"647/C, 23th Cross Road, Sector 48, Near Anand Metro Station, Madurai, Madurai, TN 625003",647/C,,,23th Cross Road,Sector 48,Near Anand Metro Station,Madurai,Madurai,Tamil Nadu,625003
+L00943,pin_first,"PIN 171004, Flat 397, 3rd Floor, Sapphire Residency, Meadow Vihar, Shimla, Shimla, Himachal Pradesh",Flat 397,3rd Floor,Sapphire Residency,,Meadow Vihar,,Shimla,Shimla,Himachal Pradesh,171004
+L00944,messy,"flat 82, 8th fl prem heights 4th cross rd sector 49 behind sai school chennai chennai tamil nadu 600016",Flat 82,8th Floor,Prem Heights,4th Cross Road,Sector 49,Behind Sai School,Chennai,Chennai,Tamil Nadu,600016
+L00945,full,"Plot 56, Blue Society, 29th Cross Road, Opposite Govind Temple, Chennai, Chennai, Tamil Nadu - 600076",Plot 56,,Blue Society,29th Cross Road,,Opposite Govind Temple,Chennai,Chennai,Tamil Nadu,600076
+L00946,compact,"Flat 635, 7th Floor, Jawahar Street, Block F, Govind Extension, Behind Riverside Hospital, Lucknow, Lucknow, UP 226016",Flat 635,7th Floor,,Jawahar Street,"Block F, Govind Extension",Behind Riverside Hospital,Lucknow,Lucknow,Uttar Pradesh,226016
+L00947,pin_first,"PIN 700048, 321/B, Nehru Apartments, Vinoba Garden Phase 4, Kolkata, Kolkata, West Bengal",321/B,,Nehru Apartments,,Vinoba Garden Phase 4,,Kolkata,Kolkata,West Bengal,700048
+L00948,messy,G-7 MAPLE VIHAR OPP MALVIYA MALL RANCHI RANCHI JHARKHAND 834008,G-7,,,,Maple Vihar,Opposite Malviya Mall,Ranchi,Ranchi,Jharkhand,834008
+L00949,full,"154/C, Bharti Towers, Sunder Marg, Village Jasminepur, Amritsar, Amritsar, Punjab - 143001",154/C,,Bharti Towers,Sunder Marg,Village Jasminepur,,Amritsar,Amritsar,Punjab,143001
+L00950,compact,"Kamal Apartments, Village Tilakpur, Beside Jasmine Bus Stand, Faridabad, Faridabad, HR 121008",,,Kamal Apartments,,Village Tilakpur,Beside Jasmine Bus Stand,Faridabad,Faridabad,Haryana,121008
+L00951,pin_first,"PIN 143004, Plot 162, Vijay Society, Village Laxmipur, Amritsar, Amritsar, Punjab",Plot 162,,Vijay Society,,Village Laxmipur,,Amritsar,Amritsar,Punjab,143004
+L00952,messy,"flat 379, ground fl rajendra street block f, meadow garden behind yamuna park thane thane maharashtra 400612",Flat 379,Ground Floor,,Rajendra Street,"Block F, Meadow Garden",Behind Yamuna Park,Thane,Thane,Maharashtra,400612
+L00953,full,"Village Sardarpur, Opposite Rose Mall, Prayagraj, Prayagraj, Uttar Pradesh - 211011",,,,,Village Sardarpur,Opposite Rose Mall,Prayagraj,Prayagraj,Uttar Pradesh,211011
+L00954,compact,"Flat 394, Subhash Road, Sunder Puram, Near Meadow School, Kolkata, Kolkata, WB 700003",Flat 394,,,Subhash Road,Sunder Puram,Near Meadow School,Kolkata,Kolkata,West Bengal,700003
+L00955,pin_first,"PIN 302001, 576/B, Block E, Prem Garden, Jaipur, Jaipur, Rajasthan",576/B,,,,"Block E, Prem Garden",,Jaipur,Jaipur,Rajasthan,302001
+L00956,messy,plot 188 patel enclave sunrise puram phase 1 opp mahavir hospital ludhiana ludhiana punjab 141010,Plot 188,,Patel Enclave,,Sunrise Puram Phase 1,Opposite Mahavir Hospital,Ludhiana,Ludhiana,Punjab,141010
+L00957,full,"795/B, Lotus Enclave, Vikas Road, Thiruvananthapuram, Thiruvananthapuram, Kerala - 695027",795/B,,Lotus Enclave,Vikas Road,,,Thiruvananthapuram,Thiruvananthapuram,Kerala,695027
+L00958,compact,"Plot 42, 2th Cross Road, Ludhiana, Ludhiana, PB 141012",Plot 42,,,2th Cross Road,,,Ludhiana,Ludhiana,Punjab,141012
+L00959,pin_first,"PIN 440010, A-161, Vinoba Towers, Deep Main Road, Village Durgapur, Nagpur, Nagpur, Maharashtra",A-161,,Vinoba Towers,Deep Main Road,Village Durgapur,,Nagpur,Nagpur,Maharashtra,440010
+L00960,messy,"flat 144 crystal residency royal street block g, govind enclave ghaziabad ghaziabad uttar pradesh 201005",Flat 144,,Crystal Residency,Royal Street,"Block G, Govind Enclave",,Ghaziabad,Ghaziabad,Uttar Pradesh,201005
+L00961,full,"Mayur Road, Indore, Indore, Madhya Pradesh - 452013",,,,Mayur Road,,,Indore,Indore,Madhya Pradesh,452013
+L00962,compact,"Flat 54, 25th Cross Road, Madhav Extension, Next to Palm Temple, Jaipur, Jaipur, RJ 302016",Flat 54,,,25th Cross Road,Madhav Extension,Next to Palm Temple,Jaipur,Jaipur,Rajasthan,302016
+L00963,pin_first,"PIN 781019, B-11, Deep Residency, Blue Main Road, Block E, Nehru Enclave, Beside Anand Park, Guwahati, Kamrup Metropolitan, Assam",B-11,,Deep Residency,Blue Main Road,"Block E, Nehru Enclave",Beside Anand Park,Guwahati,Kamrup Metropolitan,Assam,781019
+L00964,messy,"h.no. 66/25 prem villa block c, palm nagar madurai madurai tamil nadu 625010",H.No. 66/25,,Prem Villa,,"Block C, Palm Nagar",,Madurai,Madurai,Tamil Nadu,625010
+L00965,full,"Sector 11, Near Rajendra School, Patna, Patna, Bihar - 800020",,,,,Sector 11,Near Rajendra School,Patna,Patna,Bihar,800020
+L00966,compact,"Behind Hilltop Temple, Mysuru, Mysuru, KA 570024",,,,,,Behind Hilltop Temple,Mysuru,Mysuru,Karnataka,570024
+L00967,pin_first,"PIN 695015, Plot 56, Nirmal Street, Vinoba Enclave Phase 4, Thiruvananthapuram, Thiruvananthapuram, Kerala",Plot 56,,,Nirmal Street,Vinoba Enclave Phase 4,,Thiruvananthapuram,Thiruvananthapuram,Kerala,695015
+L00968,messy,PLOT 204 VILLAGE KAMALPUR FARIDABAD FARIDABAD HARYANA 121008,Plot 204,,,,Village Kamalpur,,Faridabad,Faridabad,Haryana,121008
+L00969,full,"Mayur Nagar Phase 1, Opposite Sunrise Park, Madurai, Madurai, Tamil Nadu - 625002",,,,,Mayur Nagar Phase 1,Opposite Sunrise Park,Madurai,Madurai,Tamil Nadu,625002
+L00970,compact,"Flat 305, Rajendra Road, Nagpur, Nagpur, MH 440005",Flat 305,,,Rajendra Road,,,Nagpur,Nagpur,Maharashtra,440005
+L00971,pin_first,"PIN 171001, 24th Cross Road, Village Subhashpur, Beside Garden Temple, Shimla, Shimla, Himachal Pradesh",,,,24th Cross Road,Village Subhashpur,Beside Garden Temple,Shimla,Shimla,Himachal Pradesh,171001
+L00972,messy,G-8 SKYLINE VILLA 1TH CROSS RD SECTOR 17 PANAJI NORTH GOA GOA 403002,G-8,,Skyline Villa,1th Cross Road,Sector 17,,Panaji,North Goa,Goa,403002
+L00973,full,"Subhash Apartments, Next to Anand Park, Srinagar, Srinagar, Jammu and Kashmir - 190010",,,Subhash Apartments,,,Next to Anand Park,Srinagar,Srinagar,Jammu and Kashmir,190010
+L00974,compact,"Rose Villa, Ganga Street, Village Goldenpur, Next to Mayur Hospital, Noida, Gautam Buddha Nagar, UP 201310",,,Rose Villa,Ganga Street,Village Goldenpur,Next to Mayur Hospital,Noida,Gautam Buddha Nagar,Uttar Pradesh,201310
+L00975,pin_first,"PIN 248096, Cedar Marg, Block D, Blue Garden, Next to Cedar Hospital, Dehradun, Dehradun, Uttarakhand",,,,Cedar Marg,"Block D, Blue Garden",Next to Cedar Hospital,Dehradun,Dehradun,Uttarakhand,248096
+L00976,messy,FLAT 341 NEHRU RD GREEN EXTENSION RAIPUR RAIPUR CHHATTISGARH 492002,Flat 341,,,Nehru Road,Green Extension,,Raipur,Raipur,Chhattisgarh,492002
+L00977,full,"Krishna Extension Phase 1, Beside Anand Hospital, Mysuru, Mysuru, Karnataka - 570005",,,,,Krishna Extension Phase 1,Beside Anand Hospital,Mysuru,Mysuru,Karnataka,570005
+L00978,compact,"Behind Golden Mall, Bengaluru, Bengaluru Urban, KA 560086",,,,,,Behind Golden Mall,Bengaluru,Bengaluru Urban,Karnataka,560086
+L00979,pin_first,"PIN 462034, Blue Society, Kamal Marg, Malviya Garden Phase 2, Beside Kamal Metro Station, Bhopal, Bhopal, Madhya Pradesh",,,Blue Society,Kamal Marg,Malviya Garden Phase 2,Beside Kamal Metro Station,Bhopal,Bhopal,Madhya Pradesh,462034
+L00980,messy,maple heights sector 49 nr tilak temple gurugram gurugram haryana 122003,,,Maple Heights,,Sector 49,Near Tilak Temple,Gurugram,Gurugram,Haryana,122003
+L00981,full,"974/A, Royal Society, Tulsi Street, Tulsi Enclave, Shimla, Shimla, Himachal Pradesh - 171002",974/A,,Royal Society,Tulsi Street,Tulsi Enclave,,Shimla,Shimla,Himachal Pradesh,171002
+L00982,compact,"Flat 696, Ground Floor, Deep Towers, Orchid Lane, Kolkata, Kolkata, WB 700082",Flat 696,Ground Floor,Deep Towers,Orchid Lane,,,Kolkata,Kolkata,West Bengal,700082
+L00983,pin_first,"PIN 600090, Jawahar Enclave Phase 3, Near Shanti Park, Chennai, Chennai, Tamil Nadu",,,,,Jawahar Enclave Phase 3,Near Shanti Park,Chennai,Chennai,Tamil Nadu,600090
+L00984,messy,"green residency block c, riverside colony nr ashok park srinagar srinagar jammu and kashmir 190021",,,Green Residency,,"Block C, Riverside Colony",Near Ashok Park,Srinagar,Srinagar,Jammu and Kashmir,190021
+L00985,full,"Ivory Residency, Orchid Lane, Sector 65, Beside Rose School, Shimla, Shimla, Himachal Pradesh - 171001",,,Ivory Residency,Orchid Lane,Sector 65,Beside Rose School,Shimla,Shimla,Himachal Pradesh,171001
+L00986,compact,"Yamuna Towers, 27th Cross Road, Rose Colony Phase 1, Opposite Lotus Temple, Patna, Patna, BR 800010",,,Yamuna Towers,27th Cross Road,Rose Colony Phase 1,Opposite Lotus Temple,Patna,Patna,Bihar,800010
+L00987,pin_first,"PIN 390006, 235/D, Madhav Colony, Vadodara, Vadodara, Gujarat",235/D,,,,Madhav Colony,,Vadodara,Vadodara,Gujarat,390006
+L00988,messy,376/D SAPPHIRE SOCIETY PEARL PATH SUNRISE NAGAR PHASE 1 BEHIND MEADOW METRO STATION COIMBATORE COIMBATORE TAMIL NADU 641037,376/D,,Sapphire Society,Pearl Path,Sunrise Nagar Phase 1,Behind Meadow Metro Station,Coimbatore,Coimbatore,Tamil Nadu,641037
+L00989,full,"Chandra Residency, 7th Cross Road, Village Goldenpur, Next to Govind Bus Stand, Jodhpur, Jodhpur, Rajasthan - 342015",,,Chandra Residency,7th Cross Road,Village Goldenpur,Next to Govind Bus Stand,Jodhpur,Jodhpur,Rajasthan,342015
+L00990,compact,"Flat 574, 6th Floor, Prem Residency, 26th Cross Road, Village Subhashpur, Dehradun, Dehradun, UK 248048",Flat 574,6th Floor,Prem Residency,26th Cross Road,Village Subhashpur,,Dehradun,Dehradun,Uttarakhand,248048
+L00991,pin_first,"PIN 110039, Shanti Villa, Meadow Path, Sector 45, Beside Hari School, New Delhi, New Delhi, Delhi",,,Shanti Villa,Meadow Path,Sector 45,Beside Hari School,New Delhi,New Delhi,Delhi,110039
+L00992,messy,govind towers nehru marg silver colony phase 3 next to durga bus stand dehradun dehradun uttarakhand 248033,,,Govind Towers,Nehru Marg,Silver Colony Phase 3,Next to Durga Bus Stand,Dehradun,Dehradun,Uttarakhand,248033
+L00993,full,"H.No. 51/29, Garden Extension, Bhopal, Bhopal, Madhya Pradesh - 462002",H.No. 51/29,,,,Garden Extension,,Bhopal,Bhopal,Madhya Pradesh,462002
+L00994,compact,"Flat 248, 1st Floor, 3th Cross Road, Durga Vihar, Behind Hilltop Park, Guwahati, Kamrup Metropolitan, AS 781027",Flat 248,1st Floor,,3th Cross Road,Durga Vihar,Behind Hilltop Park,Guwahati,Kamrup Metropolitan,Assam,781027
+L00995,pin_first,"PIN 400605, Next to Orchid Bus Stand, Thane, Thane, Maharashtra",,,,,,Next to Orchid Bus Stand,Thane,Thane,Maharashtra,400605
+L00996,messy,VILLAGE MADHAVPUR NR ROSE HOSPITAL PANAJI NORTH GOA GOA 403005,,,,,Village Madhavpur,Near Rose Hospital,Panaji,North Goa,Goa,403005
+L00997,full,"Plot 240, Surya Enclave, Vinoba Marg, Block C, Patel Garden, Next to Sunder Hospital, Madurai, Madurai, Tamil Nadu - 625021",Plot 240,,Surya Enclave,Vinoba Marg,"Block C, Patel Garden",Next to Sunder Hospital,Madurai,Madurai,Tamil Nadu,625021
+L00998,compact,"Madhav Villa, Block F, Vinoba Colony, Beside Crystal School, Coimbatore, Coimbatore, TN 641028",,,Madhav Villa,,"Block F, Vinoba Colony",Beside Crystal School,Coimbatore,Coimbatore,Tamil Nadu,641028
+L00999,pin_first,"PIN 282005, House No. 613, Golden Colony Phase 4, Agra, Agra, Uttar Pradesh",House No. 613,,,,Golden Colony Phase 4,,Agra,Agra,Uttar Pradesh,282005
+L01000,messy,"h.no. 19/17 palm rd block d, lakeview extension ahmedabad ahmedabad gujarat 380060",H.No. 19/17,,,Palm Road,"Block D, Lakeview Extension",,Ahmedabad,Ahmedabad,Gujarat,380060

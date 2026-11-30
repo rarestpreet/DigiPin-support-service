@@ -1,0 +1,633 @@
+group_id,category,english,term,script,note
+lane,street,"lane, alley",gali,roman,narrow street
+lane,street,"lane, alley",galli,roman,narrow street
+lane,street,"lane, alley",gully,roman,narrow street
+lane,street,"lane, alley",गली,devanagari,narrow street
+lane,street,"lane, alley",lane,roman,narrow street
+road,street,"road, street",sadak,roman,"marg/path are used in official road names, e.g. Sansad Marg"
+road,street,"road, street",sarak,roman,"marg/path are used in official road names, e.g. Sansad Marg"
+road,street,"road, street",rasta,roman,"marg/path are used in official road names, e.g. Sansad Marg"
+road,street,"road, street",raasta,roman,"marg/path are used in official road names, e.g. Sansad Marg"
+road,street,"road, street",marg,roman,"marg/path are used in official road names, e.g. Sansad Marg"
+road,street,"road, street",path,roman,"marg/path are used in official road names, e.g. Sansad Marg"
+road,street,"road, street",पथ,devanagari,"marg/path are used in official road names, e.g. Sansad Marg"
+road,street,"road, street",मार्ग,devanagari,"marg/path are used in official road names, e.g. Sansad Marg"
+road,street,"road, street",सड़क,devanagari,"marg/path are used in official road names, e.g. Sansad Marg"
+road,street,"road, street",रास्ता,devanagari,"marg/path are used in official road names, e.g. Sansad Marg"
+main_road,street,main road,mukhya marg,roman,
+main_road,street,main road,mukhya sadak,roman,
+main_road,street,main road,main sadak,roman,
+main_road,street,main road,bada rasta,roman,
+main_road,street,main road,मुख्य मार्ग,devanagari,
+neighbourhood,locality,"neighbourhood, locality",mohalla,roman,para is common in Bengal and the east; tola in Bihar and Jharkhand
+neighbourhood,locality,"neighbourhood, locality",mohla,roman,para is common in Bengal and the east; tola in Bihar and Jharkhand
+neighbourhood,locality,"neighbourhood, locality",muhalla,roman,para is common in Bengal and the east; tola in Bihar and Jharkhand
+neighbourhood,locality,"neighbourhood, locality",mohalle,roman,para is common in Bengal and the east; tola in Bihar and Jharkhand
+neighbourhood,locality,"neighbourhood, locality",mohulla,roman,para is common in Bengal and the east; tola in Bihar and Jharkhand
+neighbourhood,locality,"neighbourhood, locality",मोहल्ला,devanagari,para is common in Bengal and the east; tola in Bihar and Jharkhand
+neighbourhood,locality,"neighbourhood, locality",basti,roman,para is common in Bengal and the east; tola in Bihar and Jharkhand
+neighbourhood,locality,"neighbourhood, locality",bastee,roman,para is common in Bengal and the east; tola in Bihar and Jharkhand
+neighbourhood,locality,"neighbourhood, locality",बस्ती,devanagari,para is common in Bengal and the east; tola in Bihar and Jharkhand
+neighbourhood,locality,"neighbourhood, locality",tola,roman,para is common in Bengal and the east; tola in Bihar and Jharkhand
+neighbourhood,locality,"neighbourhood, locality",टोला,devanagari,para is common in Bengal and the east; tola in Bihar and Jharkhand
+neighbourhood,locality,"neighbourhood, locality",para,roman,para is common in Bengal and the east; tola in Bihar and Jharkhand
+neighbourhood,locality,"neighbourhood, locality",पाड़ा,devanagari,para is common in Bengal and the east; tola in Bihar and Jharkhand
+neighbourhood,locality,"neighbourhood, locality",pura,roman,para is common in Bengal and the east; tola in Bihar and Jharkhand
+neighbourhood,locality,"neighbourhood, locality",purwa,roman,para is common in Bengal and the east; tola in Bihar and Jharkhand
+neighbourhood,locality,"neighbourhood, locality",पुरा,devanagari,para is common in Bengal and the east; tola in Bihar and Jharkhand
+colony,locality,"colony, housing area",colony,roman,suffixes inside many locality names
+colony,locality,"colony, housing area",kolony,roman,suffixes inside many locality names
+colony,locality,"colony, housing area",कॉलोनी,devanagari,suffixes inside many locality names
+colony,locality,"colony, housing area",nagar,roman,suffixes inside many locality names
+colony,locality,"colony, housing area",नगर,devanagari,suffixes inside many locality names
+colony,locality,"colony, housing area",vihar,roman,suffixes inside many locality names
+colony,locality,"colony, housing area",विहार,devanagari,suffixes inside many locality names
+colony,locality,"colony, housing area",enclave,roman,suffixes inside many locality names
+colony,locality,"colony, housing area",puram,roman,suffixes inside many locality names
+colony,locality,"colony, housing area",पुरम,devanagari,suffixes inside many locality names
+colony,locality,"colony, housing area",awas,roman,suffixes inside many locality names
+colony,locality,"colony, housing area",आवास,devanagari,suffixes inside many locality names
+market,place,market,bazaar,roman,"mandi = wholesale market, haat = weekly market"
+market,place,market,bazar,roman,"mandi = wholesale market, haat = weekly market"
+market,place,market,baazar,roman,"mandi = wholesale market, haat = weekly market"
+market,place,market,बाज़ार,devanagari,"mandi = wholesale market, haat = weekly market"
+market,place,market,बाजार,devanagari,"mandi = wholesale market, haat = weekly market"
+market,place,market,market,roman,"mandi = wholesale market, haat = weekly market"
+market,place,market,mandi,roman,"mandi = wholesale market, haat = weekly market"
+market,place,market,मंडी,devanagari,"mandi = wholesale market, haat = weekly market"
+market,place,market,haat,roman,"mandi = wholesale market, haat = weekly market"
+market,place,market,hat,roman,"mandi = wholesale market, haat = weekly market"
+market,place,market,हाट,devanagari,"mandi = wholesale market, haat = weekly market"
+market,place,market,ganj,roman,"mandi = wholesale market, haat = weekly market"
+market,place,market,गंज,devanagari,"mandi = wholesale market, haat = weekly market"
+crossing,place,"crossing, junction",chauraha,roman,"chowk is a square or crossing; chauraha = four-way, tiraha = three-way; mod = turn"
+crossing,place,"crossing, junction",chaurah,roman,"chowk is a square or crossing; chauraha = four-way, tiraha = three-way; mod = turn"
+crossing,place,"crossing, junction",chowraha,roman,"chowk is a square or crossing; chauraha = four-way, tiraha = three-way; mod = turn"
+crossing,place,"crossing, junction",चौराहा,devanagari,"chowk is a square or crossing; chauraha = four-way, tiraha = three-way; mod = turn"
+crossing,place,"crossing, junction",tiraha,roman,"chowk is a square or crossing; chauraha = four-way, tiraha = three-way; mod = turn"
+crossing,place,"crossing, junction",तिराहा,devanagari,"chowk is a square or crossing; chauraha = four-way, tiraha = three-way; mod = turn"
+crossing,place,"crossing, junction",chowk,roman,"chowk is a square or crossing; chauraha = four-way, tiraha = three-way; mod = turn"
+crossing,place,"crossing, junction",chauk,roman,"chowk is a square or crossing; chauraha = four-way, tiraha = three-way; mod = turn"
+crossing,place,"crossing, junction",चौक,devanagari,"chowk is a square or crossing; chauraha = four-way, tiraha = three-way; mod = turn"
+crossing,place,"crossing, junction",mod,roman,"chowk is a square or crossing; chauraha = four-way, tiraha = three-way; mod = turn"
+crossing,place,"crossing, junction",मोड़,devanagari,"chowk is a square or crossing; chauraha = four-way, tiraha = three-way; mod = turn"
+crossing,place,"crossing, junction",naka,roman,"chowk is a square or crossing; chauraha = four-way, tiraha = three-way; mod = turn"
+crossing,place,"crossing, junction",नाका,devanagari,"chowk is a square or crossing; chauraha = four-way, tiraha = three-way; mod = turn"
+crossing,place,"crossing, junction",circle,roman,"chowk is a square or crossing; chauraha = four-way, tiraha = three-way; mod = turn"
+crossing,place,"crossing, junction",square,roman,"chowk is a square or crossing; chauraha = four-way, tiraha = three-way; mod = turn"
+bridge,place,"bridge, flyover",pul,roman,phatak = railway crossing gate
+bridge,place,"bridge, flyover",पुल,devanagari,phatak = railway crossing gate
+bridge,place,"bridge, flyover",setu,roman,phatak = railway crossing gate
+bridge,place,"bridge, flyover",सेतु,devanagari,phatak = railway crossing gate
+bridge,place,"bridge, flyover",flyover,roman,phatak = railway crossing gate
+bridge,place,"bridge, flyover",overbridge,roman,phatak = railway crossing gate
+bridge,place,"bridge, flyover",fatak,roman,phatak = railway crossing gate
+bridge,place,"bridge, flyover",phatak,roman,phatak = railway crossing gate
+bridge,place,"bridge, flyover",फाटक,devanagari,phatak = railway crossing gate
+village,locality,village,gaon,roman,khera and pur appear inside village names
+village,locality,village,gaanv,roman,khera and pur appear inside village names
+village,locality,village,gav,roman,khera and pur appear inside village names
+village,locality,village,goan,roman,khera and pur appear inside village names
+village,locality,village,गाँव,devanagari,khera and pur appear inside village names
+village,locality,village,गांव,devanagari,khera and pur appear inside village names
+village,locality,village,gram,roman,khera and pur appear inside village names
+village,locality,village,ग्राम,devanagari,khera and pur appear inside village names
+village,locality,village,village,roman,khera and pur appear inside village names
+village,locality,village,khera,roman,khera and pur appear inside village names
+village,locality,village,खेड़ा,devanagari,khera and pur appear inside village names
+village,locality,village,pur,roman,khera and pur appear inside village names
+village,locality,village,पुर,devanagari,khera and pur appear inside village names
+ward,locality,"ward, division",ward,roman,
+ward,locality,"ward, division",वार्ड,devanagari,
+ward,locality,"ward, division",mandal,roman,
+ward,locality,"ward, division",मंडल,devanagari,
+old,descriptor,old,purana,roman,"gender follows the noun: purana bazaar, purani dilli"
+old,descriptor,old,purani,roman,"gender follows the noun: purana bazaar, purani dilli"
+old,descriptor,old,puraana,roman,"gender follows the noun: purana bazaar, purani dilli"
+old,descriptor,old,पुराना,devanagari,"gender follows the noun: purana bazaar, purani dilli"
+old,descriptor,old,पुरानी,devanagari,"gender follows the noun: purana bazaar, purani dilli"
+old,descriptor,old,old,roman,"gender follows the noun: purana bazaar, purani dilli"
+new,descriptor,new,naya,roman,
+new,descriptor,new,nayi,roman,
+new,descriptor,new,nai,roman,
+new,descriptor,new,नया,devanagari,
+new,descriptor,new,नई,devanagari,
+new,descriptor,new,new,roman,
+main,descriptor,"main, big",mukhya,roman,
+main,descriptor,"main, big",मुख्य,devanagari,
+main,descriptor,"main, big",bada,roman,
+main,descriptor,"main, big",badi,roman,
+main,descriptor,"main, big",बड़ा,devanagari,
+main,descriptor,"main, big",बड़ी,devanagari,
+main,descriptor,"main, big",main,roman,
+house,dwelling,house,ghar,roman,kothi = large house
+house,dwelling,house,घर,devanagari,kothi = large house
+house,dwelling,house,makaan,roman,kothi = large house
+house,dwelling,house,makan,roman,kothi = large house
+house,dwelling,house,मकान,devanagari,kothi = large house
+house,dwelling,house,kothi,roman,kothi = large house
+house,dwelling,house,कोठी,devanagari,kothi = large house
+house,dwelling,house,haveli,roman,kothi = large house
+house,dwelling,house,हवेली,devanagari,kothi = large house
+house,dwelling,house,bungalow,roman,kothi = large house
+house,dwelling,house,banglow,roman,kothi = large house
+house,dwelling,house,house,roman,kothi = large house
+building,dwelling,building,bhawan,roman,bhawan appears in names such as Dak Bhawan
+building,dwelling,building,bhavan,roman,bhawan appears in names such as Dak Bhawan
+building,dwelling,building,भवन,devanagari,bhawan appears in names such as Dak Bhawan
+building,dwelling,building,imarat,roman,bhawan appears in names such as Dak Bhawan
+building,dwelling,building,इमारत,devanagari,bhawan appears in names such as Dak Bhawan
+building,dwelling,building,building,roman,bhawan appears in names such as Dak Bhawan
+building,dwelling,building,complex,roman,bhawan appears in names such as Dak Bhawan
+building,dwelling,building,apartment,roman,bhawan appears in names such as Dak Bhawan
+building,dwelling,building,apartments,roman,bhawan appears in names such as Dak Bhawan
+building,dwelling,building,flat,roman,bhawan appears in names such as Dak Bhawan
+building,dwelling,building,फ्लैट,devanagari,bhawan appears in names such as Dak Bhawan
+building,dwelling,building,society,roman,bhawan appears in names such as Dak Bhawan
+building,dwelling,building,सोसाइटी,devanagari,bhawan appears in names such as Dak Bhawan
+number,dwelling,number,number,roman,"house number, plot number"
+number,dwelling,number,no,roman,"house number, plot number"
+number,dwelling,number,no.,roman,"house number, plot number"
+number,dwelling,number,namber,roman,"house number, plot number"
+number,dwelling,number,नंबर,devanagari,"house number, plot number"
+number,dwelling,number,sankhya,roman,"house number, plot number"
+number,dwelling,number,संख्या,devanagari,"house number, plot number"
+number,dwelling,number,kramank,roman,"house number, plot number"
+number,dwelling,number,क्रमांक,devanagari,"house number, plot number"
+shop,dwelling,shop,dukaan,roman,
+shop,dwelling,shop,dukan,roman,
+shop,dwelling,shop,दुकान,devanagari,
+shop,dwelling,shop,shop,roman,
+shop,dwelling,shop,showroom,roman,
+shop,dwelling,shop,godown,roman,
+office,dwelling,office,karyalaya,roman,
+office,dwelling,office,कार्यालय,devanagari,
+office,dwelling,office,daftar,roman,
+office,dwelling,office,दफ्तर,devanagari,
+office,dwelling,office,office,roman,
+ground_floor,floor,ground floor,ground floor,roman,
+ground_floor,floor,ground floor,bhutal,roman,
+ground_floor,floor,ground floor,भूतल,devanagari,
+ground_floor,floor,ground floor,zameen tal,roman,
+ground_floor,floor,ground floor,neeche wala,roman,
+ground_floor,floor,ground floor,niche wala,roman,
+ground_floor,floor,ground floor,gf,roman,
+first_floor,floor,first floor,pehli manzil,roman,"manzil = floor, tal = level"
+first_floor,floor,first floor,pehla manzil,roman,"manzil = floor, tal = level"
+first_floor,floor,first floor,pahli manzil,roman,"manzil = floor, tal = level"
+first_floor,floor,first floor,पहली मंज़िल,devanagari,"manzil = floor, tal = level"
+first_floor,floor,first floor,पहली मंजिल,devanagari,"manzil = floor, tal = level"
+first_floor,floor,first floor,pehla tal,roman,"manzil = floor, tal = level"
+first_floor,floor,first floor,pratham tal,roman,"manzil = floor, tal = level"
+first_floor,floor,first floor,प्रथम तल,devanagari,"manzil = floor, tal = level"
+first_floor,floor,first floor,1st floor,roman,"manzil = floor, tal = level"
+first_floor,floor,first floor,ff,roman,"manzil = floor, tal = level"
+second_floor,floor,second floor,doosri manzil,roman,
+second_floor,floor,second floor,dusri manzil,roman,
+second_floor,floor,second floor,दूसरी मंज़िल,devanagari,
+second_floor,floor,second floor,दूसरी मंजिल,devanagari,
+second_floor,floor,second floor,dwitiya tal,roman,
+second_floor,floor,second floor,द्वितीय तल,devanagari,
+second_floor,floor,second floor,2nd floor,roman,
+third_floor,floor,third floor,teesri manzil,roman,
+third_floor,floor,third floor,tisri manzil,roman,
+third_floor,floor,third floor,तीसरी मंज़िल,devanagari,
+third_floor,floor,third floor,तीसरी मंजिल,devanagari,
+third_floor,floor,third floor,tritiya tal,roman,
+third_floor,floor,third floor,तृतीय तल,devanagari,
+third_floor,floor,third floor,3rd floor,roman,
+fourth_floor,floor,fourth floor,chauthi manzil,roman,
+fourth_floor,floor,fourth floor,चौथी मंज़िल,devanagari,
+fourth_floor,floor,fourth floor,चौथी मंजिल,devanagari,
+fourth_floor,floor,fourth floor,chaturth tal,roman,
+fourth_floor,floor,fourth floor,4th floor,roman,
+top_floor,floor,top floor,upar wali manzil,roman,chhat = roof
+top_floor,floor,top floor,sabse upar,roman,chhat = roof
+top_floor,floor,top floor,chhat,roman,chhat = roof
+top_floor,floor,top floor,chhath,roman,chhat = roof
+top_floor,floor,top floor,छत,devanagari,chhat = roof
+top_floor,floor,top floor,top floor,roman,chhat = roof
+top_floor,floor,top floor,terrace,roman,chhat = roof
+basement,floor,basement,tehkhana,roman,
+basement,floor,basement,तहखाना,devanagari,
+basement,floor,basement,basement,roman,
+basement,floor,basement,neeche,roman,
+basement,floor,basement,niche,roman,
+floor_word,floor,"floor, storey",manzil,roman,mala is the Marathi word for floor
+floor_word,floor,"floor, storey",manjil,roman,mala is the Marathi word for floor
+floor_word,floor,"floor, storey",मंज़िल,devanagari,mala is the Marathi word for floor
+floor_word,floor,"floor, storey",मंजिल,devanagari,mala is the Marathi word for floor
+floor_word,floor,"floor, storey",tal,roman,mala is the Marathi word for floor
+floor_word,floor,"floor, storey",तल,devanagari,mala is the Marathi word for floor
+floor_word,floor,"floor, storey",floor,roman,mala is the Marathi word for floor
+floor_word,floor,"floor, storey",maala,roman,mala is the Marathi word for floor
+floor_word,floor,"floor, storey",mala,roman,mala is the Marathi word for floor
+floor_word,floor,"floor, storey",माला,devanagari,mala is the Marathi word for floor
+near,relation,near,ke paas,roman,the most common landmark phrase
+near,relation,near,ke pass,roman,the most common landmark phrase
+near,relation,near,ke pas,roman,the most common landmark phrase
+near,relation,near,ke paas wali,roman,the most common landmark phrase
+near,relation,near,के पास,devanagari,the most common landmark phrase
+near,relation,near,ke nazdeek,roman,the most common landmark phrase
+near,relation,near,ke najdik,roman,the most common landmark phrase
+near,relation,near,ke nazdik,roman,the most common landmark phrase
+near,relation,near,के नज़दीक,devanagari,the most common landmark phrase
+near,relation,near,ke nikat,roman,the most common landmark phrase
+near,relation,near,के निकट,devanagari,the most common landmark phrase
+near,relation,near,nikat,roman,the most common landmark phrase
+near,relation,near,nazdeek,roman,the most common landmark phrase
+near,relation,near,paas,roman,the most common landmark phrase
+near,relation,near,samip,roman,the most common landmark phrase
+near,relation,near,pass,roman,the most common landmark phrase
+near,relation,near,near,roman,the most common landmark phrase
+near,relation,near,nr,roman,the most common landmark phrase
+opposite,relation,"opposite, in front of",ke samne,roman,
+opposite,relation,"opposite, in front of",ke saamne,roman,
+opposite,relation,"opposite, in front of",ke saamne wali,roman,
+opposite,relation,"opposite, in front of",ke samney,roman,
+opposite,relation,"opposite, in front of",के सामने,devanagari,
+opposite,relation,"opposite, in front of",saamne,roman,
+opposite,relation,"opposite, in front of",samne,roman,
+opposite,relation,"opposite, in front of",ke theek saamne,roman,
+opposite,relation,"opposite, in front of",opposite,roman,
+opposite,relation,"opposite, in front of",opp,roman,
+opposite,relation,"opposite, in front of",opp.,roman,
+behind,relation,behind,ke peeche,roman,
+behind,relation,behind,ke pichhe,roman,
+behind,relation,behind,ke piche,roman,
+behind,relation,behind,के पीछे,devanagari,
+behind,relation,behind,pichhe,roman,
+behind,relation,behind,peeche,roman,
+behind,relation,behind,piche,roman,
+behind,relation,behind,behind,roman,
+beside,relation,"beside, next to",ke baju mein,roman,baju is the common Marathi form
+beside,relation,"beside, next to",ke bagal mein,roman,baju is the common Marathi form
+beside,relation,"beside, next to",ke baaju mein,roman,baju is the common Marathi form
+beside,relation,"beside, next to",ke bajoo mein,roman,baju is the common Marathi form
+beside,relation,"beside, next to",के बगल में,devanagari,baju is the common Marathi form
+beside,relation,"beside, next to",के बाजू में,devanagari,baju is the common Marathi form
+beside,relation,"beside, next to",bagal mein,roman,baju is the common Marathi form
+beside,relation,"beside, next to",bagal,roman,baju is the common Marathi form
+beside,relation,"beside, next to",baju,roman,baju is the common Marathi form
+beside,relation,"beside, next to",baaju,roman,baju is the common Marathi form
+beside,relation,"beside, next to",ke saath,roman,baju is the common Marathi form
+beside,relation,"beside, next to",ke sath,roman,baju is the common Marathi form
+beside,relation,"beside, next to",ke sath wali,roman,baju is the common Marathi form
+beside,relation,"beside, next to",next to,roman,baju is the common Marathi form
+beside,relation,"beside, next to",beside,roman,baju is the common Marathi form
+beside,relation,"beside, next to",adjacent,roman,baju is the common Marathi form
+above,relation,"above, upstairs",ke upar,roman,for shops above another shop
+above,relation,"above, upstairs",ke oopar,roman,for shops above another shop
+above,relation,"above, upstairs",के ऊपर,devanagari,for shops above another shop
+above,relation,"above, upstairs",upar,roman,for shops above another shop
+above,relation,"above, upstairs",oopar,roman,for shops above another shop
+above,relation,"above, upstairs",above,roman,for shops above another shop
+below,relation,"below, under",ke neeche,roman,
+below,relation,"below, under",ke niche,roman,
+below,relation,"below, under",के नीचे,devanagari,
+below,relation,"below, under",neeche,roman,
+below,relation,"below, under",niche,roman,
+below,relation,"below, under",below,roman,
+between,relation,between,ke beech mein,roman,
+between,relation,between,ke bich mein,roman,
+between,relation,between,ke bech mein,roman,
+between,relation,between,के बीच में,devanagari,
+between,relation,between,beech mein,roman,
+between,relation,between,between,roman,
+front,relation,front,aage,roman,
+front,relation,front,aagey,roman,
+front,relation,front,आगे,devanagari,
+front,relation,front,saamne wala,roman,
+front,relation,front,front,roman,
+inside,relation,inside,andar,roman,
+inside,relation,inside,अंदर,devanagari,
+inside,relation,inside,ke andar,roman,
+inside,relation,inside,ke ander,roman,
+inside,relation,inside,bhitar,roman,
+inside,relation,inside,bheetar,roman,
+inside,relation,inside,भीतर,devanagari,
+inside,relation,inside,inside,roman,
+left,direction,left,baayen,roman,ulte haath = left hand
+left,direction,left,bayen,roman,ulte haath = left hand
+left,direction,left,bayein,roman,ulte haath = left hand
+left,direction,left,baaye,roman,ulte haath = left hand
+left,direction,left,baye,roman,ulte haath = left hand
+left,direction,left,बाएं,devanagari,ulte haath = left hand
+left,direction,left,बायें,devanagari,ulte haath = left hand
+left,direction,left,ulte haath,roman,ulte haath = left hand
+left,direction,left,left,roman,ulte haath = left hand
+right,direction,right,daayen,roman,
+right,direction,right,dayen,roman,
+right,direction,right,dayein,roman,
+right,direction,right,daaye,roman,
+right,direction,right,daye,roman,
+right,direction,right,दाएं,devanagari,
+right,direction,right,दायें,devanagari,
+right,direction,right,seedhe haath,roman,
+right,direction,right,sidhe haath,roman,
+right,direction,right,right,roman,
+straight,direction,straight on,seedha,roman,
+straight,direction,straight on,sidha,roman,
+straight,direction,straight on,सीधा,devanagari,
+straight,direction,straight on,seedhe,roman,
+straight,direction,straight on,sidhe,roman,
+straight,direction,straight on,सीधे,devanagari,
+straight,direction,straight on,straight,roman,
+turn,direction,turn,mudiye,roman,
+turn,direction,turn,mud jaiye,roman,
+turn,direction,turn,mudna,roman,
+turn,direction,turn,मुड़ें,devanagari,
+turn,direction,turn,mod par,roman,
+turn,direction,turn,मोड़ पर,devanagari,
+turn,direction,turn,turn,roman,
+north,direction,north,uttar,roman,
+north,direction,north,उत्तर,devanagari,
+north,direction,north,north,roman,
+south,direction,south,dakshin,roman,
+south,direction,south,दक्षिण,devanagari,
+south,direction,south,south,roman,
+east,direction,east,purv,roman,
+east,direction,east,poorv,roman,
+east,direction,east,पूर्व,devanagari,
+east,direction,east,east,roman,
+west,direction,west,paschim,roman,
+west,direction,west,pashchim,roman,
+west,direction,west,पश्चिम,devanagari,
+west,direction,west,west,roman,
+temple,landmark,temple,mandir,roman,
+temple,landmark,temple,मंदिर,devanagari,
+temple,landmark,temple,devalaya,roman,
+temple,landmark,temple,देवालय,devanagari,
+temple,landmark,temple,temple,roman,
+temple,landmark,temple,shivalaya,roman,
+temple,landmark,temple,shiv mandir,roman,
+temple,landmark,temple,hanuman mandir,roman,
+temple,landmark,temple,devi mandir,roman,
+mosque,landmark,mosque,masjid,roman,dargah = shrine of a saint
+mosque,landmark,mosque,मस्जिद,devanagari,dargah = shrine of a saint
+mosque,landmark,mosque,mosque,roman,dargah = shrine of a saint
+mosque,landmark,mosque,idgah,roman,dargah = shrine of a saint
+mosque,landmark,mosque,ईदगाह,devanagari,dargah = shrine of a saint
+mosque,landmark,mosque,dargah,roman,dargah = shrine of a saint
+mosque,landmark,mosque,दरगाह,devanagari,dargah = shrine of a saint
+gurdwara,landmark,gurdwara,gurudwara,roman,
+gurdwara,landmark,gurdwara,gurdwara,roman,
+gurdwara,landmark,gurdwara,gurdwaara,roman,
+gurdwara,landmark,gurdwara,गुरुद्वारा,devanagari,
+gurdwara,landmark,gurdwara,gurdwara sahib,roman,
+church,landmark,church,girja,roman,
+church,landmark,church,girjaghar,roman,
+church,landmark,church,गिरजाघर,devanagari,
+church,landmark,church,church,roman,
+church,landmark,church,chapel,roman,
+school,landmark,school,school,roman,
+school,landmark,school,skool,roman,
+school,landmark,school,स्कूल,devanagari,
+school,landmark,school,vidyalaya,roman,
+school,landmark,school,विद्यालय,devanagari,
+school,landmark,school,pathshala,roman,
+school,landmark,school,पाठशाला,devanagari,
+school,landmark,school,madarsa,roman,
+school,landmark,school,madrasa,roman,
+school,landmark,school,मदरसा,devanagari,
+school,landmark,school,vidya mandir,roman,
+college,landmark,"college, university",college,roman,
+college,landmark,"college, university",कॉलेज,devanagari,
+college,landmark,"college, university",mahavidyalaya,roman,
+college,landmark,"college, university",महाविद्यालय,devanagari,
+college,landmark,"college, university",vishwavidyalaya,roman,
+college,landmark,"college, university",विश्वविद्यालय,devanagari,
+college,landmark,"college, university",university,roman,
+college,landmark,"college, university",institute,roman,
+college,landmark,"college, university",sansthan,roman,
+college,landmark,"college, university",संस्थान,devanagari,
+hospital,landmark,"hospital, clinic",aspatal,roman,
+hospital,landmark,"hospital, clinic",haspatal,roman,
+hospital,landmark,"hospital, clinic",अस्पताल,devanagari,
+hospital,landmark,"hospital, clinic",hospital,roman,
+hospital,landmark,"hospital, clinic",chikitsalaya,roman,
+hospital,landmark,"hospital, clinic",चिकित्सालय,devanagari,
+hospital,landmark,"hospital, clinic",dawakhana,roman,
+hospital,landmark,"hospital, clinic",dawai khana,roman,
+hospital,landmark,"hospital, clinic",दवाखाना,devanagari,
+hospital,landmark,"hospital, clinic",clinic,roman,
+hospital,landmark,"hospital, clinic",nursing home,roman,
+hospital,landmark,"hospital, clinic",dispensary,roman,
+police,landmark,police station,thana,roman,chowki = outpost
+police,landmark,police station,thaana,roman,chowki = outpost
+police,landmark,police station,थाना,devanagari,chowki = outpost
+police,landmark,police station,police station,roman,chowki = outpost
+police,landmark,police station,chowki,roman,chowki = outpost
+police,landmark,police station,चौकी,devanagari,chowki = outpost
+police,landmark,police station,police chowki,roman,chowki = outpost
+police,landmark,police station,kotwali,roman,chowki = outpost
+police,landmark,police station,कोतवाली,devanagari,chowki = outpost
+post_office,landmark,post office,dakghar,roman,"DIGIPIN is an India Post product, so this term matters"
+post_office,landmark,post office,dak ghar,roman,"DIGIPIN is an India Post product, so this term matters"
+post_office,landmark,post office,डाकघर,devanagari,"DIGIPIN is an India Post product, so this term matters"
+post_office,landmark,post office,post office,roman,"DIGIPIN is an India Post product, so this term matters"
+post_office,landmark,post office,po,roman,"DIGIPIN is an India Post product, so this term matters"
+post_office,landmark,post office,p.o.,roman,"DIGIPIN is an India Post product, so this term matters"
+post_office,landmark,post office,dak,roman,"DIGIPIN is an India Post product, so this term matters"
+bank,landmark,bank,bank,roman,
+bank,landmark,bank,बैंक,devanagari,
+bank,landmark,bank,gramin bank,roman,
+bank,landmark,bank,sahkari bank,roman,
+station,landmark,railway station,station,roman,
+station,landmark,railway station,stesan,roman,
+station,landmark,railway station,स्टेशन,devanagari,
+station,landmark,railway station,railway station,roman,
+station,landmark,railway station,rail station,roman,
+station,landmark,railway station,railway stesan,roman,
+station,landmark,railway station,junction,roman,
+station,landmark,railway station,jn,roman,
+station,landmark,railway station,jn.,roman,
+bus_stand,landmark,bus stand,bus stand,roman,
+bus_stand,landmark,bus stand,bus stop,roman,
+bus_stand,landmark,bus stand,bus adda,roman,
+bus_stand,landmark,bus stand,adda,roman,
+bus_stand,landmark,bus stand,अड्डा,devanagari,
+bus_stand,landmark,bus stand,bus depot,roman,
+bus_stand,landmark,bus stand,depot,roman,
+bus_stand,landmark,bus stand,bus station,roman,
+bus_stand,landmark,bus stand,bus stesan,roman,
+petrol_pump,landmark,petrol pump,petrol pump,roman,petrol bunk is a South India usage
+petrol_pump,landmark,petrol pump,petrol pamp,roman,petrol bunk is a South India usage
+petrol_pump,landmark,petrol pump,पेट्रोल पंप,devanagari,petrol bunk is a South India usage
+petrol_pump,landmark,petrol pump,petrol bunk,roman,petrol bunk is a South India usage
+petrol_pump,landmark,petrol pump,fuel station,roman,petrol bunk is a South India usage
+petrol_pump,landmark,petrol pump,gas station,roman,petrol bunk is a South India usage
+petrol_pump,landmark,petrol pump,cng pump,roman,petrol bunk is a South India usage
+park,landmark,"park, garden",park,roman,
+park,landmark,"park, garden",पार्क,devanagari,
+park,landmark,"park, garden",bagh,roman,
+park,landmark,"park, garden",baag,roman,
+park,landmark,"park, garden",बाग,devanagari,
+park,landmark,"park, garden",bagicha,roman,
+park,landmark,"park, garden",बगीचा,devanagari,
+park,landmark,"park, garden",udyan,roman,
+park,landmark,"park, garden",उद्यान,devanagari,
+park,landmark,"park, garden",garden,roman,
+ground,landmark,"ground, field",maidan,roman,
+ground,landmark,"ground, field",मैदान,devanagari,
+ground,landmark,"ground, field",ground,roman,
+ground,landmark,"ground, field",stadium,roman,
+ground,landmark,"ground, field",khel maidan,roman,
+ground,landmark,"ground, field",खेल मैदान,devanagari,
+pond,landmark,"pond, lake",talab,roman,
+pond,landmark,"pond, lake",talaab,roman,
+pond,landmark,"pond, lake",तालाब,devanagari,
+pond,landmark,"pond, lake",pokhar,roman,
+pond,landmark,"pond, lake",पोखर,devanagari,
+pond,landmark,"pond, lake",pokhra,roman,
+pond,landmark,"pond, lake",sarovar,roman,
+pond,landmark,"pond, lake",सरोवर,devanagari,
+pond,landmark,"pond, lake",jheel,roman,
+pond,landmark,"pond, lake",झील,devanagari,
+pond,landmark,"pond, lake",lake,roman,
+pond,landmark,"pond, lake",kund,roman,
+pond,landmark,"pond, lake",कुंड,devanagari,
+pond,landmark,"pond, lake",johad,roman,
+river,landmark,"river, canal",nadi,roman,ghat = riverbank steps
+river,landmark,"river, canal",नदी,devanagari,ghat = riverbank steps
+river,landmark,"river, canal",river,roman,ghat = riverbank steps
+river,landmark,"river, canal",nala,roman,ghat = riverbank steps
+river,landmark,"river, canal",nalla,roman,ghat = riverbank steps
+river,landmark,"river, canal",नाला,devanagari,ghat = riverbank steps
+river,landmark,"river, canal",nahar,roman,ghat = riverbank steps
+river,landmark,"river, canal",नहर,devanagari,ghat = riverbank steps
+river,landmark,"river, canal",canal,roman,ghat = riverbank steps
+river,landmark,"river, canal",ghat,roman,ghat = riverbank steps
+river,landmark,"river, canal",घाट,devanagari,ghat = riverbank steps
+well,landmark,well,kuan,roman,
+well,landmark,well,kua,roman,
+well,landmark,well,कुआँ,devanagari,
+well,landmark,well,कुआं,devanagari,
+well,landmark,well,well,roman,
+well,landmark,well,handpump,roman,
+well,landmark,well,hand pump,roman,
+well,landmark,well,हैंडपंप,devanagari,
+tree,landmark,tree,ped,roman,villages often use big trees as landmarks
+tree,landmark,tree,पेड़,devanagari,villages often use big trees as landmarks
+tree,landmark,tree,peepal,roman,villages often use big trees as landmarks
+tree,landmark,tree,pipal,roman,villages often use big trees as landmarks
+tree,landmark,tree,पीपल,devanagari,villages often use big trees as landmarks
+tree,landmark,tree,bargad,roman,villages often use big trees as landmarks
+tree,landmark,tree,बरगद,devanagari,villages often use big trees as landmarks
+tree,landmark,tree,neem,roman,villages often use big trees as landmarks
+tree,landmark,tree,नीम,devanagari,villages often use big trees as landmarks
+tree,landmark,tree,banyan,roman,villages often use big trees as landmarks
+tree,landmark,tree,tree,roman,villages often use big trees as landmarks
+hotel,landmark,"hotel, guest house",hotel,roman,
+hotel,landmark,"hotel, guest house",होटल,devanagari,
+hotel,landmark,"hotel, guest house",dharamshala,roman,
+hotel,landmark,"hotel, guest house",dharamsala,roman,
+hotel,landmark,"hotel, guest house",धर्मशाला,devanagari,
+hotel,landmark,"hotel, guest house",guest house,roman,
+hotel,landmark,"hotel, guest house",lodge,roman,
+hotel,landmark,"hotel, guest house",sarai,roman,
+hotel,landmark,"hotel, guest house",सराय,devanagari,
+hotel,landmark,"hotel, guest house",dhaba,roman,
+hotel,landmark,"hotel, guest house",ढाबा,devanagari,
+mall,landmark,"mall, cinema",mall,roman,
+mall,landmark,"mall, cinema",मॉल,devanagari,
+mall,landmark,"mall, cinema",cinema,roman,
+mall,landmark,"mall, cinema",sinema,roman,
+mall,landmark,"mall, cinema",सिनेमा,devanagari,
+mall,landmark,"mall, cinema",talkies,roman,
+mall,landmark,"mall, cinema",multiplex,roman,
+mall,landmark,"mall, cinema",hall,roman,
+gate,landmark,gate,gate,roman,
+gate,landmark,gate,darwaza,roman,
+gate,landmark,gate,darwaja,roman,
+gate,landmark,gate,दरवाज़ा,devanagari,
+gate,landmark,gate,दरवाजा,devanagari,
+gate,landmark,gate,phatak,roman,
+gate,landmark,gate,fatak,roman,
+gate,landmark,gate,फाटक,devanagari,
+gate,landmark,gate,mukhya dwar,roman,
+gate,landmark,gate,main gate,roman,
+statue,landmark,"statue, memorial",murti,roman,
+statue,landmark,"statue, memorial",मूर्ति,devanagari,
+statue,landmark,"statue, memorial",statue,roman,
+statue,landmark,"statue, memorial",pratima,roman,
+statue,landmark,"statue, memorial",प्रतिमा,devanagari,
+statue,landmark,"statue, memorial",smarak,roman,
+statue,landmark,"statue, memorial",स्मारक,devanagari,
+statue,landmark,"statue, memorial",samadhi,roman,
+statue,landmark,"statue, memorial",समाधि,devanagari,
+city,admin,"city, town",shahar,roman,kasba = small town
+city,admin,"city, town",sheher,roman,kasba = small town
+city,admin,"city, town",शहर,devanagari,kasba = small town
+city,admin,"city, town",nagar nigam,roman,kasba = small town
+city,admin,"city, town",नगर निगम,devanagari,kasba = small town
+city,admin,"city, town",kasba,roman,kasba = small town
+city,admin,"city, town",कस्बा,devanagari,kasba = small town
+city,admin,"city, town",city,roman,kasba = small town
+city,admin,"city, town",town,roman,kasba = small town
+district,admin,district,zila,roman,jilha is Marathi
+district,admin,district,jila,roman,jilha is Marathi
+district,admin,district,ज़िला,devanagari,jilha is Marathi
+district,admin,district,जिला,devanagari,jilha is Marathi
+district,admin,district,zilla,roman,jilha is Marathi
+district,admin,district,district,roman,jilha is Marathi
+district,admin,district,dist,roman,jilha is Marathi
+district,admin,district,dist.,roman,jilha is Marathi
+district,admin,district,jilha,roman,jilha is Marathi
+state,admin,state,rajya,roman,
+state,admin,state,राज्य,devanagari,
+state,admin,state,pradesh,roman,
+state,admin,state,प्रदेश,devanagari,
+state,admin,state,state,roman,
+tehsil,admin,"tehsil, sub-division",tehsil,roman,names differ by state
+tehsil,admin,"tehsil, sub-division",tahsil,roman,names differ by state
+tehsil,admin,"tehsil, sub-division",तहसील,devanagari,names differ by state
+tehsil,admin,"tehsil, sub-division",taluka,roman,names differ by state
+tehsil,admin,"tehsil, sub-division",taluk,roman,names differ by state
+tehsil,admin,"tehsil, sub-division",तालुका,devanagari,names differ by state
+tehsil,admin,"tehsil, sub-division",block,roman,names differ by state
+tehsil,admin,"tehsil, sub-division",ब्लॉक,devanagari,names differ by state
+tehsil,admin,"tehsil, sub-division",anchal,roman,names differ by state
+tehsil,admin,"tehsil, sub-division",अंचल,devanagari,names differ by state
+tehsil,admin,"tehsil, sub-division",mandal,roman,names differ by state
+post,admin,post office area,post,roman,villages write 'Post: X' before the district
+post,admin,post office area,dak,roman,villages write 'Post: X' before the district
+post,admin,post office area,dakkhana,roman,villages write 'Post: X' before the district
+post,admin,post office area,डाक,devanagari,villages write 'Post: X' before the district
+post,admin,post office area,p.o.,roman,villages write 'Post: X' before the district
+post,admin,post office area,po,roman,villages write 'Post: X' before the district
+pincode,admin,PIN code,pin code,roman,
+pincode,admin,PIN code,pincode,roman,
+pincode,admin,PIN code,pin,roman,
+pincode,admin,PIN code,पिन कोड,devanagari,
+pincode,admin,PIN code,पिनकोड,devanagari,
+pincode,admin,PIN code,pin no,roman,
+pincode,admin,PIN code,dak sankhya,roman,
+pincode,admin,PIN code,daak sankhya,roman,
+pincode,admin,PIN code,डाक संख्या,devanagari,
+opposite_side,relation,"other side, across",us paar,roman,
+opposite_side,relation,"other side, across",us taraf,roman,
+opposite_side,relation,"other side, across",उस पार,devanagari,
+opposite_side,relation,"other side, across",saamne ki taraf,roman,
+opposite_side,relation,"other side, across",doosri taraf,roman,
+opposite_side,relation,"other side, across",dusri taraf,roman,
+opposite_side,relation,"other side, across",दूसरी तरफ,devanagari,
+opposite_side,relation,"other side, across",across,roman,
+wala,relation,"the one with, the one at",wala,roman,"wala/wali/wale = 'the one that is...', e.g. 'mandir wali gali' = the lane with the temple. Gender follows the noun"
+wala,relation,"the one with, the one at",wali,roman,"wala/wali/wale = 'the one that is...', e.g. 'mandir wali gali' = the lane with the temple. Gender follows the noun"
+wala,relation,"the one with, the one at",wale,roman,"wala/wali/wale = 'the one that is...', e.g. 'mandir wali gali' = the lane with the temple. Gender follows the noun"
+wala,relation,"the one with, the one at",वाला,devanagari,"wala/wali/wale = 'the one that is...', e.g. 'mandir wali gali' = the lane with the temple. Gender follows the noun"
+wala,relation,"the one with, the one at",वाली,devanagari,"wala/wali/wale = 'the one that is...', e.g. 'mandir wali gali' = the lane with the temple. Gender follows the noun"
+wala,relation,"the one with, the one at",वाले,devanagari,"wala/wali/wale = 'the one that is...', e.g. 'mandir wali gali' = the lane with the temple. Gender follows the noun"
+above_address,misc,"near this address, address",pata,roman,
+above_address,misc,"near this address, address",पता,devanagari,
+above_address,misc,"near this address, address",address,roman,
+above_address,misc,"near this address, address",pate par,roman,
+above_address,misc,"near this address, address",ka pata,roman,
+landmark_word,misc,landmark,pehchan,roman,nishani = a sign you can recognise
+landmark_word,misc,landmark,पहचान,devanagari,nishani = a sign you can recognise
+landmark_word,misc,landmark,landmark,roman,nishani = a sign you can recognise
+landmark_word,misc,landmark,nishani,roman,nishani = a sign you can recognise
+landmark_word,misc,landmark,nishaan,roman,nishani = a sign you can recognise
+landmark_word,misc,landmark,निशानी,devanagari,nishani = a sign you can recognise
+landmark_word,misc,landmark,pehchaan,roman,nishani = a sign you can recognise

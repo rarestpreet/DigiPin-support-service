@@ -1,0 +1,47 @@
+city,district,state,pin_lo,pin_hi
+New Delhi,New Delhi,Delhi,110001,110067
+Delhi,South Delhi,Delhi,110017,110049
+Noida,Gautam Buddha Nagar,Uttar Pradesh,201301,201310
+Ghaziabad,Ghaziabad,Uttar Pradesh,201001,201017
+Lucknow,Lucknow,Uttar Pradesh,226001,226031
+Kanpur,Kanpur Nagar,Uttar Pradesh,208001,208027
+Varanasi,Varanasi,Uttar Pradesh,221001,221011
+Agra,Agra,Uttar Pradesh,282001,282010
+Prayagraj,Prayagraj,Uttar Pradesh,211001,211016
+Gurugram,Gurugram,Haryana,122001,122018
+Faridabad,Faridabad,Haryana,121001,121010
+Chandigarh,Chandigarh,Chandigarh,160001,160036
+Ludhiana,Ludhiana,Punjab,141001,141013
+Amritsar,Amritsar,Punjab,143001,143006
+Jaipur,Jaipur,Rajasthan,302001,302039
+Jodhpur,Jodhpur,Rajasthan,342001,342015
+Udaipur,Udaipur,Rajasthan,313001,313004
+Ahmedabad,Ahmedabad,Gujarat,380001,380063
+Surat,Surat,Gujarat,395001,395010
+Vadodara,Vadodara,Gujarat,390001,390025
+Mumbai,Mumbai City,Maharashtra,400001,400104
+Thane,Thane,Maharashtra,400601,400615
+Pune,Pune,Maharashtra,411001,411062
+Nagpur,Nagpur,Maharashtra,440001,440037
+Nashik,Nashik,Maharashtra,422001,422013
+Bhopal,Bhopal,Madhya Pradesh,462001,462047
+Indore,Indore,Madhya Pradesh,452001,452020
+Raipur,Raipur,Chhattisgarh,492001,492015
+Patna,Patna,Bihar,800001,800030
+Ranchi,Ranchi,Jharkhand,834001,834010
+Kolkata,Kolkata,West Bengal,700001,700110
+Bhubaneswar,Khordha,Odisha,751001,751030
+Guwahati,Kamrup Metropolitan,Assam,781001,781040
+Hyderabad,Hyderabad,Telangana,500001,500100
+Visakhapatnam,Visakhapatnam,Andhra Pradesh,530001,530048
+Bengaluru,Bengaluru Urban,Karnataka,560001,560103
+Mysuru,Mysuru,Karnataka,570001,570028
+Chennai,Chennai,Tamil Nadu,600001,600130
+Coimbatore,Coimbatore,Tamil Nadu,641001,641050
+Madurai,Madurai,Tamil Nadu,625001,625022
+Kochi,Ernakulam,Kerala,682001,682042
+Thiruvananthapuram,Thiruvananthapuram,Kerala,695001,695040
+Dehradun,Dehradun,Uttarakhand,248001,248171
+Shimla,Shimla,Himachal Pradesh,171001,171012
+Panaji,North Goa,Goa,403001,403007
+Srinagar,Srinagar,Jammu and Kashmir,190001,190025

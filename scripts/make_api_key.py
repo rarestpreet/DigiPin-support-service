@@ -11,6 +11,7 @@ import sys
 
 from digipin_api.api.security import hash_key
 
+
 def main() -> None:
     if len(sys.argv) < 2 or ":" in sys.argv[1] or "," in sys.argv[1]:
         sys.exit("usage: make_api_key.py <name without : or ,> [requests_per_minute]")
