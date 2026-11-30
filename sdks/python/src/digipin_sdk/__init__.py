@@ -4,7 +4,11 @@ from digipin_sdk.client import DigipinClient
 from digipin_sdk.errors import DigipinConnectionError, DigipinError
 from digipin_sdk.models import (
     AddressResult,
+    Alternative,
+    Area,
     Bounds,
+    Clarification,
+    Comparison,
     Coordinates,
     MapLinks,
     ParsedAddress,
@@ -14,7 +18,11 @@ from digipin_sdk.models import (
 
 __all__ = [
     "AddressResult",
+    "Alternative",
+    "Area",
     "Bounds",
+    "Clarification",
+    "Comparison",
     "Coordinates",
     "DigipinClient",
     "DigipinConnectionError",

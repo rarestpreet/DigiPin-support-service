@@ -141,9 +141,36 @@
         body.appendChild(tr);
       });
     }
+    renderClarification(extra.clarification);
     $("out-parsed").hidden = !any;
     $("parsed-title").hidden = !any;
     drawMap(point);
+  }
+
+  function renderClarification(c) {
+    var box = $("clarify");
+    var reasons = $("clarify-reasons"), list = $("clarify-list");
+    reasons.textContent = "";
+    list.textContent = "";
+    if (!c || !c.needed) { box.hidden = true; return; }
+    box.hidden = false;
+    c.reasons.forEach(function (r) { reasons.appendChild(el("li", r)); });
+    c.alternatives.forEach(function (alt) {
+      var li = el("li");
+      var pick = el("button", "Use this");
+      pick.type = "button";
+      pick.addEventListener("click", function () {
+        api("/digipin/decode", { digipin: alt.digipin })
+          .then(function (point) {
+            render(point, { hint: alt.display_name });
+            setStatus("Showing your choice. The DIGIPIN of that place is " + alt.digipin + ".");
+          })
+          .catch(function (e) { setStatus(describeError(e), true); });
+      });
+      li.appendChild(el("span", alt.display_name + " (" + alt.digipin + ") "));
+      li.appendChild(pick);
+      list.appendChild(li);
+    });
   }
 
   function busy(form, on) {
@@ -156,7 +183,7 @@
     var form = ev.target;
     busy(form, true);
     api("/address/resolve", { address: $("address").value })
-      .then(function (d) { setStatus(""); render(d, { parsed: d.parsed, geocode: d.geocode }); })
+      .then(function (d) { setStatus(""); render(d, { parsed: d.parsed, geocode: d.geocode, clarification: d.clarification }); })
       .catch(function (e) { setStatus(describeError(e), true); })
       .then(function () { busy(form, false); if ($("status").textContent === "Working...") setStatus(""); });
   });

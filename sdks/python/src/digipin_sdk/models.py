@@ -53,12 +53,63 @@ class ParsedAddress:
 
 
 @dataclass(frozen=True)
+class Alternative:
+    """Another place found for the same address search."""
+
+    display_name: str
+    digipin: str
+    latitude: float
+    longitude: float
+    map: MapLinks
+    importance: Optional[float] = None
+
+
+@dataclass(frozen=True)
+class Clarification:
+    """Whether a person should confirm the location before it is used."""
+
+    needed: bool = False
+    reasons: List[str] = field(default_factory=list)  # plain language, safe to show
+    unmatched: List[str] = field(default_factory=list)  # parts the map did not know
+    alternatives: List[Alternative] = field(default_factory=list)
+
+
+@dataclass(frozen=True)
+class Area:
+    """The square named by a DIGIPIN prefix."""
+
+    prefix: str
+    level: int
+    bounds: Bounds
+    center_latitude: float
+    center_longitude: float
+    height_m: float
+    width_m: float
+    map: MapLinks
+
+
+@dataclass(frozen=True)
+class Comparison:
+    first: Coordinates
+    second: Coordinates
+    common_prefix: str
+    common_length: int
+    distance_m: float
+
+
+@dataclass(frozen=True)
 class AddressResult(Coordinates):
     parsed: ParsedAddress = field(default_factory=ParsedAddress)
     match_level: str = ""  # street, locality, city or pincode: how much of the address matched
     query: str = ""  # what was sent to the map search
     found_as: str = ""  # the map's name for the place it found
     candidates: int = 0
+    clarification: Clarification = field(default_factory=Clarification)
+
+    @property
+    def needs_clarification(self) -> bool:
+        """True when a person should confirm the location (see `clarification.reasons`)."""
+        return self.clarification.needed
 
     @property
     def is_approximate(self) -> bool:

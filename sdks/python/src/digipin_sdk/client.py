@@ -7,7 +7,11 @@ import httpx
 from digipin_sdk.errors import DigipinConnectionError, DigipinError
 from digipin_sdk.models import (
     AddressResult,
+    Alternative,
+    Area,
     Bounds,
+    Clarification,
+    Comparison,
     Coordinates,
     MapLinks,
     ParsedAddress,
@@ -25,6 +29,25 @@ def _coordinates_kwargs(data: Dict[str, Any]) -> Dict[str, Any]:
         "bounds": Bounds(**data["bounds"]),
         "map": MapLinks(**data["map"]),
     }
+
+
+def _clarification(data: Dict[str, Any]) -> Clarification:
+    return Clarification(
+        needed=bool(data["needed"]),
+        reasons=list(data["reasons"]),
+        unmatched=list(data["unmatched"]),
+        alternatives=[
+            Alternative(
+                display_name=a["display_name"],
+                digipin=a["digipin"],
+                latitude=a["latitude"],
+                longitude=a["longitude"],
+                map=MapLinks(**a["map"]),
+                importance=a.get("importance"),
+            )
+            for a in data["alternatives"]
+        ],
+    )
 
 
 def _parsed(data: Dict[str, Any]) -> ParsedAddress:
@@ -94,8 +117,9 @@ class DigipinClient:
     def address_to_digipin(self, address: str) -> AddressResult:
         """Find the location of an address and return its DIGIPIN, with map-ready strings.
 
-        Check `result.match_level` (or `result.is_approximate`): "city" means only the city
-        was found, so the point is approximate.
+        Check `result.needs_clarification`: when True, show `result.clarification.reasons`
+        and let the person pick from `result.clarification.alternatives`. `match_level`
+        "city" means only the city was found, so the point is approximate.
         """
         data = self._post("/address/resolve", {"address": address})
         geocode = data["geocode"]
@@ -106,6 +130,7 @@ class DigipinClient:
             query=geocode["query"],
             found_as=geocode["display_name"],
             candidates=geocode["candidates"],
+            clarification=_clarification(data["clarification"]),
         )
 
     def digipin_to_coordinates(self, digipin: str) -> Coordinates:
@@ -130,4 +155,35 @@ class DigipinClient:
             **_coordinates_kwargs(data),
             address=data["address"]["display_name"],
             address_components=data["address"]["components"],
+        )
+
+    def digipin_prefix(self, digipin: str, level: Optional[int] = None) -> Area:
+        """The square named by the first `level` characters of a DIGIPIN (default: all given).
+
+        A shorter prefix is a bigger square, for example 6 characters is about 1 km.
+        """
+        body: Dict[str, Any] = {"digipin": digipin}
+        if level is not None:
+            body["level"] = level
+        data = self._post("/digipin/prefix", body)
+        return Area(
+            prefix=data["prefix"],
+            level=data["level"],
+            bounds=Bounds(**data["bounds"]),
+            center_latitude=data["center_latitude"],
+            center_longitude=data["center_longitude"],
+            height_m=data["height_m"],
+            width_m=data["width_m"],
+            map=MapLinks(**data["map"]),
+        )
+
+    def compare(self, a: str, b: str) -> Comparison:
+        """Shared prefix and distance (metres) between two DIGIPINs."""
+        data = self._post("/digipin/compare", {"a": a, "b": b})
+        return Comparison(
+            first=Coordinates(**_coordinates_kwargs(data["first"])),
+            second=Coordinates(**_coordinates_kwargs(data["second"])),
+            common_prefix=data["common_prefix"],
+            common_length=data["common_length"],
+            distance_m=data["distance_m"],
         )

@@ -31,6 +31,17 @@ const client = new DigipinClient("http://localhost:8000");
 (await client.digipinToCoordinates("39J49LL8T4")).map.googleMapsUrl;
 ```
 
+## Run with Docker
+
+```bash
+docker build -t digipin-api .
+docker run --rm -p 8000:10000 -e PORT=10000 digipin-api    # http://localhost:8000
+```
+
+## Deploy on Render (free plan)
+
+Push the repo, then in Render choose New, Blueprint, and select it. `render.yaml` creates one Docker web service that serves the API and the demo page. In the dashboard set `API_KEYS` (make entries with `scripts/make_api_key.py`) and, only if another site calls the API, `CORS_ORIGINS`. The free plan sleeps when idle, so the first request after a pause is slow, and it loses the cache on restart.
+
 ## Test it
 
 ```bash

@@ -72,3 +72,9 @@ pre code { background: none; padding: 0; color: inherit; }
 .steps li, .limits li { margin-bottom: 6px; }
 .limits { color: var(--muted); }
 .foot { color: var(--muted); font-size: 0.88rem; padding: 36px 20px 48px; border-top: 1px solid var(--line); margin-top: 48px; }
+
+.clarify { border: 1px solid #d9a400; background: #fff8e1; border-radius: 10px; padding: 12px 14px; margin: 12px 0; }
+.clarify h3 { margin: 0 0 6px; }
+.clarify ul { margin: 6px 0; padding-left: 18px; }
+.clarify .alts li { margin: 6px 0; }
+.clarify button { margin-left: 6px; }

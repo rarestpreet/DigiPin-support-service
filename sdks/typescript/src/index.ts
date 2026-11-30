@@ -55,6 +55,48 @@ export interface ParsedAddress {
 /** How much of the address the map matched. */
 export type MatchLevel = "street" | "locality" | "city" | "pincode";
 
+/** Another place found for the same address search. */
+export interface Alternative {
+  displayName: string;
+  importance: number | null;
+  digipin: string;
+  latitude: number;
+  longitude: number;
+  map: MapLinks;
+}
+
+/** Whether a person should confirm the location before it is used. */
+export interface Clarification {
+  needed: boolean;
+  /** plain language, safe to show to a user */
+  reasons: string[];
+  /** parts of the address the map did not know */
+  unmatched: string[];
+  /** other places found for the same search, best first. Empty when not needed. */
+  alternatives: Alternative[];
+}
+
+/** The square named by a DIGIPIN prefix. */
+export interface Area {
+  prefix: string;
+  level: number;
+  bounds: Bounds;
+  centerLatitude: number;
+  centerLongitude: number;
+  heightM: number;
+  widthM: number;
+  map: MapLinks;
+}
+
+export interface Comparison {
+  first: Coordinates;
+  second: Coordinates;
+  commonPrefix: string;
+  commonLength: number;
+  /** between the two cell centres, in metres */
+  distanceM: number;
+}
+
 export interface AddressResult extends Coordinates {
   parsed: ParsedAddress;
   matchLevel: MatchLevel;
@@ -65,6 +107,9 @@ export interface AddressResult extends Coordinates {
   /** the map's name for the place it found */
   foundAs: string;
   candidates: number;
+  /** true when a person should confirm the location, see `clarification.reasons` */
+  needsClarification: boolean;
+  clarification: Clarification;
 }
 
 export interface ReverseResult extends Coordinates {
@@ -101,24 +146,32 @@ export interface ClientOptions {
 /* eslint-disable @typescript-eslint/no-explicit-any */
 type Json = any;
 
+function bounds(b: Json): Bounds {
+  return {
+    minLatitude: b.min_latitude,
+    maxLatitude: b.max_latitude,
+    minLongitude: b.min_longitude,
+    maxLongitude: b.max_longitude,
+  };
+}
+
+function mapLinks(m: Json): MapLinks {
+  return {
+    coordinates: m.coordinates,
+    geoUri: m.geo_uri,
+    googleMapsUrl: m.google_maps_url,
+    openStreetMapUrl: m.openstreetmap_url,
+  };
+}
+
 function coordinates(d: Json): Coordinates {
   return {
     digipin: d.digipin,
     formatted: d.formatted,
     latitude: d.latitude,
     longitude: d.longitude,
-    bounds: {
-      minLatitude: d.bounds.min_latitude,
-      maxLatitude: d.bounds.max_latitude,
-      minLongitude: d.bounds.min_longitude,
-      maxLongitude: d.bounds.max_longitude,
-    },
-    map: {
-      coordinates: d.map.coordinates,
-      geoUri: d.map.geo_uri,
-      googleMapsUrl: d.map.google_maps_url,
-      openStreetMapUrl: d.map.openstreetmap_url,
-    },
+    bounds: bounds(d.bounds),
+    map: mapLinks(d.map),
   };
 }
 
@@ -198,6 +251,20 @@ export class DigipinClient {
       query: d.geocode.query,
       foundAs: d.geocode.display_name,
       candidates: d.geocode.candidates,
+      needsClarification: Boolean(d.clarification.needed),
+      clarification: {
+        needed: Boolean(d.clarification.needed),
+        reasons: d.clarification.reasons,
+        unmatched: d.clarification.unmatched,
+        alternatives: d.clarification.alternatives.map((a: Json) => ({
+          displayName: a.display_name,
+          importance: a.importance ?? null,
+          digipin: a.digipin,
+          latitude: a.latitude,
+          longitude: a.longitude,
+          map: mapLinks(a.map),
+        })),
+      },
     };
   }
 
@@ -223,6 +290,35 @@ export class DigipinClient {
       ...coordinates(d),
       address: d.address.display_name,
       addressComponents: d.address.components,
+    };
+  }
+
+  /** The square named by the first `level` characters of a DIGIPIN (default: all given). */
+  async digipinPrefix(digipin: string, level?: number): Promise<Area> {
+    const body: Json = { digipin };
+    if (level !== undefined) body.level = level;
+    const d = await this.post("/digipin/prefix", body);
+    return {
+      prefix: d.prefix,
+      level: d.level,
+      bounds: bounds(d.bounds),
+      centerLatitude: d.center_latitude,
+      centerLongitude: d.center_longitude,
+      heightM: d.height_m,
+      widthM: d.width_m,
+      map: mapLinks(d.map),
+    };
+  }
+
+  /** Shared prefix and distance in metres between two DIGIPINs. */
+  async compare(a: string, b: string): Promise<Comparison> {
+    const d = await this.post("/digipin/compare", { a, b });
+    return {
+      first: coordinates(d.first),
+      second: coordinates(d.second),
+      commonPrefix: d.common_prefix,
+      commonLength: d.common_length,
+      distanceM: d.distance_m,
     };
   }
 }

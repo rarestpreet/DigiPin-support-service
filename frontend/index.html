@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>DIGIPIN Address Service</title>
   <meta name="description" content="Turn messy Indian addresses into precise DIGIPIN location codes, and DIGIPIN codes back into map-ready coordinates. API and SDKs for Python and JavaScript.">
-  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H" crossorigin="">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -14,6 +14,7 @@
       <a class="brand" href="#top">DIGIPIN Address Service</a>
       <nav>
         <a href="#try">Try it</a>
+        <a href="#api">API</a>
         <a href="#sdks">SDKs</a>
         <a href="#how">How it works</a>
         <a href="/docs">API docs</a>
@@ -83,6 +84,12 @@
           <p class="sub" id="out-formatted"></p>
           <dl class="kv" id="out-kv"></dl>
           <div class="copyrow" id="out-links"></div>
+          <div id="clarify" class="clarify" hidden>
+            <h3>Please confirm the location</h3>
+            <ul id="clarify-reasons"></ul>
+            <p class="hint">Other places the map found for this search. Pick the right one:</p>
+            <ul id="clarify-list" class="alts"></ul>
+          </div>
           <div id="map" class="map" aria-label="Map"></div>
           <h3 id="parsed-title" hidden>What we understood</h3>
           <table class="parsed" id="out-parsed" hidden>
@@ -91,6 +98,15 @@
           </table>
         </div>
       </div>
+    </section>
+
+    <section id="api" class="wrap">
+      <h2>Use the API directly</h2>
+      <pre><code>curl -X POST https://your-host/api/v1/digipin/decode \
+  -H "Content-Type: application/json" \
+  -H "X-API-Key: your_key" \
+  -d '{"digipin": "39J49LL8T4"}'</code></pre>
+      <p class="hint">Every error has the same shape: <code>code</code>, <code>message</code>, <code>traceId</code>. Full reference at <a href="/docs">/docs</a>.</p>
     </section>
 
     <section id="sdks" class="wrap">
@@ -146,7 +162,7 @@ console.log(c.latitude, c.longitude, c.map.googleMapsUrl);</code></pre>
     <p>Built as a B.Tech major project at KIET Group of Institutions. DIGIPIN is a standard by India Post, the Department of Posts, with IIT Hyderabad and NRSC, ISRO. Map data &copy; OpenStreetMap contributors.</p>
   </footer>
 
-  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha384-cxOPjt7s7Iz04uaHJceBmS+qpjv2JkIHNVcuOrM+YHwZOmJGBXI00mdUXEq65HTH" crossorigin=""></script>
   <script src="app.js"></script>
 </body>
 </html>
