@@ -1,0 +1,205 @@
+[
+ {
+  "name": "Andaman and Nicobar Islands",
+  "code": "AN",
+  "aliases": [
+   "Andaman & Nicobar Islands",
+   "A&N Islands",
+   "Andaman and Nicobar"
+  ]
+ },
+ {
+  "name": "Andhra Pradesh",
+  "code": "AP",
+  "aliases": []
+ },
+ {
+  "name": "Arunachal Pradesh",
+  "code": "AR",
+  "aliases": []
+ },
+ {
+  "name": "Assam",
+  "code": "AS",
+  "aliases": []
+ },
+ {
+  "name": "Bihar",
+  "code": "BR",
+  "aliases": []
+ },
+ {
+  "name": "Chandigarh",
+  "code": "CH",
+  "aliases": []
+ },
+ {
+  "name": "Chhattisgarh",
+  "code": "CG",
+  "aliases": []
+ },
+ {
+  "name": "Dadra and Nagar Haveli and Daman and Diu",
+  "code": "DD",
+  "aliases": [
+   "Dadra and Nagar Haveli",
+   "Daman and Diu",
+   "Dadra & Nagar Haveli and Daman & Diu"
+  ]
+ },
+ {
+  "name": "Goa",
+  "code": "GA",
+  "aliases": []
+ },
+ {
+  "name": "Gujarat",
+  "code": "GJ",
+  "aliases": []
+ },
+ {
+  "name": "Haryana",
+  "code": "HR",
+  "aliases": []
+ },
+ {
+  "name": "Himachal Pradesh",
+  "code": "HP",
+  "aliases": []
+ },
+ {
+  "name": "Jammu and Kashmir",
+  "code": "JK",
+  "aliases": [
+   "Jammu & Kashmir",
+   "J&K"
+  ]
+ },
+ {
+  "name": "Jharkhand",
+  "code": "JH",
+  "aliases": []
+ },
+ {
+  "name": "Karnataka",
+  "code": "KA",
+  "aliases": []
+ },
+ {
+  "name": "Kerala",
+  "code": "KL",
+  "aliases": []
+ },
+ {
+  "name": "Ladakh",
+  "code": "LA",
+  "aliases": []
+ },
+ {
+  "name": "Lakshadweep",
+  "code": "LD",
+  "aliases": []
+ },
+ {
+  "name": "Madhya Pradesh",
+  "code": "MP",
+  "aliases": []
+ },
+ {
+  "name": "Maharashtra",
+  "code": "MH",
+  "aliases": []
+ },
+ {
+  "name": "Manipur",
+  "code": "MN",
+  "aliases": []
+ },
+ {
+  "name": "Meghalaya",
+  "code": "ML",
+  "aliases": []
+ },
+ {
+  "name": "Mizoram",
+  "code": "MZ",
+  "aliases": []
+ },
+ {
+  "name": "Nagaland",
+  "code": "NL",
+  "aliases": []
+ },
+ {
+  "name": "Delhi",
+  "code": "DL",
+  "aliases": [
+   "NCT of Delhi",
+   "NCT Delhi",
+   "National Capital Territory of Delhi"
+  ]
+ },
+ {
+  "name": "Odisha",
+  "code": "OD",
+  "aliases": [
+   "Orissa"
+  ]
+ },
+ {
+  "name": "Puducherry",
+  "code": "PY",
+  "aliases": [
+   "Pondicherry"
+  ]
+ },
+ {
+  "name": "Punjab",
+  "code": "PB",
+  "aliases": []
+ },
+ {
+  "name": "Rajasthan",
+  "code": "RJ",
+  "aliases": []
+ },
+ {
+  "name": "Sikkim",
+  "code": "SK",
+  "aliases": []
+ },
+ {
+  "name": "Tamil Nadu",
+  "code": "TN",
+  "aliases": []
+ },
+ {
+  "name": "Telangana",
+  "code": "TS",
+  "aliases": [
+   "Telengana"
+  ]
+ },
+ {
+  "name": "Tripura",
+  "code": "TR",
+  "aliases": []
+ },
+ {
+  "name": "Uttar Pradesh",
+  "code": "UP",
+  "aliases": []
+ },
+ {
+  "name": "Uttarakhand",
+  "code": "UK",
+  "aliases": [
+   "Uttaranchal"
+  ]
+ },
+ {
+  "name": "West Bengal",
+  "code": "WB",
+  "aliases": []
+ }
+]

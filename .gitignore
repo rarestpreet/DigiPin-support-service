@@ -1,0 +1,34 @@
+# secrets and local config
+.env
+.env.*
+!.env.example
+
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# node
+node_modules/
+sdks/typescript/dist/
+
+# editors and OS
+.vscode/
+.idea/
+.DS_Store
+
+# SDK virtualenv
+sdks/python/.venv/
+
+# docs: only architecture, READMEs and DB design are tracked
+.agents/
+docs/*
+!docs/architecture.md
+!docs/db-design.md
+!docs/db_design.md
+*.pdf

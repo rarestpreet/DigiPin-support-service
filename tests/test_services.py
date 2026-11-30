@@ -1,0 +1,104 @@
+"""Address to DIGIPIN and DIGIPIN to address, using only the mock geocoder."""
+
+from __future__ import annotations
+
+import pytest
+
+from digipin_api.core.digipin import encode
+from digipin_api.core.errors import AddressNotFound, InvalidDigipin
+from digipin_api.providers.mock import MockGeocoder, MockPlace
+from digipin_api.services.address_service import resolve_address, reverse_digipin
+
+DAK_BHAWAN = (28.622788, 77.213033)  # official DIGIPIN example, code 39J49LL8T4
+
+
+@pytest.fixture
+def geocoder() -> MockGeocoder:
+    return MockGeocoder(
+        [
+            MockPlace(
+                "Sansad Marg, New Delhi, Delhi, 110001",
+                *DAK_BHAWAN,
+                "Dak Bhawan, Sansad Marg, New Delhi, 110001",
+                {"road": "Sansad Marg", "state": "Delhi"},
+            ),
+            MockPlace("Sector 62, Noida, Uttar Pradesh", 28.6273, 77.3649, "Sector 62, Noida"),
+            MockPlace("Lucknow, Uttar Pradesh", 26.8467, 80.9462, "Lucknow, Uttar Pradesh"),
+        ]
+    )
+
+
+def test_known_address_gives_the_expected_digipin(geocoder):
+    result = resolve_address("Sansad Marg, New Delhi, Delhi 110001", geocoder)
+    assert result.point.digipin == "39J49LL8T4"
+    assert result.point.formatted == "39J-49L-L8T4"
+    assert (result.point.latitude, result.point.longitude) == DAK_BHAWAN
+    assert result.geocode.match_level == "street"
+
+
+def test_digipin_is_the_encoding_of_the_geocoded_point(geocoder):
+    result = resolve_address("Flat 5, Sector 62, Noida, Uttar Pradesh", geocoder)
+    assert result.point.digipin == encode(28.6273, 77.3649)
+
+
+def test_only_place_fields_are_sent_to_the_geocoder(geocoder):
+    with pytest.raises(AddressNotFound):  # no mock place has this PIN; only the queries matter
+        resolve_address(
+            "Flat 302, 3rd Floor, Near Durga Temple, Sector 62, Noida, Uttar Pradesh 201301",
+            geocoder,
+        )
+    first_query = geocoder.queries[0]
+    assert "302" not in first_query
+    assert "Floor" not in first_query
+    assert "Durga" not in first_query
+    assert "Sector 62" in first_query and "Noida" in first_query
+
+
+def test_falls_back_to_less_detail_when_the_street_is_unknown(geocoder):
+    result = resolve_address("Flat 9, Unknown Road, Sector 62, Noida, Uttar Pradesh", geocoder)
+    assert result.geocode.match_level == "locality"
+    assert result.point.digipin == encode(28.6273, 77.3649)
+    assert len(geocoder.queries) >= 2
+
+
+def test_city_level_fallback(geocoder):
+    result = resolve_address("Mystery Lane, Nowhere Nagar, Lucknow, Uttar Pradesh", geocoder)
+    assert result.geocode.match_level == "city"
+    assert result.point.digipin == encode(26.8467, 80.9462)
+
+
+def test_unknown_address_raises_not_found(geocoder):
+    with pytest.raises(AddressNotFound):
+        resolve_address("Main Road, Atlantis, Kerala", geocoder)
+
+
+def test_address_without_any_place_information_raises_not_found(geocoder):
+    with pytest.raises(AddressNotFound):
+        resolve_address("Flat 302, 3rd Floor", geocoder)
+    assert geocoder.queries == []
+
+
+def test_reverse_gives_the_nearest_known_address(geocoder):
+    result = reverse_digipin("39J49LL8T4", geocoder)
+    assert result.point.digipin == "39J49LL8T4"
+    assert "Dak Bhawan" in result.address.display_name
+
+
+def test_reverse_accepts_the_formatted_code(geocoder):
+    assert reverse_digipin("39J-49L-L8T4", geocoder).point.digipin == "39J49LL8T4"
+
+
+def test_reverse_of_an_invalid_digipin_raises(geocoder):
+    with pytest.raises(InvalidDigipin):
+        reverse_digipin("39J49LL8T", geocoder)
+
+
+def test_reverse_with_nothing_nearby_raises_not_found(geocoder):
+    far_away = encode(13.0827, 80.2707)  # Chennai, thousands of km from every mock place
+    with pytest.raises(AddressNotFound):
+        reverse_digipin(far_away, geocoder)
+
+
+def test_address_to_digipin_and_back_returns_the_same_place(geocoder):
+    code = resolve_address("Sansad Marg, New Delhi, Delhi 110001", geocoder).point.digipin
+    assert "Dak Bhawan" in reverse_digipin(code, geocoder).address.display_name
