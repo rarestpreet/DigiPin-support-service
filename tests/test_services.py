@@ -42,11 +42,10 @@ def test_digipin_is_the_encoding_of_the_geocoded_point(geocoder):
 
 
 def test_only_place_fields_are_sent_to_the_geocoder(geocoder):
-    with pytest.raises(AddressNotFound):  # no mock place has this PIN; only the queries matter
-        resolve_address(
-            "Flat 302, 3rd Floor, Near Durga Temple, Sector 62, Noida, Uttar Pradesh 201301",
-            geocoder,
-        )
+    resolve_address(  # the mock knows nothing for this PIN, so only the queries matter
+        "Flat 302, 3rd Floor, Near Durga Temple, Sector 62, Noida, Uttar Pradesh 201301",
+        geocoder,
+    )
     first_query = geocoder.queries[0]
     assert "302" not in first_query
     assert "Floor" not in first_query
@@ -131,3 +130,38 @@ def test_unknown_street_or_locality_asks_for_clarification_and_lists_alternative
 def test_street_tier_is_not_claimed_when_the_address_has_no_street(geocoder):
     result = resolve_address("Sector 62, Noida, Uttar Pradesh", geocoder)
     assert result.geocode.match_level == "locality"
+
+
+# --- PIN code area (progressive narrowing) -----------------------------------------------------
+
+NOIDA = (28.5800, 77.3600)  # inside the area of PIN code 201301
+GOA = (15.6751, 73.8108)  # a place with a similar name, far outside it
+
+
+def test_result_outside_the_pin_area_is_rejected_and_the_pin_centre_is_used():
+    geocoder = MockGeocoder(
+        [MockPlace("Sector 62, Noida, Uttar Pradesh, 201301", *GOA, "Sector 62, Goa")]
+    )
+    result = resolve_address("Sector 62, Noida, Uttar Pradesh 201301", geocoder)
+    assert result.geocode.source == "pincode_centroid"
+    assert result.geocode.match_level == "pincode"
+    assert result.clarification.needed
+    assert result.geocode.area_prefix and result.point.digipin.startswith(
+        result.geocode.area_prefix
+    )
+
+
+def test_result_inside_the_pin_area_is_accepted():
+    geocoder = MockGeocoder(
+        [MockPlace("Sector 62, Noida, Uttar Pradesh, 201301", *NOIDA, "Sector 62, Noida")]
+    )
+    result = resolve_address("Sector 62, Noida, Uttar Pradesh 201301", geocoder)
+    assert result.geocode.source == "geocoder"
+    assert result.geocode.inside_pin_area is True
+    assert result.point.digipin == encode(*NOIDA)
+
+
+def test_without_a_pin_the_area_check_is_skipped(geocoder):
+    result = resolve_address("Sector 62, Noida, Uttar Pradesh", geocoder)
+    assert result.geocode.inside_pin_area is None
+    assert result.geocode.area_prefix is None

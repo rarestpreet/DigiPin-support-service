@@ -6,7 +6,7 @@ from typing import Annotated
 
 from fastapi import APIRouter, Depends, Request
 
-from digipin_api.core.address import FIELD_NAMES, ParsedAddress
+from digipin_api.core.address import FIELD_NAMES, ParsedAddress, normalized_address
 from digipin_api.core.mapcodes import MapLinks
 from digipin_api.providers.base import Geocoder
 from digipin_api.schemas.models import (
@@ -68,11 +68,16 @@ def _point(point: Point) -> dict:
 
 def _parsed(parsed: ParsedAddress) -> ParsedOut:
     fields = {
-        name: FieldOut(value=f.value, confidence=f.confidence)
+        name: FieldOut(value=f.value, confidence=f.confidence, source=f.source)
         for name in FIELD_NAMES
         if (f := parsed.fields[name])
     }
-    return ParsedOut(**fields, warnings=parsed.warnings)
+    return ParsedOut(
+        **fields,
+        warnings=parsed.warnings,
+        formatted=parsed.formatted,
+        normalized=normalized_address(parsed),
+    )
 
 
 public = APIRouter(prefix="/api/v1", tags=["service"])
@@ -154,6 +159,9 @@ def resolve(body: AddressRequest, geocoder: Annotated[Geocoder, Depends(get_geoc
             display_name=info.display_name,
             importance=info.importance,
             candidates=info.candidates,
+            source=info.source,
+            area_prefix=info.area_prefix,
+            inside_pin_area=info.inside_pin_area,
         ),
         "clarification": ClarificationOut(
             needed=result.clarification.needed,

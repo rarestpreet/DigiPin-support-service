@@ -2,16 +2,20 @@
 
 from __future__ import annotations
 
+import math
+import os
 from dataclasses import dataclass
 
-from digipin_api.core.address import ParsedAddress, parse_address
+from digipin_api.core import digipin
+from digipin_api.core.address import ParsedAddress, PinInfo, parse_with_lookup
+from digipin_api.core.address.reference import norm
 from digipin_api.core.errors import AddressNotFound, CoordinatesOutOfBounds
 from digipin_api.providers.base import GeocodeCandidate, Geocoder, ReverseResult
 from digipin_api.services.digipin_service import Point, decode_point, encode_point
 
 
 def parse(text: str) -> ParsedAddress:
-    return parse_address(text)
+    return parse_with_lookup(text)
 
 
 @dataclass(frozen=True)
@@ -21,6 +25,9 @@ class GeocodeInfo:
     display_name: str
     importance: float | None
     candidates: int
+    source: str = "geocoder"  # geocoder, or pincode_centroid when the map found nothing usable
+    area_prefix: str | None = None  # DIGIPIN prefix of the PIN code area, when it is known
+    inside_pin_area: bool | None = None  # True: the point was checked against the PIN area
 
 
 @dataclass(frozen=True)
@@ -73,7 +80,10 @@ def _queries(parsed: ParsedAddress) -> list[tuple[str, str, list[str]]]:
     for level, required, names in _TIERS:
         if required and not parsed.value(required):
             continue
-        parts = [v for n in names if (v := parsed.value(n))]
+        parts: list[str] = []
+        for n in names:
+            if (v := parsed.value(n)) and norm(v) not in {norm(p) for p in parts}:
+                parts.append(v)  # "Lucknow, Lucknow" is searched as "Lucknow"
         if level == "pincode":
             parts.append("India")
         query = ", ".join(parts)
@@ -121,22 +131,110 @@ def _clarification(
     return Clarification(needed, reasons, unmatched, alternatives)
 
 
+@dataclass(frozen=True)
+class PinArea:
+    """The ground a PIN code covers: a DIGIPIN prefix and a circle, from the post offices."""
+
+    prefix: str
+    latitude: float
+    longitude: float
+    radius_km: float
+    coarse: bool  # the centre is the district's, so the circle is wide
+
+    def contains(self, latitude: float, longitude: float) -> bool:
+        limit = self.radius_km * (1.2 if self.coarse else 1.5) + 3.0
+        if _distance_km(self.latitude, self.longitude, latitude, longitude) > limit:
+            return False
+        try:
+            return digipin.encode(latitude, longitude).startswith(self.prefix)
+        except CoordinatesOutOfBounds:
+            return False
+
+
+def _distance_km(lat1: float, lon1: float, lat2: float, lon2: float) -> float:
+    p1, p2 = math.radians(lat1), math.radians(lat2)
+    a = (
+        math.sin((p2 - p1) / 2) ** 2
+        + math.cos(p1) * math.cos(p2) * math.sin(math.radians(lon2 - lon1) / 2) ** 2
+    )
+    return 6371 * 2 * math.asin(math.sqrt(a))
+
+
+def pin_area(info: PinInfo | None) -> PinArea | None:
+    """DIGIPIN prefix shared by the centre and the four edges of the PIN circle."""
+    if not info or info.lat is None or info.lon is None or info.radius_km is None:
+        return None
+    dlat = info.radius_km / 111.195
+    dlon = info.radius_km / (111.195 * max(math.cos(math.radians(info.lat)), 0.2))
+    spots = [
+        (info.lat, info.lon),
+        (info.lat + dlat, info.lon),
+        (info.lat - dlat, info.lon),
+        (info.lat, info.lon + dlon),
+        (info.lat, info.lon - dlon),
+    ]
+    try:
+        codes = [digipin.encode(lat, lon) for lat, lon in spots]
+    except CoordinatesOutOfBounds:
+        return None
+    prefix = os.path.commonprefix(codes)  # the longest start that all five codes share
+    return PinArea(prefix, info.lat, info.lon, info.radius_km, info.coarse)
+
+
 def resolve_address(text: str, geocoder: Geocoder) -> Resolved:
-    """Address text to coordinates and DIGIPIN. Tries the full address, then less detail."""
-    parsed = parse_address(text)
+    """Address text to coordinates and DIGIPIN, narrowing step by step.
+
+    The PIN code gives the area first (a DIGIPIN prefix). The street, locality and city searches
+    run from most to least specific, and a result only counts if it lies inside that area, so
+    "Electronic City" in Goa is not accepted for a Bengaluru PIN code. If nothing inside the
+    area is found, the middle of the PIN code area is returned, labelled as such.
+    """
+    parsed = parse_with_lookup(text)
+    area = pin_area(parsed.pin_info if isinstance(parsed.pin_info, PinInfo) else None)
     queries = _queries(parsed)
-    if not queries:
+    if not queries and not area:
         raise AddressNotFound(
             "the address has no place information (street, locality, city, state or PIN code)"
         )
     for level, query, parts in queries:
         candidates = geocoder.geocode(query)
+        if area:
+            candidates = [c for c in candidates if area.contains(c.latitude, c.longitude)]
         if candidates:
             ranked = _ranked(candidates)
             best = ranked[0]
-            info = GeocodeInfo(query, level, best.display_name, best.importance, len(candidates))
+            info = GeocodeInfo(
+                query,
+                level,
+                best.display_name,
+                best.importance,
+                len(candidates),
+                "geocoder",
+                area.prefix if area else None,
+                True if area else None,
+            )
             point = encode_point(best.latitude, best.longitude)
             return Resolved(parsed, point, info, _clarification(parsed, level, parts, ranked))
+    if area:
+        pin = parsed.value("pincode")
+        place = ", ".join(p for p in (parsed.value("district"), parsed.value("state")) if p)
+        info = GeocodeInfo(
+            pin or "", "pincode", f"PIN {pin} area, {place}", None, 0, "pincode_centroid",
+            area.prefix, True,
+        )  # fmt: skip
+        reasons = [
+            f"The map found nothing inside the area of PIN code {pin}, "
+            "so this is the middle of that PIN code area, not the address."
+        ]
+        unmatched = [v for n in ("street", "locality") if (v := parsed.value(n))]
+        if unmatched:
+            reasons.append("The map does not know: " + ", ".join(unmatched) + ".")
+        return Resolved(
+            parsed,
+            encode_point(area.latitude, area.longitude),
+            info,
+            Clarification(True, reasons, unmatched, []),
+        )
     raise AddressNotFound("no location was found for this address")
 
 

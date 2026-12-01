@@ -52,6 +52,11 @@ class PointOut(BaseModel):
 class FieldOut(BaseModel):
     value: str
     confidence: float = Field(ge=0, le=1)
+    source: str = Field(
+        default="text",
+        description="text (read from the address), lookup (matched to an official name) "
+        "or pincode (filled in from the PIN code)",
+    )
 
 
 class ParsedOut(BaseModel):
@@ -65,6 +70,12 @@ class ParsedOut(BaseModel):
     state: FieldOut | None = None
     pincode: FieldOut | None = None
     warnings: list[str] = []
+    formatted: str | None = Field(
+        default=None, description="The street, locality and landmark part, rewritten with commas"
+    )
+    normalized: str | None = Field(
+        default=None, description="All fields in one standard order, small to large"
+    )
 
 
 class GeocodeOut(BaseModel):
@@ -73,6 +84,13 @@ class GeocodeOut(BaseModel):
     display_name: str
     importance: float | None
     candidates: int
+    source: str = Field(default="geocoder", description="geocoder or pincode_centroid")
+    area_prefix: str | None = Field(
+        default=None, description="DIGIPIN prefix of the PIN code area, if the PIN is known"
+    )
+    inside_pin_area: bool | None = Field(
+        default=None, description="True when the point was checked against the PIN code area"
+    )
 
 
 class AlternativeOut(BaseModel):
