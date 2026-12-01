@@ -12,3 +12,10 @@ Notes
 - Keep the licence notice above when redistributing.
 - Two state names were shortened to the common form: "National Capital Territory of Delhi" is stored as "Delhi", "Andaman and Nicobar" as "Andaman and Nicobar Islands". The original names are kept as aliases.
 - One district name was cleaned: "Shahdara district" is stored as "Shahdara".
+
+
+## pincodes.json.gz
+
+Built by `scripts/build_pincode_data.py` from the **All India Pincode Directory** published by the Department of Posts, Government of India, on data.gov.in (https://data.gov.in/resource/all-india-pincode-directory-till-last-month), under the Government Open Data Licence - India (GODL-India). The CSV used was read from a GitHub mirror of that file (`dropdevrahul/pincodes-india`, last updated 2024-06-30), so it may lag the current directory.
+
+Kept per PIN code: state, district, post office names, head office names, a centre point and radius. Cleaning: the `TEST OFFICE` row (PIN 999999) is dropped, coordinates outside India are dropped, a PIN centre more than 150 km from its district median is replaced by the district centre and marked coarse, and district spellings are mapped to the names in `districts.json` where they are close. The directory has no city column.
