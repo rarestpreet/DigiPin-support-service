@@ -105,6 +105,11 @@ class AddressResult(Coordinates):
     found_as: str = ""  # the map's name for the place it found
     candidates: int = 0
     clarification: Clarification = field(default_factory=Clarification)
+    source: str = "geocoder"  # geocoder, or pincode_centroid when only the PIN area centre is known
+    area_prefix: Optional[str] = None  # DIGIPIN prefix of the PIN code area, when the PIN is known
+    inside_pin_area: Optional[bool] = None  # True when the point was checked against that area
+    formatted_address: Optional[str] = None  # the street and locality part, with commas
+    normalized_address: Optional[str] = None  # all fields in one standard order
 
     @property
     def needs_clarification(self) -> bool:

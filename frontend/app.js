@@ -115,7 +115,12 @@
       row(kv, "Match", LEVEL_TEXT[g.match_level] || g.match_level,
           g.match_level === "street" ? "" : "match-warn");
       row(kv, "Found as", g.display_name);
+      if (g.area_prefix) {
+        row(kv, "PIN code area", "DIGIPIN prefix " + g.area_prefix +
+            (g.source === "pincode_centroid" ? " (middle of the area, nothing more exact was found)" : " (the point lies inside it)"));
+      }
     }
+    if (extra.parsed && extra.parsed.normalized) row(kv, "Tidied address", extra.parsed.normalized);
     if (extra.hint) row(kv, "Nearby address", extra.hint);
 
     var links = $("out-links");

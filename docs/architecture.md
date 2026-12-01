@@ -52,6 +52,40 @@ sequenceDiagram
 
 Failure path: geocoder empty gives 404 `ADDRESS_NOT_FOUND`, geocoder error gives 502, rate limit gives 503 (see [design.md](design.md) section 5).
 
+### 3a. Inside the parse step: two parts
+
+The address is split into a part that needs only lookup and a part that needs language handling.
+
+```mermaid
+flowchart TD
+    T[Address text] --> L[Part 1: locator<br/>PIN, state, district, city<br/>exact then fuzzy lookup]
+    G[(India Post PIN directory<br/>19,299 PIN codes)] --> L
+    L -->|fills missing fields from the PIN| P1[city, district, state, PIN<br/>source: lookup or pincode]
+    L -->|text left over| R[Part 2: remainder]
+    R --> F[Formatter<br/>rules now, ML model later<br/>adds commas]
+    F --> P[Field parser<br/>unit, floor, street, locality, landmark]
+    P --> M[Merge]
+    P1 --> M
+    M --> O[Parsed address<br/>+ normalized form + warnings]
+```
+
+### 3b. Inside resolve: narrowing with the PIN area
+
+```mermaid
+flowchart TD
+    A[Parsed address] --> B{PIN in directory?}
+    B -->|yes| C[PIN area:<br/>centre and radius from post offices<br/>shared DIGIPIN prefix, e.g. 4P3K]
+    B -->|no| D[No area check]
+    C --> E[Search street, then locality,<br/>then city, then PIN]
+    D --> E
+    E --> F{Result inside<br/>the PIN area?}
+    F -->|yes| G[Accept, DIGIPIN of the point]
+    F -->|no, try less detail| E
+    F -->|nothing left| H[Middle of the PIN area<br/>match_level pincode, source pincode_centroid]
+```
+
+A result outside the PIN area is rejected, so a place with a similar name in another state cannot win. Without a PIN the check is skipped.
+
 ## 4. Flow: reverse (DIGIPIN to address)
 
 ```mermaid
@@ -71,6 +105,8 @@ sequenceDiagram
 The address is a hint: OpenStreetMap in India is often locality-level, not house-level.
 
 ## 5. Data and storage
+
+Bundled read-only data: states, districts and the PIN directory (`core/data/pincodes.json.gz`, built by `scripts/build_pincode_data.py`). The directory comes from India Post via data.gov.in under the Government Open Data Licence, India.
 
 No tables, so no ER diagram. Read-only reference files (Indian states, districts, abbreviations) are loaded at start. Geocoder results sit in an in-memory cache, lost on restart. If persistence is added later, add the ER diagram here in the same change.
 

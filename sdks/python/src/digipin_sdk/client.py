@@ -131,6 +131,11 @@ class DigipinClient:
             found_as=geocode["display_name"],
             candidates=geocode["candidates"],
             clarification=_clarification(data["clarification"]),
+            source=geocode.get("source", "geocoder"),
+            area_prefix=geocode.get("area_prefix"),
+            inside_pin_area=geocode.get("inside_pin_area"),
+            formatted_address=data["parsed"].get("formatted"),
+            normalized_address=data["parsed"].get("normalized"),
         )
 
     def digipin_to_coordinates(self, digipin: str) -> Coordinates:

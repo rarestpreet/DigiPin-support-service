@@ -110,6 +110,16 @@ export interface AddressResult extends Coordinates {
   /** true when a person should confirm the location, see `clarification.reasons` */
   needsClarification: boolean;
   clarification: Clarification;
+  /** "geocoder", or "pincode_centroid" when only the PIN code area centre is known */
+  source: string;
+  /** DIGIPIN prefix of the PIN code area, when the PIN is known */
+  areaPrefix: string | null;
+  /** true when the point was checked against that area */
+  insidePinArea: boolean | null;
+  /** the street and locality part, rewritten with commas */
+  formattedAddress: string | null;
+  /** all fields in one standard order */
+  normalizedAddress: string | null;
 }
 
 export interface ReverseResult extends Coordinates {
@@ -251,6 +261,11 @@ export class DigipinClient {
       query: d.geocode.query,
       foundAs: d.geocode.display_name,
       candidates: d.geocode.candidates,
+      source: d.geocode.source ?? "geocoder",
+      areaPrefix: d.geocode.area_prefix ?? null,
+      insidePinArea: d.geocode.inside_pin_area ?? null,
+      formattedAddress: d.parsed.formatted ?? null,
+      normalizedAddress: d.parsed.normalized ?? null,
       needsClarification: Boolean(d.clarification.needed),
       clarification: {
         needed: Boolean(d.clarification.needed),
