@@ -3,6 +3,8 @@
   var API = (window.DIGIPIN_API_BASE || "") + "/api/v1";
   var $ = function (id) { return document.getElementById(id); };
   var map = null, layer = null;
+  var ACCURACY_WARN_M = 50;  // a DIGIPIN cell is about 4 m, so anything rougher may be the wrong cell
+  var hereSeq = 0;           // so that a slow answer never replaces a newer one
 
   var FIELD_LABELS = {
     unit: "Unit", floor: "Floor", street: "Street", locality: "Locality", landmark: "Landmark",
@@ -77,7 +79,7 @@
     return a;
   }
 
-  function drawMap(point) {
+  function drawMap(point, here) {
     if (typeof L === "undefined") return;
     if (!map) {
       map = L.map("map");
@@ -90,8 +92,23 @@
     var b = point.bounds;
     var box = L.latLngBounds([b.min_latitude, b.min_longitude], [b.max_latitude, b.max_longitude]);
     L.rectangle(box, { color: "#0b5cad", weight: 2, fillOpacity: 0.25 }).addTo(layer);
-    L.circleMarker([point.latitude, point.longitude], { radius: 5, color: "#b3261e" }).addTo(layer);
-    map.setView([point.latitude, point.longitude], 18);
+    var spot = [point.latitude, point.longitude];
+    var circle = null;
+    if (here) {
+      if (here.accuracy) {
+        circle = L.circle(spot, { radius: here.accuracy, color: "#1a7f37", weight: 1, fillOpacity: 0.08 }).addTo(layer);
+      }
+      var pin = L.marker(spot, { draggable: true, title: "Drag to your exact spot" }).addTo(layer);
+      pin.on("dragend", function () {
+        var p = pin.getLatLng();
+        showHere(p.lat, p.lng, null, true);
+      });
+    } else {
+      L.circleMarker(spot, { radius: 5, color: "#b3261e" }).addTo(layer);
+    }
+    if (here && here.keepView) { /* leave the zoom alone while the user drags */ }
+    else if (circle) map.fitBounds(circle.getBounds(), { maxZoom: 18 });
+    else map.setView(spot, 18);
     setTimeout(function () { map.invalidateSize(); }, 50);
   }
 
@@ -119,6 +136,13 @@
         row(kv, "PIN code area", "DIGIPIN prefix " + g.area_prefix +
             (g.source === "pincode_centroid" ? " (middle of the area, nothing more exact was found)" : " (the point lies inside it)"));
       }
+    }
+    if (extra.here) {
+      var acc = extra.here.accuracy;
+      if (acc == null) row(kv, "Pin", "placed by you");
+      else row(kv, "Device accuracy", "about " + Math.round(acc) + " m" +
+               (acc > ACCURACY_WARN_M ? " (rough, drag the pin to your exact spot)" : ""),
+               acc > ACCURACY_WARN_M ? "match-warn" : "");
     }
     if (extra.parsed && extra.parsed.normalized) row(kv, "Tidied address", extra.parsed.normalized);
     if (extra.hint) row(kv, "Nearby address", extra.hint);
@@ -149,7 +173,29 @@
     renderClarification(extra.clarification);
     $("out-parsed").hidden = !any;
     $("parsed-title").hidden = !any;
-    drawMap(point);
+    $("map-hint").hidden = !extra.here;
+    drawMap(point, extra.here);
+  }
+
+  function showHere(lat, lng, accuracy, keepView) {
+    var seq = ++hereSeq;
+    setStatus("Working...");
+    return api("/digipin/encode", { latitude: lat, longitude: lng })
+      .then(function (point) {
+        if (seq !== hereSeq) return;
+        setStatus(accuracy != null && accuracy > ACCURACY_WARN_M
+          ? "Your device reports about " + Math.round(accuracy) + " m of uncertainty. The DIGIPIN may be a few cells off: drag the pin to your exact spot."
+          : "");
+        render(point, { here: { accuracy: accuracy, keepView: !!keepView } });
+      })
+      .catch(function (e) { if (seq === hereSeq) setStatus(describeError(e), true); });
+  }
+
+  function geoMessage(err) {
+    if (err.code === 1) return "Location permission was denied. Allow it in the browser's site settings, or type the address instead.";
+    if (err.code === 2) return "The device could not work out its location. Try again with GPS or Wi-Fi on.";
+    if (err.code === 3) return "Finding the location took too long. Try again, ideally outdoors.";
+    return "Could not get the location.";
   }
 
   function renderClarification(c) {
@@ -209,6 +255,23 @@
       .then(function () { busy(form, false); if ($("status").textContent === "Working...") setStatus(""); });
   });
 
+  $("form-here").addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    var form = ev.target;
+    if (!navigator.geolocation || window.isSecureContext === false) {
+      setStatus("This browser cannot share its location here. It needs HTTPS or localhost.", true);
+      return;
+    }
+    busy(form, true);
+    navigator.geolocation.getCurrentPosition(function (pos) {
+      showHere(pos.coords.latitude, pos.coords.longitude, pos.coords.accuracy)
+        .then(function () { busy(form, false); if ($("status").textContent === "Working...") setStatus(""); });
+    }, function (err) {
+      busy(form, false);
+      setStatus(geoMessage(err), true);
+    }, { enableHighAccuracy: true, timeout: 15000, maximumAge: 0 });
+  });
+
   document.querySelectorAll(".tabs button").forEach(function (tab) {
     tab.addEventListener("click", function () {
       document.querySelectorAll(".tabs button").forEach(function (t) {
@@ -216,6 +279,7 @@
       });
       $("form-address").hidden = tab.dataset.tab !== "address";
       $("form-code").hidden = tab.dataset.tab !== "code";
+      $("form-here").hidden = tab.dataset.tab !== "here";
       setStatus("");
     });
   });

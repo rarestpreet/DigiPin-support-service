@@ -57,6 +57,7 @@
           <div class="tabs" role="tablist">
             <button role="tab" aria-selected="true" data-tab="address">Address to DIGIPIN</button>
             <button role="tab" aria-selected="false" data-tab="code">DIGIPIN to location</button>
+            <button role="tab" aria-selected="false" data-tab="here">My location</button>
           </div>
 
           <form id="form-address" class="tabpanel">
@@ -70,6 +71,11 @@
             <input id="digipin" type="text" maxlength="20" value="39J49LL8T4" autocomplete="off" spellcheck="false" required>
             <p class="hint">10 characters from 2-9 and C F J K L M P T. Hyphens are fine.</p>
             <button class="button" type="submit">Find location</button>
+          </form>
+
+          <form id="form-here" class="tabpanel" hidden>
+            <p class="hint">Get the DIGIPIN of the place you are standing in. Your browser will ask for permission first. This works on HTTPS and on localhost only.</p>
+            <button class="button" type="submit">Use my location</button>
           </form>
 
           <div id="key-row" class="keyrow" hidden>
@@ -91,6 +97,7 @@
             <ul id="clarify-list" class="alts"></ul>
           </div>
           <div id="map" class="map" aria-label="Map"></div>
+          <p id="map-hint" class="hint" hidden>Drag the pin to your exact spot. The DIGIPIN updates when you let go.</p>
           <h3 id="parsed-title" hidden>What we understood</h3>
           <table class="parsed" id="out-parsed" hidden>
             <thead><tr><th>Field</th><th>Value</th><th>Confidence</th></tr></thead>
