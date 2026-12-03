@@ -16,7 +16,7 @@ import math
 from dataclasses import dataclass
 from fractions import Fraction
 
-from digipin_api.core.errors import CoordinatesOutOfBounds, InvalidDigipin
+from lockin_api.core.errors import CoordinatesOutOfBounds, InvalidDigipin
 
 GRID: tuple[tuple[str, ...], ...] = (
     ("F", "C", "9", "8"),

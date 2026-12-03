@@ -1,7 +1,7 @@
 {
-  "name": "digipin-sdk",
+  "name": "lockin-sdk",
   "version": "0.1.0",
-  "description": "JavaScript and TypeScript client for the DIGIPIN Address Service: address to DIGIPIN, DIGIPIN to coordinates and map links",
+  "description": "JavaScript and TypeScript client for the sher-lockin: address to DIGIPIN, DIGIPIN to coordinates and map links",
   "type": "module",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",

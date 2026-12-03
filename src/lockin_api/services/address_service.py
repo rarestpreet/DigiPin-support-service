@@ -6,12 +6,12 @@ import math
 import os
 from dataclasses import dataclass
 
-from digipin_api.core import digipin
-from digipin_api.core.address import ParsedAddress, PinInfo, parse_with_lookup
-from digipin_api.core.address.reference import norm
-from digipin_api.core.errors import AddressNotFound, CoordinatesOutOfBounds
-from digipin_api.providers.base import GeocodeCandidate, Geocoder, ReverseResult
-from digipin_api.services.digipin_service import Point, decode_point, encode_point
+from lockin_api.core import digipin
+from lockin_api.core.address import ParsedAddress, PinInfo, parse_with_lookup
+from lockin_api.core.address.reference import norm
+from lockin_api.core.errors import AddressNotFound, CoordinatesOutOfBounds
+from lockin_api.providers.base import GeocodeCandidate, Geocoder, ReverseResult
+from lockin_api.services.digipin_service import Point, decode_point, encode_point
 
 
 def parse(text: str) -> ParsedAddress:

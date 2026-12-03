@@ -1,4 +1,4 @@
-/** Client for the DIGIPIN Address Service. Works in Node 18+ and in browsers (uses fetch). */
+/** Client for the sher-lockin. Works in Node 18+ and in browsers (uses fetch). */
 
 export interface MapLinks {
   /** "lat,lng", pastes into most map search boxes */
@@ -129,7 +129,7 @@ export interface ReverseResult extends Coordinates {
 }
 
 /** The service answered with an error. `code` is stable, for example INVALID_DIGIPIN. */
-export class DigipinError extends Error {
+export class LockinError extends Error {
   constructor(
     readonly code: string,
     message: string,
@@ -140,7 +140,7 @@ export class DigipinError extends Error {
     readonly retryAfter?: number,
   ) {
     super(`${code}: ${message}`);
-    this.name = "DigipinError";
+    this.name = "LockinError";
   }
 }
 
@@ -195,7 +195,7 @@ function parsed(d: Json): ParsedAddress {
   return { fields, warnings: d.warnings ?? [] };
 }
 
-export class DigipinClient {
+export class LockinClient {
   private readonly base: string;
   private readonly apiKey?: string;
   private readonly timeoutMs: number;
@@ -222,7 +222,7 @@ export class DigipinClient {
         signal: controller.signal,
       });
     } catch (err) {
-      throw new DigipinError("CONNECTION_ERROR", `could not reach the service: ${String(err)}`, 0);
+      throw new LockinError("CONNECTION_ERROR", `could not reach the service: ${String(err)}`, 0);
     } finally {
       clearTimeout(timer);
     }
@@ -234,7 +234,7 @@ export class DigipinClient {
     }
     if (!response.ok) {
       const retry = response.headers.get("Retry-After");
-      throw new DigipinError(
+      throw new LockinError(
         data.code ?? "HTTP_ERROR",
         data.message ?? `the service answered with status ${response.status}`,
         response.status,

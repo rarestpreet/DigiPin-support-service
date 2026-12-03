@@ -3,9 +3,9 @@ from __future__ import annotations
 import math
 from dataclasses import dataclass
 
-from digipin_api.core import digipin
-from digipin_api.core.errors import InvalidDigipin
-from digipin_api.core.mapcodes import MapLinks, map_links
+from lockin_api.core import digipin
+from lockin_api.core.errors import InvalidDigipin
+from lockin_api.core.mapcodes import MapLinks, map_links
 
 
 @dataclass(frozen=True)

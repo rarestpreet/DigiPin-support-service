@@ -8,7 +8,7 @@ from pathlib import Path
 
 import pytest
 
-from digipin_api.core.address import RuleFormatter, locate, normalized_address, parse_with_lookup
+from lockin_api.core.address import RuleFormatter, locate, normalized_address, parse_with_lookup
 
 LOCATIONS = Path(__file__).resolve().parents[1] / "data" / "synthetic" / "locations.csv"
 

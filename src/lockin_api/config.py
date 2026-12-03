@@ -11,11 +11,16 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file=".env", extra="ignore")
 
+    geocoder_provider: str = "nominatim"  # nominatim or google
+    google_maps_api_key: str = ""
+
     nominatim_base_url: str = "https://nominatim.openstreetmap.org"
-    nominatim_user_agent: str = "digipin-address-service/0.1"
+    nominatim_user_agent: str = "sher-lockin/0.1"
     nominatim_timeout_seconds: float = 10.0
     geocoder_cache_size: int = 2048
     geocoder_cache_ttl_seconds: float = 86400.0
+
+    database_url: str = ""  # Postgres URL for saved places. Empty turns the feature off.
 
     api_keys: str = ""  # name:sha256_of_key[:requests_per_minute], comma separated
     default_rate_limit_per_minute: int = Field(default=60, ge=1)

@@ -28,7 +28,7 @@ class Reference:
 
 @lru_cache(maxsize=1)
 def load_reference() -> Reference:
-    base = resources.files("digipin_api.core") / "data"
+    base = resources.files("lockin_api.core") / "data"
     states_raw = json.loads((base / "states.json").read_text(encoding="utf-8"))
     districts_raw = json.loads((base / "districts.json").read_text(encoding="utf-8"))
 

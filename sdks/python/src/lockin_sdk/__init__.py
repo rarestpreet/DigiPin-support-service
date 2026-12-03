@@ -1,8 +1,8 @@
-"""Python client for the DIGIPIN Address Service."""
+"""Python client for the sher-lockin."""
 
-from digipin_sdk.client import DigipinClient
-from digipin_sdk.errors import DigipinConnectionError, DigipinError
-from digipin_sdk.models import (
+from lockin_sdk.client import LockinClient
+from lockin_sdk.errors import LockinConnectionError, LockinError
+from lockin_sdk.models import (
     AddressResult,
     Alternative,
     Area,
@@ -24,9 +24,9 @@ __all__ = [
     "Clarification",
     "Comparison",
     "Coordinates",
-    "DigipinClient",
-    "DigipinConnectionError",
-    "DigipinError",
+    "LockinClient",
+    "LockinConnectionError",
+    "LockinError",
     "MapLinks",
     "ParsedAddress",
     "ParsedField",

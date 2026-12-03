@@ -18,7 +18,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from digipin_api.core.address import parse_address, parse_with_lookup
+from lockin_api.core.address import parse_address, parse_with_lookup
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data" / "synthetic" / "locations.csv"

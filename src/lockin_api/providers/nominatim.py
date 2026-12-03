@@ -9,10 +9,10 @@ from __future__ import annotations
 
 import httpx
 
-from digipin_api.core.address.reference import norm
-from digipin_api.core.errors import GeocoderRateLimited, GeocoderUnavailable
-from digipin_api.providers.base import GeocodeCandidate, ReverseResult
-from digipin_api.providers.cache import MinIntervalLimiter, TTLCache
+from lockin_api.core.address.reference import norm
+from lockin_api.core.errors import GeocoderRateLimited, GeocoderUnavailable
+from lockin_api.providers.base import GeocodeCandidate, ReverseResult
+from lockin_api.providers.cache import MinIntervalLimiter, TTLCache
 
 
 class NominatimGeocoder:

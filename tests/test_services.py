@@ -4,10 +4,10 @@ from __future__ import annotations
 
 import pytest
 
-from digipin_api.core.digipin import encode
-from digipin_api.core.errors import AddressNotFound, InvalidDigipin
-from digipin_api.providers.mock import MockGeocoder, MockPlace
-from digipin_api.services.address_service import resolve_address, reverse_digipin
+from lockin_api.core.digipin import encode
+from lockin_api.core.errors import AddressNotFound, InvalidDigipin
+from lockin_api.providers.mock import MockGeocoder, MockPlace
+from lockin_api.services.address_service import resolve_address, reverse_digipin
 
 DAK_BHAWAN = (28.622788, 77.213033)  # official DIGIPIN example, code 39J49LL8T4
 

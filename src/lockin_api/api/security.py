@@ -15,7 +15,7 @@ from dataclasses import dataclass
 
 from fastapi import Request
 
-from digipin_api.core.errors import DomainError
+from lockin_api.core.errors import DomainError
 
 
 class MissingApiKey(DomainError):

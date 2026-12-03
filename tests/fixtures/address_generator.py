@@ -11,7 +11,7 @@ import random
 import re
 from dataclasses import dataclass, field
 
-from digipin_api.core.address.reference import load_reference, norm
+from lockin_api.core.address.reference import load_reference, norm
 
 FIELDS = ("unit", "floor", "street", "locality", "landmark", "city", "district", "state", "pincode")
 
@@ -242,7 +242,7 @@ def load_alias_pairs(ref):
     from importlib import resources
 
     raw = json.loads(
-        (resources.files("digipin_api.core") / "data" / "states.json").read_text("utf-8")
+        (resources.files("lockin_api.core") / "data" / "states.json").read_text("utf-8")
     )
     return [(s["name"], s["aliases"]) for s in raw]
 

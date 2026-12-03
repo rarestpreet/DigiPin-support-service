@@ -1,15 +1,15 @@
-# digipin-sdk (Python)
+# lockin-sdk (Python)
 
-Client for the DIGIPIN Address Service. Python 3.9 or newer.
+Client for the sher-lockin. Python 3.9 or newer.
 
 ```bash
 pip install ./sdks/python        # from this repository
 ```
 
 ```python
-from digipin_sdk import DigipinClient
+from lockin_sdk import LockinClient
 
-client = DigipinClient("https://your-host", api_key="...")  # api_key only if the server needs one
+client = LockinClient("https://your-host", api_key="...")  # api_key only if the server needs one
 
 # Address to DIGIPIN
 r = client.address_to_digipin("Flat 302, Sector 62, Noida, Uttar Pradesh 201301")
@@ -29,6 +29,6 @@ c.map.openstreetmap_url
 
 Other calls: `encode(lat, lng)`, `parse(address)`, `digipin_to_address(digipin)` (nearest address, a hint only).
 
-Errors raise `DigipinError` with `code` (for example `INVALID_DIGIPIN`, `ADDRESS_NOT_FOUND`, `RATE_LIMITED`), `message`, `status`, `trace_id` and, for rate limits, `retry_after`. A network failure raises `DigipinConnectionError`.
+Errors raise `LockinError` with `code` (for example `INVALID_DIGIPIN`, `ADDRESS_NOT_FOUND`, `RATE_LIMITED`), `message`, `status`, `trace_id` and, for rate limits, `retry_after`. A network failure raises `LockinConnectionError`.
 
-Use `with DigipinClient(...) as client:` to close the connection automatically.
+Use `with LockinClient(...) as client:` to close the connection automatically.

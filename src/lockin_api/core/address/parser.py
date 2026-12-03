@@ -14,8 +14,8 @@ from __future__ import annotations
 import re
 from dataclasses import dataclass
 
-from digipin_api.core.address.models import FIELD_NAMES, FieldValue, ParsedAddress
-from digipin_api.core.address.reference import Reference, load_reference, norm
+from lockin_api.core.address.models import FIELD_NAMES, FieldValue, ParsedAddress
+from lockin_api.core.address.reference import Reference, load_reference, norm
 
 ABBREVIATIONS = {
     "rd": "road",

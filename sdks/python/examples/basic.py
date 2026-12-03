@@ -1,15 +1,15 @@
 """Run against a local server:  uv run python examples/basic.py
 
-Set DIGIPIN_URL and DIGIPIN_API_KEY if your server is elsewhere or needs a key.
+Set LOCKIN_URL and LOCKIN_API_KEY if your server is elsewhere or needs a key.
 """
 
 import os
 
-from digipin_sdk import DigipinClient, DigipinError
+from lockin_sdk import LockinClient, LockinError
 
-with DigipinClient(
-    os.environ.get("DIGIPIN_URL", "http://localhost:8000"),
-    api_key=os.environ.get("DIGIPIN_API_KEY"),
+with LockinClient(
+    os.environ.get("LOCKIN_URL", "http://localhost:8000"),
+    api_key=os.environ.get("LOCKIN_API_KEY"),
 ) as client:
     # DIGIPIN to coordinates, with strings that open in a map
     place = client.digipin_to_coordinates("39J49LL8T4")
@@ -23,5 +23,5 @@ with DigipinClient(
         print("digipin      ", found.formatted, "| matched at", found.match_level)
         if found.is_approximate:
             print("note: only the", found.match_level, "was found, the point is approximate")
-    except DigipinError as err:
+    except LockinError as err:
         print("error", err.code, err.message, "trace", err.trace_id)

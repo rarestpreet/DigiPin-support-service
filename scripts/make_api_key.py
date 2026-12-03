@@ -9,7 +9,7 @@ from __future__ import annotations
 import secrets
 import sys
 
-from digipin_api.api.security import hash_key
+from lockin_api.api.security import hash_key
 
 
 def main() -> None:

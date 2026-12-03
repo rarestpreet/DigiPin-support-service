@@ -8,11 +8,11 @@
 
 from __future__ import annotations
 
-from digipin_api.core.address.formatter import Formatter, RuleFormatter
-from digipin_api.core.address.gazetteer import Gazetteer, load_gazetteer
-from digipin_api.core.address.locator import locate
-from digipin_api.core.address.models import FieldValue, ParsedAddress
-from digipin_api.core.address.parser import parse_address
+from lockin_api.core.address.formatter import Formatter, RuleFormatter
+from lockin_api.core.address.gazetteer import Gazetteer, load_gazetteer
+from lockin_api.core.address.locator import locate
+from lockin_api.core.address.models import FieldValue, ParsedAddress
+from lockin_api.core.address.parser import parse_address
 
 PART1 = ("city", "district", "state", "pincode")
 

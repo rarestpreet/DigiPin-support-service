@@ -7,8 +7,8 @@ from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse
 from starlette.exceptions import HTTPException as StarletteHTTPException
 
-from digipin_api.api.security import RateLimited
-from digipin_api.core.errors import DomainError
+from lockin_api.api.security import RateLimited
+from lockin_api.core.errors import DomainError
 
 STATUS_BY_CODE = {
     "VALIDATION_ERROR": 422,
@@ -17,6 +17,10 @@ STATUS_BY_CODE = {
     "ADDRESS_NOT_FOUND": 404,
     "GEOCODER_UNAVAILABLE": 502,
     "GEOCODER_RATE_LIMITED": 503,
+    "PLACES_DISABLED": 503,
+    "PLACE_NOT_FOUND": 404,
+    "PLACE_LIMIT_REACHED": 409,
+    "SHARE_NOT_FOUND": 404,
     "MISSING_API_KEY": 401,
     "INVALID_API_KEY": 401,
     "RATE_LIMITED": 429,

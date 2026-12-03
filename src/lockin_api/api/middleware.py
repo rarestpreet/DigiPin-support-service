@@ -9,7 +9,7 @@ import uuid
 from fastapi import FastAPI, Request
 from fastapi.responses import JSONResponse
 
-logger = logging.getLogger("digipin_api.request")
+logger = logging.getLogger("lockin_api.request")
 
 
 def register_middleware(app: FastAPI) -> None:

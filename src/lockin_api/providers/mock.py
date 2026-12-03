@@ -6,8 +6,8 @@ import math
 from collections.abc import Iterable
 from dataclasses import dataclass, field
 
-from digipin_api.core.address.reference import norm
-from digipin_api.providers.base import GeocodeCandidate, ReverseResult
+from lockin_api.core.address.reference import norm
+from lockin_api.providers.base import GeocodeCandidate, ReverseResult
 
 
 @dataclass(frozen=True)

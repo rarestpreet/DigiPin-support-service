@@ -11,14 +11,14 @@ from fractions import Fraction
 
 import pytest
 
-from digipin_api.core.digipin import (
+from lockin_api.core.digipin import (
     ALPHABET,
     decode,
     encode,
     format_digipin,
     normalize_digipin,
 )
-from digipin_api.core.errors import CoordinatesOutOfBounds, InvalidDigipin
+from lockin_api.core.errors import CoordinatesOutOfBounds, InvalidDigipin
 from tests.fixtures import official_port
 
 SEED = 20261130
@@ -193,13 +193,13 @@ def test_alphabet_is_the_sixteen_official_symbols():
 
 
 def test_full_length_prefix_is_the_same_cell_as_decode():
-    from digipin_api.core.digipin import decode, prefix_cell
+    from lockin_api.core.digipin import decode, prefix_cell
 
     assert prefix_cell("39J49LL8T4") == decode("39J49LL8T4")
 
 
 def test_every_longer_prefix_sits_inside_the_shorter_one():
-    from digipin_api.core.digipin import prefix_cell
+    from lockin_api.core.digipin import prefix_cell
 
     code = "39J49LL8T4"
     for n in range(1, 10):
@@ -209,7 +209,7 @@ def test_every_longer_prefix_sits_inside_the_shorter_one():
 
 
 def test_prefix_square_shrinks_by_four_each_level():
-    from digipin_api.core.digipin import prefix_cell
+    from lockin_api.core.digipin import prefix_cell
 
     first = prefix_cell("3")
     assert first.max_lat - first.min_lat == pytest.approx(9.0)  # 36 degrees / 4
@@ -218,7 +218,7 @@ def test_prefix_square_shrinks_by_four_each_level():
 
 
 def test_encoded_point_lies_in_every_prefix_square():
-    from digipin_api.core.digipin import encode, prefix_cell
+    from lockin_api.core.digipin import encode, prefix_cell
 
     lat, lon = 28.622788, 77.213033
     code = encode(lat, lon)
@@ -229,7 +229,7 @@ def test_encoded_point_lies_in_every_prefix_square():
 
 
 def test_common_prefix_of_nearby_and_distant_codes():
-    from digipin_api.core.digipin import common_prefix
+    from lockin_api.core.digipin import common_prefix
 
     assert common_prefix("39J49LL8T4", "39J49LL8T4") == "39J49LL8T4"
     assert common_prefix("39J49LL8T4", "39J438TJC7") == "39J4"
@@ -238,8 +238,8 @@ def test_common_prefix_of_nearby_and_distant_codes():
 
 @pytest.mark.parametrize("bad", ["", "39J49LL8T4X", "39G", "3"[:0]])
 def test_prefix_rejects_empty_long_or_bad_characters(bad):
-    from digipin_api.core.digipin import prefix_cell
-    from digipin_api.core.errors import InvalidDigipin
+    from lockin_api.core.digipin import prefix_cell
+    from lockin_api.core.errors import InvalidDigipin
 
     with pytest.raises(InvalidDigipin):
         prefix_cell(bad)

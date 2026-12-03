@@ -6,10 +6,10 @@ from typing import Annotated
 
 from fastapi import APIRouter, Depends, Request
 
-from digipin_api.core.address import FIELD_NAMES, ParsedAddress, normalized_address
-from digipin_api.core.mapcodes import MapLinks
-from digipin_api.providers.base import Geocoder
-from digipin_api.schemas.models import (
+from lockin_api.core.address import FIELD_NAMES, ParsedAddress, normalized_address
+from lockin_api.core.mapcodes import MapLinks
+from lockin_api.providers.base import Geocoder
+from lockin_api.schemas.models import (
     AddressHint,
     AddressRequest,
     AlternativeOut,
@@ -31,8 +31,8 @@ from digipin_api.schemas.models import (
     ResolveOut,
     ReverseOut,
 )
-from digipin_api.services import address_service, digipin_service
-from digipin_api.services.digipin_service import Point
+from lockin_api.services import address_service, digipin_service
+from lockin_api.services.digipin_service import Point
 
 ERRORS = {422: {"model": ErrorOut}, 401: {"model": ErrorOut}, 429: {"model": ErrorOut}}
 

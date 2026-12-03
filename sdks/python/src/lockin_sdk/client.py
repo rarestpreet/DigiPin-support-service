@@ -4,8 +4,8 @@ from typing import Any, Dict, Optional
 
 import httpx
 
-from digipin_sdk.errors import DigipinConnectionError, DigipinError
-from digipin_sdk.models import (
+from lockin_sdk.errors import LockinConnectionError, LockinError
+from lockin_sdk.models import (
     AddressResult,
     Alternative,
     Area,
@@ -59,10 +59,10 @@ def _parsed(data: Dict[str, Any]) -> ParsedAddress:
     return ParsedAddress(fields=fields, warnings=list(data.get("warnings", [])))
 
 
-class DigipinClient:
-    """Client for the DIGIPIN Address Service.
+class LockinClient:
+    """Client for the sher-lockin.
 
-    >>> client = DigipinClient("http://localhost:8000", api_key="...")
+    >>> client = LockinClient("http://localhost:8000", api_key="...")
     >>> client.digipin_to_coordinates("39J49LL8T4").map.google_maps_url
     """
 
@@ -73,7 +73,7 @@ class DigipinClient:
         timeout: float = 15.0,
         client: Optional[httpx.Client] = None,
     ) -> None:
-        headers = {"User-Agent": "digipin-sdk-python/0.1.0"}
+        headers = {"User-Agent": "lockin-sdk-python/0.1.0"}
         if api_key:
             headers["X-API-Key"] = api_key
         self._owns_client = client is None
@@ -85,7 +85,7 @@ class DigipinClient:
         if self._owns_client:
             self._http.close()
 
-    def __enter__(self) -> "DigipinClient":
+    def __enter__(self) -> "LockinClient":
         return self
 
     def __exit__(self, *exc: object) -> None:
@@ -95,14 +95,14 @@ class DigipinClient:
         try:
             response = self._http.post(path, json=body)
         except httpx.HTTPError as exc:
-            raise DigipinConnectionError(f"could not reach the service: {exc}") from exc
+            raise LockinConnectionError(f"could not reach the service: {exc}") from exc
         try:
             data = response.json()
         except ValueError:
             data = {}
         if response.status_code >= 400:
             retry = response.headers.get("Retry-After")
-            raise DigipinError(
+            raise LockinError(
                 code=data.get("code", "HTTP_ERROR"),
                 message=data.get(
                     "message", f"the service answered with status {response.status_code}"

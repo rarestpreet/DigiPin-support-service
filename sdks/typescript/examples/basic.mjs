@@ -1,9 +1,9 @@
 // Run against a local server after `npm run build`:  node examples/basic.mjs
-// Set DIGIPIN_URL and DIGIPIN_API_KEY if your server is elsewhere or needs a key.
-import { DigipinClient, DigipinError } from "../dist/index.js";
+// Set LOCKIN_URL and LOCKIN_API_KEY if your server is elsewhere or needs a key.
+import { LockinClient, LockinError } from "../dist/index.js";
 
-const client = new DigipinClient(process.env.DIGIPIN_URL ?? "http://localhost:8000", {
-  apiKey: process.env.DIGIPIN_API_KEY,
+const client = new LockinClient(process.env.LOCKIN_URL ?? "http://localhost:8000", {
+  apiKey: process.env.LOCKIN_API_KEY,
 });
 
 // DIGIPIN to coordinates, with strings that open in a map
@@ -18,6 +18,6 @@ try {
   console.log("digipin      ", found.formatted, "| matched at", found.matchLevel);
   if (found.isApproximate) console.log("note: only the", found.matchLevel, "was found, the point is approximate");
 } catch (err) {
-  if (err instanceof DigipinError) console.log("error", err.code, err.message, "trace", err.traceId);
+  if (err instanceof LockinError) console.log("error", err.code, err.message, "trace", err.traceId);
   else throw err;
 }

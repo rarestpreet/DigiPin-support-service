@@ -12,9 +12,9 @@ import difflib
 import re
 from dataclasses import dataclass, field
 
-from digipin_api.core.address.gazetteer import Gazetteer, PinInfo, load_gazetteer
-from digipin_api.core.address.models import FieldValue
-from digipin_api.core.address.reference import norm
+from lockin_api.core.address.gazetteer import Gazetteer, PinInfo, load_gazetteer
+from lockin_api.core.address.models import FieldValue
+from lockin_api.core.address.reference import norm
 
 _PIN = re.compile(r"(?<!\d)([1-9]\d{2})[\s-]?(\d{3})(?!\d)")
 _TOKEN = re.compile(r"[^\s,;|]+")
@@ -173,7 +173,14 @@ def locate(text: str, gaz: Gazetteer | None = None) -> Located:
         taken.update(range(i, j + 1))
         out.district = FieldValue(gaz.districts[key][0], conf, "lookup")
 
-    city_spans = _find(toks, gaz.cities, gaz.city_keys, taken, 0.88)
+    def city_ok(key: str) -> bool:
+        # a name from the official list counts only in a state that has a city of that name
+        allowed = gaz.city_states.get(key)
+        return allowed is None or states_ok is None or bool(allowed & states_ok)
+
+    city_spans = [
+        m for m in _find(toks, gaz.cities, gaz.city_keys, taken, 0.88) if city_ok(m[2])
+    ]
     chosen_city = _last(city_spans)
     if chosen_city:
         i, j, key, conf = chosen_city
@@ -209,7 +216,7 @@ def locate(text: str, gaz: Gazetteer | None = None) -> Located:
 
 
 def load_codes(gaz: Gazetteer) -> dict[str, str]:
-    from digipin_api.core.address.reference import load_reference
+    from lockin_api.core.address.reference import load_reference
 
     return load_reference().state_codes
 

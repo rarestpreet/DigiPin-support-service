@@ -2,7 +2,9 @@
 
 from __future__ import annotations
 
-from pydantic import BaseModel, ConfigDict, Field
+from datetime import datetime
+
+from pydantic import BaseModel, ConfigDict, Field, model_validator
 
 
 class Request(BaseModel):
@@ -169,3 +171,86 @@ class ErrorOut(BaseModel):
     message: str
     details: object | None = None
     traceId: str
+
+
+# ---- saved places ----------------------------------------------------------------------
+
+
+class PlaceCreate(Request):
+    label: str = Field(min_length=1, max_length=100, examples=["Sharma ji ka ghar"])
+    notes: str | None = Field(default=None, max_length=500, examples=["Blue gate, ring twice"])
+    digipin: str | None = Field(default=None, min_length=1, max_length=20, examples=["39J49LL8T4"])
+    latitude: float | None = None
+    longitude: float | None = None
+    consent: bool = Field(description="must be true: the person agreed to store this place")
+
+    @model_validator(mode="after")
+    def _one_location(self) -> PlaceCreate:
+        if not self.consent:
+            raise ValueError("consent must be true to save a place")
+        has_pair = self.latitude is not None and self.longitude is not None
+        has_half = (self.latitude is None) != (self.longitude is None)
+        if has_half or (self.digipin is None) == (not has_pair):
+            raise ValueError("send either digipin, or both latitude and longitude")
+        return self
+
+
+class PlaceUpdate(Request):
+    label: str | None = Field(default=None, min_length=1, max_length=100)
+    notes: str | None = Field(default=None, max_length=500)
+    digipin: str | None = Field(default=None, min_length=1, max_length=20)
+    latitude: float | None = None
+    longitude: float | None = None
+
+    @model_validator(mode="after")
+    def _one_location(self) -> PlaceUpdate:
+        has_pair = self.latitude is not None and self.longitude is not None
+        has_half = (self.latitude is None) != (self.longitude is None)
+        if has_half or (self.digipin is not None and has_pair):
+            raise ValueError("send either digipin, or both latitude and longitude, not both")
+        return self
+
+
+class PlaceOut(BaseModel):
+    id: str
+    label: str
+    notes: str | None
+    digipin: str
+    formatted: str
+    latitude: float
+    longitude: float
+    map: MapLinksOut
+    created_at: datetime
+    updated_at: datetime
+
+
+class ShareCreate(Request):
+    expires_in_hours: int = Field(default=168, ge=1, le=720, description="1 hour to 30 days")
+
+
+class ShareOut(BaseModel):
+    id: str
+    created_at: datetime
+    expires_at: datetime
+    revoked: bool
+    active: bool
+
+
+class ShareCreatedOut(ShareOut):
+    token: str = Field(description="shown once, only its hash is stored")
+    path: str = Field(description="open this path on the API host to read the place, no key needed")
+
+
+class SharedPlaceOut(BaseModel):
+    label: str
+    notes: str | None
+    digipin: str
+    formatted: str
+    latitude: float
+    longitude: float
+    map: MapLinksOut
+    expires_at: datetime
+
+
+class ErasedOut(BaseModel):
+    deleted: int

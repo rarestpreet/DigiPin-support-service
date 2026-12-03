@@ -13,7 +13,7 @@ from dataclasses import dataclass
 from functools import lru_cache
 from importlib import resources
 
-from digipin_api.core.address.reference import Reference, load_reference, norm
+from lockin_api.core.address.reference import Reference, load_reference, norm
 
 # Old or common names people still write, mapped to the current name.
 CITY_ALIASES = {
@@ -75,6 +75,7 @@ class Gazetteer:
     cities: dict[str, str]  # normalised name -> display name
     districts: dict[str, tuple[str, frozenset[str]]]  # normalised name -> (name, states)
     states: dict[str, str]  # normalised name or alias -> state name
+    city_states: dict[str, frozenset[str]]  # official city key -> states that have one by that name
     city_keys: tuple[str, ...]
     district_keys: tuple[str, ...]
     state_keys: tuple[str, ...]
@@ -83,7 +84,7 @@ class Gazetteer:
         return self.pins.get(code) if code else None
 
 
-def _build(reference: Reference, payload: dict) -> Gazetteer:
+def _build(reference: Reference, payload: dict, official: list[dict] | None = None) -> Gazetteer:
     pins: dict[str, PinInfo] = {}
     districts: dict[str, tuple[str, set[str]]] = {
         k: (name, set(owners)) for k, (name, owners) in reference.districts.items()
@@ -113,8 +114,19 @@ def _build(reference: Reference, payload: dict) -> Gazetteer:
         words = norm(name).split()
         if len(words) > 1 and words[-1] in URBAN_WORDS:  # "Bengaluru Urban" is also "Bengaluru"
             cities.setdefault(" ".join(words[:-1]), " ".join(name.split()[:-1]))
+    official_states: dict[str, set[str]] = {}
+    for item in official or []:  # Local Government Directory urban local bodies
+        key = norm(item["n"])
+        if not key or key in NOT_PLACES or key.split()[-1] in STREET_WORDS:
+            continue
+        cities.setdefault(key, item["n"])
+        official_states.setdefault(key, set()).add(item["s"])
     for alias, name in CITY_ALIASES.items():
         cities[alias] = name
+        official_states.pop(alias, None)
+    for key in list(official_states):
+        if key in districts or any(norm(h) == key for h in payload["head_offices"]):
+            official_states.pop(key)  # already known without a state condition
     for word in NOT_PLACES:
         cities.pop(word, None)
         districts.pop(word, None)
@@ -122,6 +134,7 @@ def _build(reference: Reference, payload: dict) -> Gazetteer:
     return Gazetteer(
         pins=pins,
         cities=cities,
+        city_states={k: frozenset(v) for k, v in official_states.items()},
         districts=frozen,
         states=dict(reference.states),
         city_keys=tuple(cities),
@@ -132,7 +145,9 @@ def _build(reference: Reference, payload: dict) -> Gazetteer:
 
 @lru_cache(maxsize=1)
 def load_gazetteer() -> Gazetteer:
-    path = resources.files("digipin_api.core") / "data" / "pincodes.json.gz"
+    path = resources.files("lockin_api.core") / "data" / "pincodes.json.gz"
     with resources.as_file(path) as real, gzip.open(real, "rt", encoding="utf-8") as f:
         payload = json.load(f)
-    return _build(load_reference(), payload)
+    cities_path = resources.files("lockin_api.core") / "data" / "cities.json"
+    official = json.loads(cities_path.read_text(encoding="utf-8")) if cities_path.is_file() else []
+    return _build(load_reference(), payload, official)

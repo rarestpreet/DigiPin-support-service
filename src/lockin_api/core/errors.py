@@ -33,3 +33,19 @@ class GeocoderUnavailable(DomainError):
 
 class GeocoderRateLimited(DomainError):
     code = "GEOCODER_RATE_LIMITED"
+
+
+class PlacesDisabled(DomainError):
+    code = "PLACES_DISABLED"
+
+
+class PlaceNotFound(DomainError):
+    code = "PLACE_NOT_FOUND"
+
+
+class ShareNotFound(DomainError):
+    code = "SHARE_NOT_FOUND"
+
+
+class PlaceLimitReached(DomainError):
+    code = "PLACE_LIMIT_REACHED"

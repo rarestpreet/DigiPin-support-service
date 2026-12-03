@@ -1,14 +1,14 @@
-# Render Blueprint: one free Docker web service serving the API and the frontend.
+# Render Blueprint (sher-lockin): one free Docker web service serving the API and the frontend.
 services:
   - type: web
-    name: digipin-address-service
+    name: sher-lockin
     runtime: docker
     plan: free
     healthCheckPath: /api/v1/health
     autoDeploy: true
     envVars:
       - key: NOMINATIM_USER_AGENT
-        value: digipin-address-service/0.1
+        value: sher-lockin/0.1
       - key: LOG_LEVEL
         value: INFO
       - key: DEFAULT_RATE_LIMIT_PER_MINUTE
@@ -17,4 +17,11 @@ services:
       - key: API_KEYS
         sync: false
       - key: CORS_ORIGINS
+        sync: false
+      # Optional: Postgres URL (saved places) and the Google geocoder
+      - key: DATABASE_URL
+        sync: false
+      - key: GEOCODER_PROVIDER
+        value: nominatim
+      - key: GOOGLE_MAPS_API_KEY
         sync: false

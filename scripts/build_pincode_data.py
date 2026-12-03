@@ -1,4 +1,4 @@
-"""Build src/digipin_api/core/data/pincodes.json.gz from the India Post PIN code directory CSV.
+"""Build src/lockin_api/core/data/pincodes.json.gz from the India Post PIN code directory CSV.
 
 The CSV is the "All India Pincode Directory" (Department of Posts, data.gov.in, Government Open
 Data Licence - India). Download it yourself, put it anywhere, and run:
@@ -23,9 +23,9 @@ import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
-from digipin_api.core.address.reference import load_reference, norm
+from lockin_api.core.address.reference import load_reference, norm
 
-OUT = Path(__file__).resolve().parents[1] / "src/digipin_api/core/data/pincodes.json.gz"
+OUT = Path(__file__).resolve().parents[1] / "src/lockin_api/core/data/pincodes.json.gz"
 SUFFIX = re.compile(r"\s*\b(?:b\.?\s?o|s\.?\s?o|h\.?\s?o|gpo|g\.p\.o)\b\.?\s*$", re.IGNORECASE)
 INDIA = (6.0, 37.5, 68.0, 98.0)  # lat min, lat max, lon min, lon max: drops obviously bad points
 MAX_OFFICES = 40

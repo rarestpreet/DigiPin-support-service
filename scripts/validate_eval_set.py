@@ -11,9 +11,9 @@ import re
 import sys
 from pathlib import Path
 
-from digipin_api.core import digipin
-from digipin_api.core.address.reference import load_reference, norm
-from digipin_api.core.errors import CoordinatesOutOfBounds
+from lockin_api.core import digipin
+from lockin_api.core.address.reference import load_reference, norm
+from lockin_api.core.errors import CoordinatesOutOfBounds
 
 COLUMNS = [
     "id",

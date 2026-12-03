@@ -7,7 +7,7 @@ from __future__ import annotations
 
 import sys
 
-from digipin_api.core.address import parse_address
+from lockin_api.core.address import parse_address
 from tests.fixtures.address_generator import FIELDS, build_case, same
 
 GROUPS = ("clean", "messy", "unseen_keyword", "unseen_plain")

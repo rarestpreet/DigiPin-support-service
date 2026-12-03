@@ -3,7 +3,7 @@ from __future__ import annotations
 from typing import Any, Optional
 
 
-class DigipinError(Exception):
+class LockinError(Exception):
     """The service answered with an error. `code` is stable, for example INVALID_DIGIPIN."""
 
     def __init__(
@@ -24,7 +24,7 @@ class DigipinError(Exception):
         self.retry_after = retry_after  # seconds, set when the code is RATE_LIMITED
 
 
-class DigipinConnectionError(DigipinError):
+class LockinConnectionError(LockinError):
     """The service could not be reached."""
 
     def __init__(self, message: str) -> None:

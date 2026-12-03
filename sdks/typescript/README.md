@@ -1,15 +1,15 @@
-# digipin-sdk (JavaScript / TypeScript)
+# lockin-sdk (JavaScript / TypeScript)
 
-Client for the DIGIPIN Address Service. Node 18 or newer, or any browser. No runtime dependencies.
+Client for the sher-lockin. Node 18 or newer, or any browser. No runtime dependencies.
 
 ```bash
 cd sdks/typescript && npm install && npm run build   # from this repository
 ```
 
 ```ts
-import { DigipinClient } from "digipin-sdk";
+import { LockinClient } from "lockin-sdk";
 
-const client = new DigipinClient("https://your-host", { apiKey: "..." }); // apiKey only if needed
+const client = new LockinClient("https://your-host", { apiKey: "..." }); // apiKey only if needed
 
 // Address to DIGIPIN
 const r = await client.addressToDigipin("Flat 302, Sector 62, Noida, Uttar Pradesh 201301");
@@ -29,6 +29,6 @@ c.map.openStreetMapUrl;
 
 Other calls: `encode(lat, lng)`, `parse(address)`, `digipinToAddress(digipin)` (nearest address, a hint only).
 
-Errors throw `DigipinError` with `code` (for example `INVALID_DIGIPIN`, `ADDRESS_NOT_FOUND`, `RATE_LIMITED`, `CONNECTION_ERROR`), `message`, `status`, `traceId` and, for rate limits, `retryAfter` in seconds.
+Errors throw `LockinError` with `code` (for example `INVALID_DIGIPIN`, `ADDRESS_NOT_FOUND`, `RATE_LIMITED`, `CONNECTION_ERROR`), `message`, `status`, `traceId` and, for rate limits, `retryAfter` in seconds.
 
 In a browser the service must list your site in `CORS_ORIGINS`. Do not put a real API key in public web pages.

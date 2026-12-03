@@ -8,7 +8,7 @@ from __future__ import annotations
 
 import pytest
 
-from digipin_api.core.address import parse_address
+from lockin_api.core.address import parse_address
 from tests.fixtures.address_generator import FIELDS, build_case, same
 
 CASES_PER_GROUP = 400

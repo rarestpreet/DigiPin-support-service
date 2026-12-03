@@ -22,7 +22,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 PLACES = ROOT / "data" / "synthetic" / "places.csv"
-STATES = ROOT / "src" / "digipin_api" / "core" / "data" / "states.json"
+STATES = ROOT / "src" / "lockin_api" / "core" / "data" / "states.json"
 OUT = ROOT / "data" / "synthetic" / "locations.csv"
 
 COLUMNS = [
