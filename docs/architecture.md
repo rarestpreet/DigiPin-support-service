@@ -13,7 +13,7 @@ flowchart LR
     API --- CACHE[(in-process cache)]
 ```
 
-The service is stateless and has no database. The frontend is an advertisement and live demo; it calls the same public API as the SDKs. Trust boundary: everything left of the API is untrusted input. Nominatim is an external dependency that can fail or throttle us. FastAPI also serves the static `frontend/` folder, so one process runs everything. Requests are authenticated by an API key guard (`api/security.py`) and rate limited per key, in memory.
+The core is stateless. An optional Postgres (`DATABASE_URL`) holds saved places and share links only (`storage/`, `services/places_service.py`, `api/places_routes.py`); without it those routes answer 503 and nothing else changes. The frontend is an advertisement and live demo; it calls the same public API as the SDKs. Trust boundary: everything left of the API is untrusted input. Nominatim is an external dependency that can fail or throttle us. FastAPI also serves the static `frontend/` folder, so one process runs everything. Requests are authenticated by an API key guard (`api/security.py`) and rate limited per key, in memory.
 
 ## 2. Layers
 
@@ -110,9 +110,38 @@ Bundled read-only data: states, districts and the PIN directory (`core/data/pinc
 
 No tables, so no ER diagram. Read-only reference files (Indian states, districts, abbreviations) are loaded at start. Geocoder results sit in an in-memory cache, lost on restart. If persistence is added later, add the ER diagram here in the same change.
 
-## 6. Deployment (*planned*, not done)
+### Planned changes (not built)
 
-One container or process: FastAPI with Uvicorn, serving the API and `frontend/`. Configuration by environment variables. Public Nominatim for demos, self-hosted Nominatim for real use. Hosting is not decided.
+- **Use my location** (F30, T-032): the frontend reads the browser location and calls the existing encode route. No backend change.
+- **Saved places** (F31, T-033): built. Tables `saved_places` and `share_links` in Postgres, scoped by API key name and the caller's opaque `X-Owner-Ref`. Share tokens are stored only as a SHA-256 hash. Sections 1 and 2 diagrams do not show it yet.
+- **More geocoders** (F32, T-034): a new provider class behind the `Geocoder` interface.
+- **Feedback and embeddable client** (F33 to F37, T-035 to T-039), decided 2026-12-02 (see decision 18 in [decision_summary.md](decision_summary.md)): the diagram below.
+
+```mermaid
+sequenceDiagram
+    participant U as End user
+    participant App as Business app + confirm component
+    participant API as DIGIPIN API (stateless core)
+    participant Q as Queue
+    participant W as Worker
+    participant DB as Feedback store
+    U->>App: types address
+    App->>API: POST /address/resolve
+    API-->>App: fields, point, DIGIPIN, clarification
+    App->>U: show fields, ask "are you at this address?", live location, drag pin
+    U-->>App: confirmed or corrected fields, final pin, flags
+    App->>API: POST /feedback (facts + consent flag + opaque user ref)
+    API->>Q: enqueue
+    API-->>App: 202 accepted
+    Q->>W: record
+    W->>DB: store facts, trust tier, reverse geocode result
+```
+
+The core stays stateless. Feedback, saved places and access control live in a separate module with its own storage and auth. The business signs its own users in and sends an opaque user reference, so no single sign-on is needed on our side. A confirm page hosted by us and a consumer app of our own were rejected.
+
+## 6. Deployment (done 2026-12-03)
+
+One Docker container on Render's free plan, created from `render.yaml`: FastAPI with Uvicorn, serving the API and `frontend/`, at https://lockin-address-service.onrender.com. Configuration by environment variables (`API_KEYS` and `CORS_ORIGINS` are set in the Render dashboard). Public Nominatim for demos, self-hosted Nominatim for real use. The free plan sleeps when idle, so the first request after a pause is slow, and the cache and rate-limit counters reset on restart.
 
 ## 7. Tech stack
 
