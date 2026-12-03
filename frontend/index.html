@@ -3,15 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>DIGIPIN Address Service</title>
-  <meta name="description" content="Turn messy Indian addresses into precise DIGIPIN location codes, and DIGIPIN codes back into map-ready coordinates. API and SDKs for Python and JavaScript.">
+  <title>sher-lockin: we'll find you, even if your address can't</title>
+  <meta name="description" content="sher-lockin, a low-budget address detective. Turn messy Indian addresses into precise DIGIPIN location codes, and DIGIPIN codes back into map-ready coordinates. API and SDKs for Python and JavaScript.">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H" crossorigin="">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="top">
     <div class="wrap bar">
-      <a class="brand" href="#top">DIGIPIN Address Service</a>
+      <a class="brand" href="#top"><img src="assets/logo-192.png" alt="" width="32" height="32">sher-lockin</a>
       <nav>
         <a href="#try">Try it</a>
         <a href="#api">API</a>
@@ -23,16 +24,21 @@
   </header>
 
   <main id="top">
-    <section class="hero wrap">
-      <p class="eyebrow">For couriers, e-commerce and delivery apps in India</p>
-      <h1>From a messy address to a spot a rider can find.</h1>
-      <p class="lead">
-        Customers type addresses like &ldquo;Flat 302, near Durga Temple, Sector 62, Noida&rdquo;.
-        We split it into fields, find the location, and give you a 10-character
-        <strong>DIGIPIN</strong> (India Post's grid code, about 4 m square) plus links that open
-        straight in a map app.
-      </p>
-      <p><a class="button" href="#try">Try it now</a> <a class="button ghost" href="#sdks">Get the SDK</a></p>
+    <section class="hero-band">
+      <div class="wrap hero">
+        <div class="hero-text">
+          <p class="eyebrow">sher-lockin <span class="pill">still in training</span></p>
+          <h1>We'll find you, even if your address can't.</h1>
+          <p class="lead">
+            Customers type addresses like &ldquo;Flat 302, near Durga Temple, Sector 62, Noida&rdquo;.
+            Our low-budget detective splits it into fields, finds the location, and gives you a 10-character
+            <strong>DIGIPIN</strong> (India Post's grid code, about 4 m square) plus links that open
+            straight in a map app. For couriers, e-commerce and delivery apps in India.
+          </p>
+          <p><a class="button" href="#try">Try it now</a> <a class="button ghost" href="#sdks">Get the SDK</a></p>
+        </div>
+        <img class="hero-art" src="assets/hero.jpg" width="774" height="391" alt="Anime-style detective in a deerstalker hat looking through a magnifying glass at a map with a pin dropped on a grid cell">
+      </div>
     </section>
 
     <section class="wrap cards" aria-label="What it does">
@@ -122,9 +128,9 @@
       <div class="two">
         <div>
           <h3>Python</h3>
-          <pre><code>from digipin_sdk import DigipinClient
+          <pre><code>from lockin_sdk import LockinClient
 
-client = DigipinClient("https://your-host", api_key="...")
+client = LockinClient("https://your-host", api_key="...")
 
 r = client.address_to_digipin("Sector 62, Noida, Uttar Pradesh")
 print(r.digipin, r.match_level)
@@ -135,9 +141,9 @@ print(c.map.google_maps_url)</code></pre>
         </div>
         <div>
           <h3>JavaScript / TypeScript</h3>
-          <pre><code>import { DigipinClient } from "digipin-sdk";
+          <pre><code>import { LockinClient } from "lockin-sdk";
 
-const client = new DigipinClient("https://your-host", { apiKey: "..." });
+const client = new LockinClient("https://your-host", { apiKey: "..." });
 
 const r = await client.addressToDigipin("Sector 62, Noida, Uttar Pradesh");
 console.log(r.digipin, r.matchLevel);
@@ -166,7 +172,7 @@ console.log(c.latitude, c.longitude, c.map.googleMapsUrl);</code></pre>
   </main>
 
   <footer class="wrap foot">
-    <p>Built as a B.Tech major project at KIET Group of Institutions. DIGIPIN is a standard by India Post, the Department of Posts, with IIT Hyderabad and NRSC, ISRO. Map data &copy; OpenStreetMap contributors.</p>
+    <p>sher-lockin is a B.Tech major project at KIET Group of Institutions. DIGIPIN is a standard by India Post, the Department of Posts, with IIT Hyderabad and NRSC, ISRO. Map data &copy; OpenStreetMap contributors.</p>
   </footer>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha384-cxOPjt7s7Iz04uaHJceBmS+qpjv2JkIHNVcuOrM+YHwZOmJGBXI00mdUXEq65HTH" crossorigin=""></script>
