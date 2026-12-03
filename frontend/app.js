@@ -1,9 +1,10 @@
 (function () {
   "use strict";
-  var API = (window.DIGIPIN_API_BASE || "") + "/api/v1";
+  var API = (window.LOCKIN_API_BASE || "") + "/api/v1";
   var $ = function (id) { return document.getElementById(id); };
   var map = null, layer = null;
   var ACCURACY_WARN_M = 50;  // a DIGIPIN cell is about 4 m, so anything rougher may be the wrong cell
+  var ACCURACY_ROUGH_M = 1000; // above this the reading is network-based (IP or Wi-Fi guess), city-level at best
   var hereSeq = 0;           // so that a slow answer never replaces a newer one
 
   var FIELD_LABELS = {
@@ -119,7 +120,9 @@
 
   function render(point, extra) {
     $("result").hidden = false;
-    $("out-code").textContent = point.digipin;
+    var rough = !!(extra.here && extra.here.accuracy != null && extra.here.accuracy > ACCURACY_ROUGH_M);
+    $("out-code").textContent = rough ? point.digipin + " (provisional)" : point.digipin;
+    $("out-code").classList.toggle("provisional", rough);
     $("out-formatted").textContent = point.formatted;
 
     var kv = $("out-kv");
@@ -140,6 +143,9 @@
     if (extra.here) {
       var acc = extra.here.accuracy;
       if (acc == null) row(kv, "Pin", "placed by you");
+      else if (acc > ACCURACY_ROUGH_M) row(kv, "Device accuracy", "about " + (acc / 1000).toFixed(1) +
+               " km. This is a network-based guess (IP or Wi-Fi), city-level at best, not a GPS fix. Drag the pin to your real spot before using this DIGIPIN. A phone with GPS is much better.",
+               "match-warn");
       else row(kv, "Device accuracy", "about " + Math.round(acc) + " m" +
                (acc > ACCURACY_WARN_M ? " (rough, drag the pin to your exact spot)" : ""),
                acc > ACCURACY_WARN_M ? "match-warn" : "");
@@ -183,7 +189,9 @@
     return api("/digipin/encode", { latitude: lat, longitude: lng })
       .then(function (point) {
         if (seq !== hereSeq) return;
-        setStatus(accuracy != null && accuracy > ACCURACY_WARN_M
+        setStatus(accuracy != null && accuracy > ACCURACY_ROUGH_M
+          ? "Your device reports about " + (accuracy / 1000).toFixed(1) + " km of uncertainty, so this is a network-based guess, not a GPS fix. The DIGIPIN below is provisional: drag the pin to your real spot first."
+          : accuracy != null && accuracy > ACCURACY_WARN_M
           ? "Your device reports about " + Math.round(accuracy) + " m of uncertainty. The DIGIPIN may be a few cells off: drag the pin to your exact spot."
           : "");
         render(point, { here: { accuracy: accuracy, keepView: !!keepView } });

@@ -17,13 +17,21 @@ code { background: #efece4; padding: 0.1em 0.35em; border-radius: 4px; }
 
 .top { border-bottom: 1px solid var(--line); background: var(--bg); position: sticky; top: 0; z-index: 5; }
 .bar { display: flex; align-items: center; justify-content: space-between; height: 56px; gap: 16px; }
-.brand { font-weight: 700; color: var(--ink); text-decoration: none; }
+.brand { font-weight: 700; color: var(--ink); text-decoration: none; display: inline-flex; align-items: center; gap: 10px; letter-spacing: -0.01em; }
+.brand img { border-radius: 8px; display: block; }
 nav a { margin-left: 18px; text-decoration: none; color: var(--muted); }
 nav a:hover { color: var(--ink); }
 
-.hero { padding-top: 56px; padding-bottom: 12px; }
-.eyebrow { color: var(--accent); font-weight: 600; margin: 0; font-size: 0.95rem; }
-.lead { font-size: 1.15rem; color: var(--muted); max-width: 46rem; }
+.hero-band { background: #0c0e1b; color: #f3f1fb; }
+.hero { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: 32px; align-items: center; padding-top: 48px; padding-bottom: 48px; }
+.hero-art { width: 100%; height: auto; border-radius: 16px; display: block; box-shadow: 0 0 0 1px #3b2f5c, 0 18px 60px rgba(255, 79, 216, 0.22); }
+.eyebrow { color: #ff7ae0; font-weight: 600; margin: 0; font-size: 0.95rem; }
+.pill { display: inline-block; margin-left: 8px; padding: 0.1em 0.6em; border: 1px solid #ff7ae0; border-radius: 999px; font-size: 0.78rem; font-weight: 600; color: #ffd6f4; }
+.lead { font-size: 1.1rem; color: #c9c5dc; max-width: 46rem; }
+.hero-band .button { background: #ff4fd8; color: #1a0b17; }
+.hero-band .button.ghost { background: transparent; color: #ffd6f4; border: 1px solid #ff7ae0; }
+.hero-band a { color: #9fdcff; }
+@media (max-width: 800px) { .hero { grid-template-columns: 1fr; padding-top: 28px; padding-bottom: 28px; } .hero-art { order: -1; } }
 
 .button { display: inline-block; background: var(--accent); color: var(--accent-ink); border: 0;
   padding: 0.65em 1.2em; border-radius: 8px; font: inherit; font-weight: 600; cursor: pointer; text-decoration: none; }
@@ -52,6 +60,7 @@ input#digipin { font-family: var(--mono); letter-spacing: 0.08em; text-transform
 .status.error { color: var(--warn); }
 
 .result .code { font: 700 2rem/1.1 var(--mono); letter-spacing: 0.1em; margin: 0; word-break: break-all; }
+.result .code.provisional { color: var(--warn); opacity: 0.75; }
 .result .sub { color: var(--muted); margin: 4px 0 12px; font-family: var(--mono); }
 .kv { display: grid; grid-template-columns: max-content 1fr; gap: 4px 14px; margin: 0 0 12px; font-size: 0.95rem; }
 .kv dt { color: var(--muted); }
