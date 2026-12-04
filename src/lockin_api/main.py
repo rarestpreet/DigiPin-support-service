@@ -3,6 +3,8 @@
 from __future__ import annotations
 
 import logging
+from collections.abc import AsyncIterator
+from contextlib import asynccontextmanager
 from pathlib import Path
 
 from fastapi import FastAPI
@@ -11,6 +13,7 @@ from fastapi.staticfiles import StaticFiles
 
 from lockin_api import __version__
 from lockin_api.api.errors import register_error_handlers
+from lockin_api.api.feedback_routes import feedback, notes
 from lockin_api.api.middleware import register_middleware
 from lockin_api.api.places_routes import places, shared
 from lockin_api.api.routes import protected, public
@@ -20,6 +23,7 @@ from lockin_api.logging_config import configure_logging
 from lockin_api.providers.base import Geocoder
 from lockin_api.providers.google import GoogleGeocoder
 from lockin_api.providers.nominatim import NominatimGeocoder
+from lockin_api.services.feedback_scheduler import FeedbackScheduler
 from lockin_api.storage.db import Database
 
 logger = logging.getLogger("lockin_api")
@@ -50,7 +54,17 @@ def create_app(geocoder: Geocoder | None = None, settings: Settings | None = Non
     settings = settings or get_settings()
     configure_logging(settings.log_level)
 
+    @asynccontextmanager
+    async def lifespan(app: FastAPI) -> AsyncIterator[None]:
+        scheduler = app.state.feedback_scheduler  # only set when DATABASE_URL is
+        if scheduler:
+            scheduler.start()
+        yield
+        if scheduler:
+            scheduler.stop()
+
     app = FastAPI(
+        lifespan=lifespan,
         title="sher-lockin",
         version=__version__,
         description=(
@@ -63,9 +77,25 @@ def create_app(geocoder: Geocoder | None = None, settings: Settings | None = Non
     app.state.geocoder = geocoder or build_geocoder(settings)
     app.state.db = None
     app.state.shared_limiter = SlidingWindowLimiter()
+    app.state.geocoder_name = (
+        "google"
+        if isinstance(app.state.geocoder, GoogleGeocoder)
+        else "nominatim"
+        if isinstance(app.state.geocoder, NominatimGeocoder)
+        else type(app.state.geocoder).__name__.lower()
+    )
+    app.state.feedback_scheduler = None
     if settings.database_url:
         app.state.db = Database(settings.database_url)
         app.state.db.create_tables()
+        app.state.feedback_scheduler = FeedbackScheduler(
+            app.state.db,
+            app.state.geocoder,
+            settings.feedback_poll_minutes,
+            settings.feedback_retention_days,
+            settings.place_retention_days,
+            settings.note_retention_days,
+        )
     if not keys:
         logger.warning("API_KEYS is empty: authentication is disabled (local development only)")
 
@@ -83,6 +113,8 @@ def create_app(geocoder: Geocoder | None = None, settings: Settings | None = Non
     app.include_router(public)
     app.include_router(protected)
     app.include_router(places)
+    app.include_router(feedback)
+    app.include_router(notes)
     app.include_router(shared)
     if FRONTEND_DIR.is_dir():
         app.mount("/", StaticFiles(directory=FRONTEND_DIR, html=True), name="frontend")

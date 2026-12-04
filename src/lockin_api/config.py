@@ -22,6 +22,11 @@ class Settings(BaseSettings):
 
     database_url: str = ""  # Postgres URL for saved places. Empty turns the feature off.
 
+    feedback_poll_minutes: int = Field(default=360, ge=1)  # how often stored feedback is processed
+    feedback_retention_days: int = Field(default=180, ge=0)  # 0 keeps until the owner deletes
+    place_retention_days: int = Field(default=0, ge=0)  # 0 keeps until the owner deletes
+    note_retention_days: int = Field(default=0, ge=0)  # 0 keeps until the contributor deletes
+
     api_keys: str = ""  # name:sha256_of_key[:requests_per_minute], comma separated
     default_rate_limit_per_minute: int = Field(default=60, ge=1)
     cors_origins: str = ""

@@ -3,8 +3,11 @@
 from __future__ import annotations
 
 from datetime import datetime
+from typing import Literal
 
 from pydantic import BaseModel, ConfigDict, Field, model_validator
+
+from lockin_api.core.address import FIELD_NAMES as _FIELDS
 
 
 class Request(BaseModel):
@@ -92,6 +95,10 @@ class GeocodeOut(BaseModel):
     )
     inside_pin_area: bool | None = Field(
         default=None, description="True when the point was checked against the PIN code area"
+    )
+    confirmed: list[str] = Field(
+        default_factory=list,
+        description="Levels the result agreed with: state, district, city, pincode",
     )
 
 
@@ -254,3 +261,120 @@ class SharedPlaceOut(BaseModel):
 
 class ErasedOut(BaseModel):
     deleted: int
+
+
+# ---- feedback (F33) and access notes (P4) ------------------------------------------------
+
+
+def _check_fields(value: dict[str, str]) -> dict[str, str]:
+    for name, text in value.items():
+        if name not in _FIELDS:
+            raise ValueError(f"unknown field {name!r}")
+        if len(text) > 200:
+            raise ValueError(f"{name} is longer than 200 characters")
+    return value
+
+
+class FeedbackCreate(Request):
+    consent: bool = Field(description="must be true: the person agreed to this being stored")
+    purpose: Literal["production", "calibration"] = "production"
+    input_text: str = Field(min_length=1, max_length=500)
+    parsed: dict[str, str] = Field(default_factory=dict, description="fields as the API returned")
+    match_level: str | None = Field(default=None, max_length=16)
+    server_latitude: float | None = Field(default=None, ge=-90, le=90)
+    server_longitude: float | None = Field(default=None, ge=-180, le=180)
+    device_latitude: float | None = Field(default=None, ge=-90, le=90)
+    device_longitude: float | None = Field(default=None, ge=-180, le=180)
+    accuracy_m: float | None = Field(default=None, ge=0, le=1_000_000)
+    final_latitude: float = Field(ge=-90, le=90)
+    final_longitude: float = Field(ge=-180, le=180)
+    at_address: bool = Field(description="the person said they were at this address")
+    dragged: bool = Field(description="the person moved the pin to the exact spot")
+    device_type: Literal["phone", "tablet", "laptop", "unknown"] = "unknown"
+    corrected_fields: dict[str, str] = Field(
+        default_factory=dict,
+        description="every field the person reviewed, with the value they kept or typed",
+    )
+
+    @model_validator(mode="after")
+    def _check(self) -> FeedbackCreate:
+        if not self.consent:
+            raise ValueError("consent must be true to store feedback")
+        _check_fields(self.parsed)
+        _check_fields(self.corrected_fields)
+        if (self.server_latitude is None) != (self.server_longitude is None):
+            raise ValueError("send both server_latitude and server_longitude, or neither")
+        if (self.device_latitude is None) != (self.device_longitude is None):
+            raise ValueError("send both device_latitude and device_longitude, or neither")
+        if self.accuracy_m is not None and self.device_latitude is None:
+            raise ValueError("accuracy_m needs the device point it describes")
+        return self
+
+
+class FeedbackAccepted(BaseModel):
+    id: str
+    status: str = Field(description="pending: the worker has not derived trust yet")
+
+
+class FeedbackOut(BaseModel):
+    id: str
+    status: str  # pending, done, or failed after repeated errors
+    attempts: int
+    last_error: str | None
+    purpose: str
+    created_at: datetime
+    input_text: str
+    parsed: dict[str, str]
+    match_level: str | None
+    server_latitude: float | None
+    server_longitude: float | None
+    parser_version: str
+    geocoder: str
+    device_latitude: float | None
+    device_longitude: float | None
+    accuracy_m: float | None
+    final_latitude: float
+    final_longitude: float
+    at_address: bool
+    dragged: bool
+    device_type: str
+    corrected_fields: dict[str, str]
+    tier: str | None
+    error_m: float | None
+    device_gap_m: float | None
+    fields_right: bool | None
+    wrong_fields: list[str]
+    reverse_check: dict[str, str]
+    blame: str | None
+
+
+NoteKind = Literal["entrance", "gate", "access", "parking", "warning", "other"]
+
+
+class NoteCreate(Request):
+    kind: NoteKind = "other"
+    text: str = Field(min_length=1, max_length=300, examples=["Rear gate, guard needs a call"])
+    digipin: str | None = Field(default=None, min_length=1, max_length=20)
+    latitude: float | None = None
+    longitude: float | None = None
+    consent: bool = Field(description="must be true: no personal details are in the note")
+
+    @model_validator(mode="after")
+    def _one_location(self) -> NoteCreate:
+        if not self.consent:
+            raise ValueError("consent must be true to add a note")
+        has_pair = self.latitude is not None and self.longitude is not None
+        has_half = (self.latitude is None) != (self.longitude is None)
+        if has_half or (self.digipin is None) == (not has_pair):
+            raise ValueError("send either digipin, or both latitude and longitude")
+        return self
+
+
+class NoteOut(BaseModel):
+    id: str
+    digipin: str
+    formatted: str
+    kind: str
+    text: str
+    confirmations: int
+    created_at: datetime
