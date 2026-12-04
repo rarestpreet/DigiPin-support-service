@@ -109,6 +109,13 @@
             <thead><tr><th>Field</th><th>Value</th><th>Confidence</th></tr></thead>
             <tbody></tbody>
           </table>
+          <div id="confirm" class="confirm" hidden>
+            <h3>Help us check this result</h3>
+            <p class="hint">Tell us if the details and the pin are right. This is the embeddable confirm component from the TypeScript SDK, shown here as the reference client.</p>
+            <label class="check"><input type="checkbox" id="confirm-consent"> I agree that this confirmation (the address I typed, the details and the pin) is stored to improve the service. Demo only.</label>
+            <button id="confirm-start" class="button ghost" type="button" disabled>Confirm this result</button>
+            <div id="confirm-box"></div>
+          </div>
         </div>
       </div>
     </section>
@@ -177,5 +184,6 @@ console.log(c.latitude, c.longitude, c.map.googleMapsUrl);</code></pre>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha384-cxOPjt7s7Iz04uaHJceBmS+qpjv2JkIHNVcuOrM+YHwZOmJGBXI00mdUXEq65HTH" crossorigin=""></script>
   <script src="app.js"></script>
+  <script type="module" src="confirm-demo.js"></script>
 </body>
 </html>

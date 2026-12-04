@@ -120,6 +120,7 @@
 
   function render(point, extra) {
     $("result").hidden = false;
+    $("confirm").hidden = true;  // shown again by confirm-demo.js after an address result
     var rough = !!(extra.here && extra.here.accuracy != null && extra.here.accuracy > ACCURACY_ROUGH_M);
     $("out-code").textContent = rough ? point.digipin + " (provisional)" : point.digipin;
     $("out-code").classList.toggle("provisional", rough);
@@ -135,6 +136,7 @@
       row(kv, "Match", LEVEL_TEXT[g.match_level] || g.match_level,
           g.match_level === "street" ? "" : "match-warn");
       row(kv, "Found as", g.display_name);
+      if (g.confirmed && g.confirmed.length) row(kv, "Confirmed", g.confirmed.join(", ") + " agree with the map result");
       if (g.area_prefix) {
         row(kv, "PIN code area", "DIGIPIN prefix " + g.area_prefix +
             (g.source === "pincode_centroid" ? " (middle of the area, nothing more exact was found)" : " (the point lies inside it)"));
@@ -242,7 +244,15 @@
     var form = ev.target;
     busy(form, true);
     api("/address/resolve", { address: $("address").value })
-      .then(function (d) { setStatus(""); render(d, { parsed: d.parsed, geocode: d.geocode, clarification: d.clarification }); })
+      .then(function (d) {
+        setStatus("");
+        render(d, { parsed: d.parsed, geocode: d.geocode, clarification: d.clarification });
+        var fields = {};
+        Object.keys(FIELD_LABELS).forEach(function (n) { if (d.parsed[n]) fields[n] = d.parsed[n].value; });
+        document.dispatchEvent(new CustomEvent("lockin:resolved", { detail: {
+          inputText: $("address").value, parsed: fields, matchLevel: d.geocode.match_level,
+          latitude: d.latitude, longitude: d.longitude } }));
+      })
       .catch(function (e) { setStatus(describeError(e), true); })
       .then(function () { busy(form, false); if ($("status").textContent === "Working...") setStatus(""); });
   });

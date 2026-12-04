@@ -87,3 +87,18 @@ pre code { background: none; padding: 0; color: inherit; }
 .clarify ul { margin: 6px 0; padding-left: 18px; }
 .clarify .alts li { margin: 6px 0; }
 .clarify button { margin-left: 6px; }
+
+.confirm { margin-top: 18px; border-top: 1px solid var(--line); padding-top: 4px; }
+.confirm .check { font-weight: 400; display: flex; gap: 8px; align-items: flex-start; }
+.lockin-confirm { margin-top: 12px; }
+.lockin-confirm-step { border: 1px solid var(--line); border-radius: 10px; padding: 4px 14px 12px; margin-bottom: 12px; background: #fff; }
+.lockin-confirm-step h4 { margin: 10px 0 6px; }
+.lockin-confirm-row { display: grid; grid-template-columns: 9em 1fr; align-items: center; gap: 8px; font-weight: 400; margin: 2px 0; }
+.lockin-confirm-row input { margin: 0; }
+.lockin-confirm-buttons { display: flex; gap: 8px; flex-wrap: wrap; margin: 8px 0; }
+.lockin-confirm button { background: var(--accent); color: var(--accent-ink); border: 0; padding: 0.55em 1em; border-radius: 8px; font: inherit; font-weight: 600; cursor: pointer; }
+.lockin-confirm button:disabled { opacity: 0.55; cursor: not-allowed; }
+.lockin-confirm-coords { display: flex; gap: 8px; margin-top: 8px; }
+.lockin-confirm-coords input { margin: 0; width: 100%; padding: 0.5em 0.6em; border: 1px solid #c9c5ba; border-radius: 8px; font: inherit; }
+.lockin-confirm-accuracy { color: var(--warn); font-size: 0.92rem; }
+.lockin-confirm-status { min-height: 1.4em; color: var(--muted); }
