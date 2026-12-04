@@ -56,7 +56,7 @@ uv run pytest      # DIGIPIN encode/decode, address parsing, address <-> DIGIPIN
 
 - Address lookups use the public Nominatim server (about 1 request per second). OpenStreetMap coverage in India is often only city or locality level, so check `match_level`.
 - The parser is rule-based. Its accuracy is measured on generated addresses only, until the real labelled set in `data/eval/` is collected.
-- Live demo: https://lockin-address-service.onrender.com (free plan, sleeps when idle). That is the service's first name; `render.yaml` now names the service `sher-lockin`, so the address becomes `https://sher-lockin.onrender.com` once the Blueprint is applied again. No SDK published to PyPI or npm.
+- Live demo: https://digipin-address-service.onrender.com (free plan, sleeps when idle). That is the service's first name; `render.yaml` now names the service `sher-lockin`, so the address becomes `https://sher-lockin.onrender.com` once the Blueprint is applied again. No SDK published to PyPI or npm.
 
 ## Credits
 
