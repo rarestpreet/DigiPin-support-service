@@ -108,6 +108,9 @@ class AddressResult(Coordinates):
     source: str = "geocoder"  # geocoder, or pincode_centroid when only the PIN area centre is known
     area_prefix: Optional[str] = None  # DIGIPIN prefix of the PIN code area, when the PIN is known
     inside_pin_area: Optional[bool] = None  # True when the point was checked against that area
+    confirmed: List[str] = field(
+        default_factory=list
+    )  # state, district, city, pincode it agreed with
     formatted_address: Optional[str] = None  # the street and locality part, with commas
     normalized_address: Optional[str] = None  # all fields in one standard order
 

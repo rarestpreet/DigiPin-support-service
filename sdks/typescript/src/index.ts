@@ -116,6 +116,8 @@ export interface AddressResult extends Coordinates {
   areaPrefix: string | null;
   /** true when the point was checked against that area */
   insidePinArea: boolean | null;
+  /** levels the result agreed with: state, district, city, pincode */
+  confirmed: string[];
   /** the street and locality part, rewritten with commas */
   formattedAddress: string | null;
   /** all fields in one standard order */
@@ -209,16 +211,31 @@ export class LockinClient {
   }
 
   private async post(path: string, body: unknown): Promise<Json> {
-    const headers: Record<string, string> = { "Content-Type": "application/json" };
+    return this.request("POST", path, body);
+  }
+
+  private async request(
+    method: string,
+    path: string,
+    body?: unknown,
+    ownerRef?: string,
+    query?: Record<string, string | number>,
+  ): Promise<Json> {
+    const headers: Record<string, string> = {};
+    if (body !== undefined) headers["Content-Type"] = "application/json";
     if (this.apiKey) headers["X-API-Key"] = this.apiKey;
+    if (ownerRef) headers["X-Owner-Ref"] = ownerRef;
+    const qs = query
+      ? "?" + new URLSearchParams(Object.entries(query).map(([k, v]) => [k, String(v)])).toString()
+      : "";
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), this.timeoutMs);
     let response: Response;
     try {
-      response = await this.fetchImpl(this.base + path, {
-        method: "POST",
+      response = await this.fetchImpl(this.base + path + qs, {
+        method,
         headers,
-        body: JSON.stringify(body),
+        body: body === undefined ? undefined : JSON.stringify(body),
         signal: controller.signal,
       });
     } catch (err) {
@@ -264,6 +281,7 @@ export class LockinClient {
       source: d.geocode.source ?? "geocoder",
       areaPrefix: d.geocode.area_prefix ?? null,
       insidePinArea: d.geocode.inside_pin_area ?? null,
+      confirmed: d.geocode.confirmed ?? [],
       formattedAddress: d.parsed.formatted ?? null,
       normalizedAddress: d.parsed.normalized ?? null,
       needsClarification: Boolean(d.clarification.needed),
@@ -336,4 +354,156 @@ export class LockinClient {
       distanceM: d.distance_m,
     };
   }
+
+  // ---- saved places (needs DATABASE_URL on the server). Results are the JSON as returned.
+  // ownerRef is your own opaque user id: no names, phone numbers or emails.
+
+  /** Save a named place. `consent` must be true: the person agreed to this being stored. */
+  savePlace(ownerRef: string, input: PlaceInput): Promise<Json> {
+    return this.request("POST", "/places", placeBody(input), ownerRef);
+  }
+  listPlaces(ownerRef: string): Promise<Json[]> {
+    return this.request("GET", "/places", undefined, ownerRef) as Promise<Json[]>;
+  }
+  getPlace(ownerRef: string, placeId: string): Promise<Json> {
+    return this.request("GET", `/places/${placeId}`, undefined, ownerRef);
+  }
+  updatePlace(ownerRef: string, placeId: string, changes: Partial<PlaceInput>): Promise<Json> {
+    return this.request("PATCH", `/places/${placeId}`, placeBody(changes), ownerRef);
+  }
+  async deletePlace(ownerRef: string, placeId: string): Promise<void> {
+    await this.request("DELETE", `/places/${placeId}`, undefined, ownerRef);
+  }
+  /** Delete every place and share link for this owner. Returns how many places. */
+  async erasePlaces(ownerRef: string): Promise<number> {
+    return (await this.request("DELETE", "/places", undefined, ownerRef)).deleted;
+  }
+  /** Make a read-only link for a rider. The token in the result is shown only once. */
+  sharePlace(ownerRef: string, placeId: string, expiresInHours = 168): Promise<Json> {
+    return this.request("POST", `/places/${placeId}/shares`, { expires_in_hours: expiresInHours }, ownerRef);
+  }
+  listShares(ownerRef: string, placeId: string): Promise<Json[]> {
+    return this.request("GET", `/places/${placeId}/shares`, undefined, ownerRef) as Promise<Json[]>;
+  }
+  async revokeShare(ownerRef: string, placeId: string, shareId: string): Promise<void> {
+    await this.request("DELETE", `/places/${placeId}/shares/${shareId}`, undefined, ownerRef);
+  }
+  /** What a rider sees for a share token. */
+  sharedPlace(token: string): Promise<Json> {
+    return this.request("GET", `/shared/${token}`);
+  }
+
+  // ---- feedback on a resolved address
+
+  /**
+   * Report what the person confirmed or corrected. Answers at once with status "pending".
+   * `parsed` is the fields as the API returned them, `correctedFields` every field the person
+   * reviewed with the value they kept or typed. A field that differs counts as a correction.
+   */
+  sendFeedback(ownerRef: string, input: FeedbackInput): Promise<FeedbackAccepted> {
+    const body: Json = {
+      consent: input.consent,
+      purpose: input.purpose ?? "production",
+      input_text: input.inputText,
+      parsed: input.parsed ?? {},
+      corrected_fields: input.correctedFields ?? {},
+      final_latitude: input.finalLatitude,
+      final_longitude: input.finalLongitude,
+      at_address: input.atAddress,
+      dragged: input.dragged,
+      device_type: input.deviceType ?? "unknown",
+    };
+    const optional: Json = {
+      match_level: input.matchLevel,
+      server_latitude: input.serverLatitude,
+      server_longitude: input.serverLongitude,
+      device_latitude: input.deviceLatitude,
+      device_longitude: input.deviceLongitude,
+      accuracy_m: input.accuracyM,
+    };
+    for (const [k, v] of Object.entries(optional)) if (v !== undefined && v !== null) body[k] = v;
+    return this.request("POST", "/feedback", body, ownerRef) as Promise<FeedbackAccepted>;
+  }
+  listFeedback(ownerRef: string): Promise<Json[]> {
+    return this.request("GET", "/feedback", undefined, ownerRef) as Promise<Json[]>;
+  }
+  async deleteFeedback(ownerRef: string, recordId: string): Promise<void> {
+    await this.request("DELETE", `/feedback/${recordId}`, undefined, ownerRef);
+  }
+  async eraseFeedback(ownerRef: string): Promise<number> {
+    return (await this.request("DELETE", "/feedback", undefined, ownerRef)).deleted;
+  }
+
+  // ---- courier access notes keyed by DIGIPIN
+
+  /** Add an entrance or access note ("rear gate, guard needs a call"). No personal details. */
+  addNote(contributorRef: string, input: NoteInput): Promise<Json> {
+    const body: Json = { text: input.text, kind: input.kind ?? "other", consent: input.consent };
+    if (input.digipin !== undefined) body.digipin = input.digipin;
+    if (input.latitude !== undefined) body.latitude = input.latitude;
+    if (input.longitude !== undefined) body.longitude = input.longitude;
+    return this.request("POST", "/access-notes", body, contributorRef);
+  }
+  /** Notes at or around a DIGIPIN. Level 10 is the exact cell, 9 about 15 m, 8 about 60 m. */
+  findNotes(digipin: string, level = 9): Promise<Json[]> {
+    return this.request("GET", "/access-notes", undefined, undefined, { digipin, level }) as Promise<Json[]>;
+  }
+  confirmNote(contributorRef: string, noteId: string): Promise<Json> {
+    return this.request("POST", `/access-notes/${noteId}/confirm`, undefined, contributorRef);
+  }
+  async deleteNote(contributorRef: string, noteId: string): Promise<void> {
+    await this.request("DELETE", `/access-notes/${noteId}`, undefined, contributorRef);
+  }
+  async eraseNotes(contributorRef: string): Promise<number> {
+    return (await this.request("DELETE", "/access-notes", undefined, contributorRef)).deleted;
+  }
+}
+
+export interface PlaceInput {
+  label: string;
+  notes?: string;
+  digipin?: string;
+  latitude?: number;
+  longitude?: number;
+  /** must be true: the person agreed to this being stored */
+  consent?: boolean;
+}
+
+function placeBody(input: Partial<PlaceInput>): Json {
+  const body: Json = {};
+  for (const [k, v] of Object.entries(input)) if (v !== undefined) body[k] = v;
+  return body;
+}
+
+export interface FeedbackInput {
+  consent: boolean;
+  inputText: string;
+  finalLatitude: number;
+  finalLongitude: number;
+  atAddress: boolean;
+  dragged: boolean;
+  parsed?: Record<string, string>;
+  correctedFields?: Record<string, string>;
+  matchLevel?: string;
+  serverLatitude?: number;
+  serverLongitude?: number;
+  deviceLatitude?: number;
+  deviceLongitude?: number;
+  accuracyM?: number;
+  deviceType?: "phone" | "tablet" | "laptop" | "unknown";
+  purpose?: "production" | "calibration";
+}
+
+export interface FeedbackAccepted {
+  id: string;
+  status: string;
+}
+
+export interface NoteInput {
+  text: string;
+  kind?: "entrance" | "gate" | "access" | "parking" | "warning" | "other";
+  digipin?: string;
+  latitude?: number;
+  longitude?: number;
+  consent: boolean;
 }
