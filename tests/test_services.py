@@ -165,3 +165,66 @@ def test_without_a_pin_the_area_check_is_skipped(geocoder):
     result = resolve_address("Sector 62, Noida, Uttar Pradesh", geocoder)
     assert result.geocode.inside_pin_area is None
     assert result.geocode.area_prefix is None
+
+
+# ---- hierarchy check and bounded search (decision 23, T-041) ----
+
+KARNATAKA_COMPONENTS = {"state": "Karnataka", "state_district": "Bengaluru Urban"}
+GOA_COMPONENTS = {"state": "Goa", "state_district": "North Goa"}
+
+
+def test_wrong_state_result_is_rejected_when_there_is_no_pin():
+    wrong = MockPlace(
+        "Electronic City, Bengaluru, Karnataka", *GOA, "Electronic City, Goa", GOA_COMPONENTS
+    )
+    result = None
+    with pytest.raises(AddressNotFound):
+        result = resolve_address("Electronic City, Bengaluru, Karnataka", MockGeocoder([wrong]))
+    assert result is None
+
+
+def test_right_state_result_is_accepted_and_reports_what_it_confirmed():
+    place = MockPlace(
+        "Electronic City, Bengaluru, Karnataka",
+        12.84,
+        77.66,
+        "Electronic City, Bengaluru",
+        {**KARNATAKA_COMPONENTS, "city": "Bengaluru"},
+    )
+    result = resolve_address("Electronic City, Bengaluru, Karnataka", MockGeocoder([place]))
+    assert result.geocode.source == "geocoder"
+    assert "state" in result.geocode.confirmed
+
+
+def test_missing_components_are_not_a_contradiction():
+    place = MockPlace("Electronic City, Bengaluru, Karnataka", 12.84, 77.66, "Electronic City", {})
+    result = resolve_address("Electronic City, Bengaluru, Karnataka", MockGeocoder([place]))
+    assert result.geocode.confirmed == ()
+
+
+def test_candidate_that_agrees_on_more_levels_wins_over_a_more_important_one():
+    q = "Electronic City, Bengaluru, Karnataka"
+    loose = MockPlace(q, 12.0, 77.0, "Elsewhere", {})
+    strict = MockPlace(
+        q, 12.84, 77.66, "Electronic City", {**KARNATAKA_COMPONENTS, "city": "Bengaluru"}
+    )
+    result = resolve_address(q, MockGeocoder([loose, strict]))
+    assert result.geocode.display_name == "Electronic City"
+
+
+def test_a_pin_makes_the_search_stay_inside_the_pin_area_box():
+    geocoder = MockGeocoder(
+        [MockPlace("Sector 62, Noida, Uttar Pradesh, 201301", *NOIDA, "Sector 62, Noida")]
+    )
+    resolve_address("Sector 62, Noida, Uttar Pradesh 201301", geocoder)
+    box = geocoder.bounds[0]
+    assert box is not None and box.contains(*NOIDA) and not box.contains(*GOA)
+
+
+def test_no_pin_but_a_known_district_sends_the_district_box():
+    geocoder = MockGeocoder(
+        [MockPlace("Lucknow, Uttar Pradesh", 26.8467, 80.9462, "Lucknow, Uttar Pradesh")]
+    )
+    resolve_address("Lucknow, Uttar Pradesh", geocoder)
+    box = geocoder.bounds[0]
+    assert box is not None and box.contains(26.8467, 80.9462) and not box.contains(*GOA)

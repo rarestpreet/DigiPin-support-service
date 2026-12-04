@@ -11,7 +11,7 @@ import httpx
 
 from lockin_api.core.address.reference import norm
 from lockin_api.core.errors import GeocoderRateLimited, GeocoderUnavailable
-from lockin_api.providers.base import GeocodeCandidate, ReverseResult
+from lockin_api.providers.base import GeoBox, GeocodeCandidate, ReverseResult
 from lockin_api.providers.cache import MinIntervalLimiter, TTLCache
 
 
@@ -48,15 +48,24 @@ class NominatimGeocoder:
         except ValueError as exc:
             raise GeocoderUnavailable("the geocoder returned an unreadable answer") from exc
 
-    def geocode(self, query: str) -> list[GeocodeCandidate]:
-        key = ("search", norm(query))
+    def geocode(self, query: str, bounds: GeoBox | None = None) -> list[GeocodeCandidate]:
+        key = ("search", norm(query), bounds)
         hit, cached = self._cache.get(key)
         if hit:
             return cached
-        data = self._get(
-            "/search",
-            {"q": query, "format": "jsonv2", "addressdetails": 1, "limit": 5, "countrycodes": "in"},
-        )
+        params: dict[str, str | int] = {
+            "q": query,
+            "format": "jsonv2",
+            "addressdetails": 1,
+            "limit": 5,
+            "countrycodes": "in",
+        }
+        if bounds:  # viewbox is left,top,right,bottom; bounded=1 makes it a hard limit
+            params["viewbox"] = (
+                f"{bounds.min_lon},{bounds.max_lat},{bounds.max_lon},{bounds.min_lat}"
+            )
+            params["bounded"] = 1
+        data = self._get("/search", params)
         candidates = [
             GeocodeCandidate(
                 latitude=float(item["lat"]),

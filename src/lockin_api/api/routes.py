@@ -162,6 +162,7 @@ def resolve(body: AddressRequest, geocoder: Annotated[Geocoder, Depends(get_geoc
             source=info.source,
             area_prefix=info.area_prefix,
             inside_pin_area=info.inside_pin_area,
+            confirmed=list(info.confirmed),
         ),
         "clarification": ClarificationOut(
             needed=result.clarification.needed,

@@ -13,7 +13,7 @@ import httpx
 
 from lockin_api.core.address.reference import norm
 from lockin_api.core.errors import GeocoderRateLimited, GeocoderUnavailable
-from lockin_api.providers.base import GeocodeCandidate, ReverseResult
+from lockin_api.providers.base import GeoBox, GeocodeCandidate, ReverseResult
 from lockin_api.providers.cache import TTLCache
 
 URL = "https://maps.googleapis.com/maps/api/geocode/json"
@@ -87,12 +87,17 @@ class GoogleGeocoder:
         # REQUEST_DENIED etc: never echo Google's message, it may name the key
         raise GeocoderUnavailable(f"the geocoder answered with status {status}")
 
-    def geocode(self, query: str) -> list[GeocodeCandidate]:
-        key = ("search", norm(query))
+    def geocode(self, query: str, bounds: GeoBox | None = None) -> list[GeocodeCandidate]:
+        key = ("search", norm(query), bounds)
         hit, cached = self._cache.get(key)
         if hit:
             return cached
-        results = self._get({"address": query, "region": "in", "components": "country:IN"})
+        params = {"address": query, "region": "in", "components": "country:IN"}
+        if bounds:  # a bias only: Google may still answer outside, the caller checks again
+            params["bounds"] = (
+                f"{bounds.min_lat},{bounds.min_lon}|{bounds.max_lat},{bounds.max_lon}"
+            )
+        results = self._get(params)
         candidates = []
         for item in results[:5]:
             loc = item["geometry"]["location"]

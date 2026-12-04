@@ -7,7 +7,7 @@ from collections.abc import Iterable
 from dataclasses import dataclass, field
 
 from lockin_api.core.address.reference import norm
-from lockin_api.providers.base import GeocodeCandidate, ReverseResult
+from lockin_api.providers.base import GeoBox, GeocodeCandidate, ReverseResult
 
 
 @dataclass(frozen=True)
@@ -33,14 +33,16 @@ class MockGeocoder:
         self._places = sorted(places, key=lambda p: len(norm(p.query)), reverse=True)
         self._radius = reverse_radius_m
         self.queries: list[str] = []  # every geocode query received, for assertions
+        self.bounds: list[GeoBox | None] = []  # the box sent with each query
 
-    def geocode(self, query: str) -> list[GeocodeCandidate]:
+    def geocode(self, query: str, bounds: GeoBox | None = None) -> list[GeocodeCandidate]:
         self.queries.append(query)
+        self.bounds.append(bounds)
         key = norm(query)
         return [
             GeocodeCandidate(p.latitude, p.longitude, p.display_name, 1.0, dict(p.components))
             for p in self._places
-            if norm(p.query) == key
+            if norm(p.query) == key and (bounds is None or bounds.contains(p.latitude, p.longitude))
         ]
 
     def reverse(self, latitude: float, longitude: float) -> ReverseResult | None:

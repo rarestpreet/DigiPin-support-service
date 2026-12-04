@@ -178,9 +178,7 @@ def locate(text: str, gaz: Gazetteer | None = None) -> Located:
         allowed = gaz.city_states.get(key)
         return allowed is None or states_ok is None or bool(allowed & states_ok)
 
-    city_spans = [
-        m for m in _find(toks, gaz.cities, gaz.city_keys, taken, 0.88) if city_ok(m[2])
-    ]
+    city_spans = [m for m in _find(toks, gaz.cities, gaz.city_keys, taken, 0.88) if city_ok(m[2])]
     chosen_city = _last(city_spans)
     if chosen_city:
         i, j, key, conf = chosen_city
